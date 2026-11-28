@@ -5,12 +5,12 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-11-28T04:27:31.824Z",
-  "total": 3298,
+  "generatedAt": "2026-11-28T13:57:07.033Z",
+  "total": 3299,
   "released": 2105,
   "stable": 2101,
   "preRelease": 4,
-  "branchCount": 1193,
+  "branchCount": 1194,
   "branches": 262,
   "lines": [
     {
@@ -11623,6 +11623,12 @@
       "pre": true,
       "branch": "renovate-master-mpsbuild",
       "d": "2025-10-09T05:55:24Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2828.8cf1382-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-11-28T12:59:09Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2827.e6ee847-SNAPSHOT",
