@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:25:59.631Z",
+  "generatedAt": "2026-11-29T18:59:01.919Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -8,7 +8,7 @@
       "repo": "JetBrains/MPS",
       "changelog": "https://www.jetbrains.com/mps/whatsnew/",
       "slug": "com.jetbrains_mps",
-      "ok": true,
+      "ok": false,
       "total": 63,
       "released": 63,
       "stable": 55,
@@ -169,7 +169,9 @@
           "total": 1,
           "stable": 1
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps",
@@ -178,7 +180,7 @@
       "repo": "JetBrains/MPS-extensions",
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
-      "ok": true,
+      "ok": false,
       "total": 1373,
       "released": 873,
       "stable": 839,
@@ -291,7 +293,9 @@
           "total": 1,
           "stable": 1
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.mbeddr",
@@ -300,7 +304,7 @@
       "repo": "mbeddr/mbeddr.core",
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
-      "ok": true,
+      "ok": false,
       "total": 3300,
       "released": 2105,
       "stable": 2101,
@@ -437,7 +441,9 @@
           "total": 1,
           "stable": 1
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.mbeddr",
@@ -446,7 +452,7 @@
       "repo": "mbeddr/mbeddr.core",
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_mbeddr",
-      "ok": true,
+      "ok": false,
       "total": 2763,
       "released": 1925,
       "stable": 1925,
@@ -567,7 +573,9 @@
           "total": 2,
           "stable": 2
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "org.iets3",
@@ -705,7 +713,7 @@
       "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/org/mpsqa/all-in-one/maven-metadata.xml",
       "repo": "mbeddr/mps-qa",
       "slug": "org.mpsqa_all-in-one",
-      "ok": true,
+      "ok": false,
       "total": 447,
       "released": 418,
       "stable": 418,
@@ -818,7 +826,9 @@
           "total": 77,
           "stable": 77
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.jetbrains.jdk",
@@ -828,7 +838,7 @@
       "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
       "kind": "runtime",
       "slug": "com.jetbrains.jdk_jbr_jcef",
-      "ok": true,
+      "ok": false,
       "total": 38,
       "released": 38,
       "stable": 38,
@@ -869,7 +879,9 @@
           "total": 5,
           "stable": 5
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.jetbrains.jdk",
@@ -879,7 +891,7 @@
       "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
       "kind": "runtime",
       "slug": "com.jetbrains.jdk_jbr",
-      "ok": true,
+      "ok": false,
       "total": 36,
       "released": 36,
       "stable": 36,
@@ -920,7 +932,9 @@
           "total": 3,
           "stable": 3
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.jetbrains.jdk",
@@ -930,7 +944,7 @@
       "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
       "kind": "runtime",
       "slug": "com.jetbrains.jdk_jbrsdk",
-      "ok": true,
+      "ok": false,
       "total": 37,
       "released": 37,
       "stable": 37,
@@ -979,7 +993,9 @@
           "total": 1,
           "stable": 1
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "com.jetbrains.jdk",
@@ -989,7 +1005,7 @@
       "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
       "kind": "runtime",
       "slug": "com.jetbrains.jdk_jbr_nomod",
-      "ok": true,
+      "ok": false,
       "total": 5,
       "released": 5,
       "stable": 5,
@@ -1006,7 +1022,9 @@
           "total": 5,
           "stable": 5
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps",
@@ -1020,7 +1038,7 @@
         "2.x": "2.x was never established and is discouraged; use 1.x."
       },
       "slug": "de.itemis.mps_mps-gradle-plugin",
-      "ok": true,
+      "ok": false,
       "total": 111,
       "released": 81,
       "stable": 79,
@@ -1046,7 +1064,9 @@
           "total": 71,
           "stable": 69
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps.gradle.common",
@@ -1085,7 +1105,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.gradle_git-based-versioning",
-      "ok": true,
+      "ok": false,
       "total": 2,
       "released": 2,
       "stable": 2,
@@ -1102,7 +1122,9 @@
           "total": 2,
           "stable": 2
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1149,7 +1171,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_modelcheck",
-      "ok": true,
+      "ok": false,
       "total": 106,
       "released": 106,
       "stable": 104,
@@ -1166,7 +1188,9 @@
           "total": 106,
           "stable": 104
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1205,7 +1229,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_execute",
-      "ok": true,
+      "ok": false,
       "total": 73,
       "released": 73,
       "stable": 71,
@@ -1222,7 +1246,9 @@
           "total": 73,
           "stable": 71
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1233,7 +1259,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_remigrate",
-      "ok": true,
+      "ok": false,
       "total": 53,
       "released": 53,
       "stable": 51,
@@ -1258,7 +1284,9 @@
           "total": 34,
           "stable": 34
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1390,7 +1418,7 @@
       "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/jetbrains/mps/mps-jbr/maven-metadata.xml",
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
-      "ok": true,
+      "ok": false,
       "total": 96,
       "released": 96,
       "stable": 89,
@@ -1490,7 +1518,9 @@
           "total": 1,
           "stable": 1
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-29T18:59:01.919Z"
     }
   ]
 }
