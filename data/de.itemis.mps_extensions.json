@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-11-28T13:57:07.033Z",
-  "total": 1372,
+  "generatedAt": "2026-11-29T03:25:59.631Z",
+  "total": 1373,
   "released": 873,
   "stable": 839,
   "preRelease": 34,
-  "branchCount": 499,
-  "branches": 95,
+  "branchCount": 500,
+  "branches": 96,
   "lines": [
     {
       "line": "9999.9",
@@ -7437,6 +7437,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_flag_generator_speedup",
       "d": "2026-11-27T03:50:24Z"
+    },
+    {
+      "v": "bugfix-grammarcells-flag-generation-size.2026.1.2829.85bf65a-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells-flag-generation-size",
+      "d": "2026-11-28T22:12:11Z"
     },
     {
       "v": "bugfix-arimer-addMissingStubs.9999.9.2699.ececa2a-SNAPSHOT",

@@ -5,13 +5,13 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-11-28T13:57:07.033Z",
-  "total": 3299,
+  "generatedAt": "2026-11-29T03:25:59.631Z",
+  "total": 3300,
   "released": 2105,
   "stable": 2101,
   "preRelease": 4,
-  "branchCount": 1194,
-  "branches": 262,
+  "branchCount": 1195,
+  "branches": 263,
   "lines": [
     {
       "line": "9999.9",
@@ -17317,6 +17317,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_flag_generator_speedup",
       "d": "2026-11-24T14:27:21Z"
+    },
+    {
+      "v": "bugfix-grammarcells-flag-generation-size.2026.1.2829.85bf65a-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells-flag-generation-size",
+      "d": "2026-11-28T22:12:11Z"
     },
     {
       "v": "bugfix-fixFileChoosers_20211.2021.1.23567.7e58131",

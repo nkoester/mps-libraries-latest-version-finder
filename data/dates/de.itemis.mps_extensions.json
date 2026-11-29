@@ -1364,6 +1364,7 @@
     "bugfix-grammarcells_optionalCell_generator_speedup.2026.1.2816.7dd621f-SNAPSHOT": "2026-11-27T03:50:26Z",
     "bugfix-grammarcells_flag_generator_speedup.2026.1.2806.cfece7b-SNAPSHOT": "2026-11-27T03:50:25Z",
     "bugfix-grammarcells_flag_generator_speedup.2026.1.2780.9ecbf43-SNAPSHOT": "2026-11-27T03:50:24Z",
+    "bugfix-grammarcells-flag-generation-size.2026.1.2829.85bf65a-SNAPSHOT": "2026-11-28T22:12:11Z",
     "bugfix-arimer-addMissingStubs.9999.9.2699.ececa2a-SNAPSHOT": "2026-11-18T05:28:08Z",
     "bugfix-arimer-addMissingStubs.9999.9.2696.a976107-SNAPSHOT": "2026-11-18T05:28:07Z",
     "bugfix-arimer-addMissingStubs.9999.9.2695.c7acb3b-SNAPSHOT": "2026-11-18T05:28:07Z",
