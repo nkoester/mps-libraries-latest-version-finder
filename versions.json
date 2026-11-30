@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:59:01.919Z",
+  "generatedAt": "2026-11-30T03:53:57.228Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -304,7 +304,7 @@
       "repo": "mbeddr/mbeddr.core",
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
-      "ok": false,
+      "ok": true,
       "total": 3300,
       "released": 2105,
       "stable": 2101,
@@ -441,9 +441,7 @@
           "total": 1,
           "stable": 1
         }
-      ],
-      "error": "HTTP 500",
-      "staleSince": "2026-11-29T18:59:01.919Z"
+      ]
     },
     {
       "groupId": "com.mbeddr",
@@ -838,7 +836,7 @@
       "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
       "kind": "runtime",
       "slug": "com.jetbrains.jdk_jbr_jcef",
-      "ok": false,
+      "ok": true,
       "total": 38,
       "released": 38,
       "stable": 38,
@@ -879,9 +877,7 @@
           "total": 5,
           "stable": 5
         }
-      ],
-      "error": "HTTP 500",
-      "staleSince": "2026-11-29T18:59:01.919Z"
+      ]
     },
     {
       "groupId": "com.jetbrains.jdk",
@@ -1077,7 +1073,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.gradle.common_de.itemis.mps.gradle.common.gradle.plugin",
-      "ok": true,
+      "ok": false,
       "total": 77,
       "released": 61,
       "stable": 59,
@@ -1094,7 +1090,9 @@
           "total": 61,
           "stable": 59
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-30T03:53:57.228Z"
     },
     {
       "groupId": "de.itemis.mps.gradle",
@@ -1123,7 +1121,7 @@
           "stable": 2
         }
       ],
-      "error": "HTTP 500",
+      "error": "The operation was aborted due to timeout",
       "staleSince": "2026-11-29T18:59:01.919Z"
     },
     {
@@ -1135,7 +1133,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_launcher",
-      "ok": true,
+      "ok": false,
       "total": 86,
       "released": 86,
       "stable": 84,
@@ -1160,7 +1158,9 @@
           "total": 9,
           "stable": 9
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-30T03:53:57.228Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1229,7 +1229,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_execute",
-      "ok": false,
+      "ok": true,
       "total": 73,
       "released": 73,
       "stable": 71,
@@ -1246,9 +1246,7 @@
           "total": 73,
           "stable": 71
         }
-      ],
-      "error": "HTTP 500",
-      "staleSince": "2026-11-29T18:59:01.919Z"
+      ]
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1297,7 +1295,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_project-loader",
-      "ok": true,
+      "ok": false,
       "total": 106,
       "released": 106,
       "stable": 104,
@@ -1354,7 +1352,9 @@
           "total": 16,
           "stable": 16
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-30T03:53:57.228Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
@@ -1365,7 +1365,7 @@
       "kind": "tool",
       "lineScheme": "major",
       "slug": "de.itemis.mps.build-backends_migrate",
-      "ok": true,
+      "ok": false,
       "total": 12,
       "released": 12,
       "stable": 10,
@@ -1382,7 +1382,9 @@
           "total": 12,
           "stable": 10
         }
-      ]
+      ],
+      "error": "HTTP 500",
+      "staleSince": "2026-11-30T03:53:57.228Z"
     },
     {
       "groupId": "de.itemis.mps.build-backends",
