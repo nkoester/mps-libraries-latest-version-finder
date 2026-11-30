@@ -5,21 +5,26 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-11-30T16:38:38.571Z",
-  "total": 3115,
-  "released": 1782,
-  "stable": 1775,
+  "generatedAt": "2026-11-30T23:52:52.188Z",
+  "total": 3120,
+  "released": 1784,
+  "stable": 1777,
   "preRelease": 7,
-  "branchCount": 1333,
+  "branchCount": 1336,
   "branches": 263,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.11705.b860dea",
+      "latest": "9999.9.11772.c23836d",
       "latestIsPreRelease": false,
-      "total": 191,
-      "stable": 191,
+      "total": 192,
+      "stable": 192,
       "versions": [
+        {
+          "v": "9999.9.11772.c23836d",
+          "pre": false,
+          "d": "2026-11-30T21:13:51Z"
+        },
         {
           "v": "9999.9.11705.b860dea",
           "pre": false,
@@ -976,15 +981,20 @@
           "d": "2025-04-10T03:39:00Z"
         }
       ],
-      "latestDate": "2026-11-25T08:38:02Z"
+      "latestDate": "2026-11-30T21:13:51Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.11736.b975509",
+      "latest": "2026.1.11773.2764319",
       "latestIsPreRelease": false,
-      "total": 37,
-      "stable": 37,
+      "total": 38,
+      "stable": 38,
       "versions": [
+        {
+          "v": "2026.1.11773.2764319",
+          "pre": false,
+          "d": "2026-11-30T22:47:02Z"
+        },
         {
           "v": "2026.1.11736.b975509",
           "pre": false,
@@ -1171,7 +1181,7 @@
           "d": "2026-07-15T12:14:32Z"
         }
       ],
-      "latestDate": "2026-11-26T16:53:55Z"
+      "latestDate": "2026-11-30T22:47:02Z"
     },
     {
       "line": "2025.1",
@@ -10512,6 +10522,12 @@
       "d": "2024-02-12T12:33:47Z"
     },
     {
+      "v": "merge-mps20261.2026.1.11769.49ad249-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-11-30T19:51:56Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.11766.b9fb632-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -12144,6 +12160,12 @@
       "d": "2024-02-22T08:30:19Z"
     },
     {
+      "v": "merge-master.9999.9.11770.17f1ee3-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-11-30T20:23:40Z"
+    },
+    {
       "v": "merge-master.9999.9.10952.861db78-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -12268,6 +12290,12 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-04-17T07:50:41Z"
+    },
+    {
+      "v": "merge-master.2026.1.11774.2764319-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-11-30T22:27:34Z"
     },
     {
       "v": "merge-master.2026.1.11737.b975509-SNAPSHOT",

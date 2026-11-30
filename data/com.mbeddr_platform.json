@@ -5,12 +5,12 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-11-30T16:38:38.571Z",
-  "total": 3308,
+  "generatedAt": "2026-11-30T23:52:52.188Z",
+  "total": 3311,
   "released": 2105,
   "stable": 2101,
   "preRelease": 4,
-  "branchCount": 1203,
+  "branchCount": 1206,
   "branches": 265,
   "lines": [
     {
@@ -11625,6 +11625,12 @@
       "d": "2025-10-09T05:55:24Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2847.5d2e9b3-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-11-30T23:12:51Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2844.4c8f991-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -13627,6 +13633,12 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-07-08T03:43:17Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2845.f34589b-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-11-30T16:26:09Z"
     },
     {
       "v": "merge-mps20261.2026.1.2843.ccbd8a5-SNAPSHOT",
@@ -17359,6 +17371,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_flag_generator_speedup",
       "d": "2026-11-24T14:27:21Z"
+    },
+    {
+      "v": "bugfix-grammarcells-flag-generation-size.2026.1.2846.f0ebe54-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells-flag-generation-size",
+      "d": "2026-11-30T18:08:02Z"
     },
     {
       "v": "bugfix-grammarcells-flag-generation-size.2026.1.2829.85bf65a-SNAPSHOT",
