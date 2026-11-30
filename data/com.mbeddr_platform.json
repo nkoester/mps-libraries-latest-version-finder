@@ -5,13 +5,13 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-11-30T03:53:57.228Z",
-  "total": 3300,
+  "generatedAt": "2026-11-30T16:38:38.571Z",
+  "total": 3308,
   "released": 2105,
   "stable": 2101,
   "preRelease": 4,
-  "branchCount": 1195,
-  "branches": 263,
+  "branchCount": 1203,
+  "branches": 265,
   "lines": [
     {
       "line": "9999.9",
@@ -11625,6 +11625,12 @@
       "d": "2025-10-09T05:55:24Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2844.4c8f991-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-11-30T15:48:26Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2828.8cf1382-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -13623,6 +13629,12 @@
       "d": "2026-07-08T03:43:17Z"
     },
     {
+      "v": "merge-mps20261.2026.1.2843.ccbd8a5-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-11-30T15:46:05Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.2799.187bcbe-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -13885,6 +13897,12 @@
       "pre": true,
       "branch": "merge-mps20251",
       "d": "2025-11-26T05:55:37Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2840.077abf0-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-11-30T15:05:52Z"
     },
     {
       "v": "merge-mps20251.2025.1.2747.367470e-SNAPSHOT",
@@ -15603,6 +15621,18 @@
       "d": "2026-11-18T20:28:33Z"
     },
     {
+      "v": "fix-celllayout-nested-no-wrap.2025.1.2842.47dd3c7-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-celllayout-nested-no-wrap",
+      "d": "2026-11-30T15:45:38Z"
+    },
+    {
+      "v": "fix-celllayout-nested-no-wrap.2025.1.2841.4e8e492-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-celllayout-nested-no-wrap",
+      "d": "2026-11-30T15:06:20Z"
+    },
+    {
       "v": "fix-celllayout-nested-no-wrap.2025.1.2802.ab6a466-SNAPSHOT",
       "pre": true,
       "branch": "fix-celllayout-nested-no-wrap",
@@ -16797,6 +16827,18 @@
       "d": "2024-07-27T17:08:20Z"
     },
     {
+      "v": "claude-fix-f1re-file-editor-headless.2025.1.2837.71c0341-SNAPSHOT",
+      "pre": true,
+      "branch": "claude-fix-f1re-file-editor-headless",
+      "d": "2026-11-30T14:10:55Z"
+    },
+    {
+      "v": "claude-fix-f1re-file-editor-headless.2025.1.2832.a88a0ae-SNAPSHOT",
+      "pre": true,
+      "branch": "claude-fix-f1re-file-editor-headless",
+      "d": "2026-11-30T12:01:31Z"
+    },
+    {
       "v": "build-versioning-convention.2024.1.24212.70b7d82-SNAPSHOT",
       "pre": true,
       "branch": "build-versioning-convention",
@@ -17857,6 +17899,12 @@
       "pre": true,
       "branch": "artem-use-editor-nav",
       "d": "2026-10-24T04:23:55Z"
+    },
+    {
+      "v": "artem-temp-module.9999.9.2838.bf706a9-SNAPSHOT",
+      "pre": true,
+      "branch": "artem-temp-module",
+      "d": "2026-11-30T15:00:36Z"
     },
     {
       "v": "artem-concept-editor-icon.9999.9.25383.91623ae-SNAPSHOT",
