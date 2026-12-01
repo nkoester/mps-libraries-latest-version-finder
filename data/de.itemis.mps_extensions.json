@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-11-30T23:52:52.188Z",
-  "total": 1379,
-  "released": 873,
-  "stable": 839,
+  "generatedAt": "2026-12-01T23:32:35.059Z",
+  "total": 1399,
+  "released": 876,
+  "stable": 842,
   "preRelease": 34,
-  "branchCount": 506,
-  "branches": 95,
+  "branchCount": 523,
+  "branches": 98,
   "lines": [
     {
       "line": "9999.9",
@@ -195,11 +195,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27018.609296e",
+      "latest": "2026.1.27021.3453658",
       "latestIsPreRelease": false,
-      "total": 26,
-      "stable": 26,
+      "total": 27,
+      "stable": 27,
       "versions": [
+        {
+          "v": "2026.1.27021.3453658",
+          "pre": false,
+          "d": "2026-12-01T03:27:59Z"
+        },
         {
           "v": "2026.1.27018.609296e",
           "pre": false,
@@ -331,15 +336,20 @@
           "d": "2026-06-23T13:28:12Z"
         }
       ],
-      "latestDate": "2026-11-28T03:29:25Z"
+      "latestDate": "2026-12-01T03:27:59Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27015.960d12a",
+      "latest": "2025.1.27019.e62c34c",
       "latestIsPreRelease": false,
-      "total": 127,
-      "stable": 127,
+      "total": 128,
+      "stable": 128,
       "versions": [
+        {
+          "v": "2025.1.27019.e62c34c",
+          "pre": false,
+          "d": "2026-12-01T03:27:52Z"
+        },
         {
           "v": "2025.1.27015.960d12a",
           "pre": false,
@@ -976,7 +986,7 @@
           "d": "2025-04-29T14:16:32Z"
         }
       ],
-      "latestDate": "2026-11-26T03:24:37Z"
+      "latestDate": "2026-12-01T03:27:52Z"
     },
     {
       "line": "2024.3",
@@ -1160,11 +1170,16 @@
     },
     {
       "line": "2024.1",
-      "latest": "2024.1.27010.a723eb1",
+      "latest": "2024.1.27020.2c7c5f4",
       "latestIsPreRelease": false,
-      "total": 132,
-      "stable": 132,
+      "total": 133,
+      "stable": 133,
       "versions": [
+        {
+          "v": "2024.1.27020.2c7c5f4",
+          "pre": false,
+          "d": "2026-12-01T03:27:56Z"
+        },
         {
           "v": "2024.1.27010.a723eb1",
           "pre": false,
@@ -1826,7 +1841,7 @@
           "d": "2024-11-09T19:39:20Z"
         }
       ],
-      "latestDate": "2026-11-21T03:27:33Z"
+      "latestDate": "2026-12-01T03:27:56Z"
     },
     {
       "line": "2023.2",
@@ -4631,6 +4646,30 @@
       "d": "2026-08-07T13:43:47Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2866.7cc3334-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-01T16:47:17Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2860.eed7fac-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-01T13:06:14Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2859.6f68030-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-01T12:29:28Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2848.becc4f5-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-01T03:31:03Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2847.5d2e9b3-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -5453,6 +5492,12 @@
       "d": "2026-09-18T01:00:38Z"
     },
     {
+      "v": "renovate-maintenance-mps20251-third-party-minor.2025.1.2863.803e84b-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-third-party-minor",
+      "d": "2026-12-01T13:44:07Z"
+    },
+    {
       "v": "renovate-maintenance-mps20251-third-party-minor.2025.1.2351.1d6fa87-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-third-party-minor",
@@ -5483,6 +5528,12 @@
       "d": "2026-09-02T03:13:08Z"
     },
     {
+      "v": "renovate-maintenance-mps20251-github-actions.2025.1.2862.b604e10-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-github-actions",
+      "d": "2026-12-01T13:43:50Z"
+    },
+    {
       "v": "renovate-maintenance-mps20251-github-actions.2025.1.2661.4ad2fa8-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-github-actions",
@@ -5495,6 +5546,12 @@
       "d": "2026-09-02T03:13:07Z"
     },
     {
+      "v": "renovate-maintenance-mps20241-third-party-minor.2024.1.2851.2000ec1-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-third-party-minor",
+      "d": "2026-12-01T09:21:52Z"
+    },
+    {
       "v": "renovate-maintenance-mps20241-third-party-minor.2024.1.2650.174d928-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-third-party-minor",
@@ -5505,6 +5562,18 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20241-third-party-minor",
       "d": "2026-09-02T03:13:06Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20241-major-apache-poi-monorepo.2024.1.2861.1656af8-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-major-apache-poi-monorepo",
+      "d": "2026-12-01T13:42:42Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.2850.581b5df-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-gradle-9.x",
+      "d": "2026-12-01T03:33:13Z"
     },
     {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.2651.7466266-SNAPSHOT",
@@ -5523,6 +5592,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20241-gradle-9.x",
       "d": "2026-06-12T23:11:28Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20241-github-actions.2024.1.2849.0b4e09e-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-github-actions",
+      "d": "2026-12-01T03:31:09Z"
     },
     {
       "v": "release-2021.2.2021.2.2303.5179ec0",
@@ -5661,6 +5736,18 @@
       "pre": true,
       "branch": "migration-provisional-platform-20241",
       "d": "2026-10-23T02:01:24Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2864.5a76e90-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-01T16:44:46Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2856.cb68299-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-01T11:32:13Z"
     },
     {
       "v": "merge-mps20261.2026.1.2845.f34589b-SNAPSHOT",
@@ -5871,6 +5958,24 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-08-05T07:50:50Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2865.d6b640f-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-01T16:46:13Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2854.06add91-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-01T10:07:47Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2853.6df8d7c-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-01T09:28:36Z"
     },
     {
       "v": "merge-mps20251.2025.1.2840.077abf0-SNAPSHOT",
@@ -6129,6 +6234,12 @@
       "pre": false,
       "branch": "merge-mps20213",
       "d": "2024-01-16T08:47:43Z"
+    },
+    {
+      "v": "merge-master.9999.9.2858.73f1eb5-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-01T12:25:33Z"
     },
     {
       "v": "merge-master.9999.9.2825.39a5cd5-SNAPSHOT",
@@ -7197,6 +7308,12 @@
       "pre": true,
       "branch": "docs-agent-audit-fixes",
       "d": "2026-10-17T02:54:33Z"
+    },
+    {
+      "v": "doc-aspect-tool-window.2026.1.2867.fa2d3ab-SNAPSHOT",
+      "pre": true,
+      "branch": "doc-aspect-tool-window",
+      "d": "2026-12-01T17:02:43Z"
     },
     {
       "v": "claude-teamcity-dirty-files-artifact-3bd721.2024.1.2534.0a775e0-SNAPSHOT",

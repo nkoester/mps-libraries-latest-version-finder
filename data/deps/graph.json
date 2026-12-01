@@ -9,17 +9,17 @@
     "2026.1": {
       "latest": {
         "com.jetbrains_mps": "2026.1.2",
-        "de.itemis.mps_extensions": "2026.1.27018.609296e",
-        "com.mbeddr_platform": "2026.1.27018.609296e",
-        "com.mbeddr_mbeddr": "2026.1.26734.7dcd24d",
-        "org.iets3_opensource": "2026.1.11773.2764319",
+        "de.itemis.mps_extensions": "2026.1.27021.3453658",
+        "com.mbeddr_platform": "2026.1.27021.3453658",
+        "com.mbeddr_mbeddr": "2026.1.26737.7dcd24d",
+        "org.iets3_opensource": "2026.1.11794.b65a75d",
         "org.mpsqa_all-in-one": "2026.1.1519.a63cf82"
       },
       "edges": [
         [
           "com.mbeddr_platform",
           "de.itemis.mps_extensions",
-          "2026.1.27018.609296e"
+          "2026.1.27021.3453658"
         ],
         [
           "com.mbeddr_platform",
@@ -29,7 +29,7 @@
         [
           "com.mbeddr_mbeddr",
           "com.mbeddr_platform",
-          "2026.1.27018.609296e"
+          "2026.1.27021.3453658"
         ],
         [
           "org.iets3_opensource",
@@ -63,17 +63,17 @@
     "2025.1": {
       "latest": {
         "com.jetbrains_mps": "2025.1.5",
-        "de.itemis.mps_extensions": "2025.1.27015.960d12a",
-        "com.mbeddr_platform": "2025.1.27015.960d12a",
-        "com.mbeddr_mbeddr": "2025.1.26732.dfcaa6a",
-        "org.iets3_opensource": "2025.1.11762.6400426",
+        "de.itemis.mps_extensions": "2025.1.27019.e62c34c",
+        "com.mbeddr_platform": "2025.1.27019.e62c34c",
+        "com.mbeddr_mbeddr": "2025.1.26738.dfcaa6a",
+        "org.iets3_opensource": "2025.1.11781.168cfa8",
         "org.mpsqa_all-in-one": "2025.1.1486.22468db"
       },
       "edges": [
         [
           "com.mbeddr_platform",
           "de.itemis.mps_extensions",
-          "2025.1.27015.960d12a"
+          "2025.1.27019.e62c34c"
         ],
         [
           "com.mbeddr_platform",
@@ -83,7 +83,7 @@
         [
           "com.mbeddr_mbeddr",
           "com.mbeddr_platform",
-          "2025.1.27015.960d12a"
+          "2025.1.27019.e62c34c"
         ],
         [
           "org.iets3_opensource",
@@ -136,9 +136,9 @@
     "2024.1": {
       "latest": {
         "com.jetbrains_mps": "2024.1.6",
-        "de.itemis.mps_extensions": "2024.1.27010.a723eb1",
-        "com.mbeddr_platform": "2024.1.27010.a723eb1",
-        "com.mbeddr_mbeddr": "2024.1.26730.81d9fa9",
+        "de.itemis.mps_extensions": "2024.1.27020.2c7c5f4",
+        "com.mbeddr_platform": "2024.1.27020.2c7c5f4",
+        "com.mbeddr_mbeddr": "2024.1.26736.81d9fa9",
         "org.iets3_opensource": "2024.1.11693.e0732dc",
         "org.mpsqa_all-in-one": "2024.1.1436.3cd3456"
       },
@@ -146,7 +146,7 @@
         [
           "com.mbeddr_platform",
           "de.itemis.mps_extensions",
-          "2024.1.27010.a723eb1"
+          "2024.1.27020.2c7c5f4"
         ],
         [
           "com.mbeddr_platform",
@@ -156,7 +156,7 @@
         [
           "com.mbeddr_mbeddr",
           "com.mbeddr_platform",
-          "2024.1.27010.a723eb1"
+          "2024.1.27020.2c7c5f4"
         ],
         [
           "org.iets3_opensource",
@@ -564,7 +564,7 @@
         "de.itemis.mps_extensions": "9999.9.27017.0150362-SNAPSHOT",
         "com.mbeddr_platform": "9999.9.26697.2b07707",
         "com.mbeddr_mbeddr": "9999.9.26735.f5e6fd9",
-        "org.iets3_opensource": "9999.9.11772.c23836d",
+        "org.iets3_opensource": "9999.9.11777.7570a86",
         "org.mpsqa_all-in-one": "9999.9.1521.e2414a6"
       },
       "edges": [

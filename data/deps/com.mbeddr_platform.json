@@ -1531,6 +1531,16 @@
         "9999.9.3492.79ad834-SNAPSHOT"
       ]
     ],
+    "2026.1.27021.3453658": [
+      [
+        "de.itemis.mps_extensions",
+        "2026.1.27021.3453658"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2026.1.2"
+      ]
+    ],
     "2026.1.27018.609296e": [
       [
         "de.itemis.mps_extensions",
@@ -1899,6 +1909,16 @@
       [
         "de.itemis.mps_extensions",
         "2026.1.3628.51e7c81"
+      ]
+    ],
+    "2025.1.27019.e62c34c": [
+      [
+        "de.itemis.mps_extensions",
+        "2025.1.27019.e62c34c"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2025.1.5"
       ]
     ],
     "2025.1.27015.960d12a": [
@@ -4417,6 +4437,16 @@
       [
         "com.jetbrains_mps",
         "2024.3-EAP1"
+      ]
+    ],
+    "2024.1.27020.2c7c5f4": [
+      [
+        "de.itemis.mps_extensions",
+        "2024.1.27020.2c7c5f4"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2024.1.6"
       ]
     ],
     "2024.1.27010.a723eb1": [
