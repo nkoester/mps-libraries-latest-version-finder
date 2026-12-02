@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-02T00:41:11.297Z",
-  "total": 1399,
-  "released": 876,
-  "stable": 842,
-  "preRelease": 34,
-  "branchCount": 523,
-  "branches": 98,
+  "generatedAt": "2026-12-02T08:25:12.742Z",
+  "total": 1402,
+  "released": 880,
+  "stable": 845,
+  "preRelease": 35,
+  "branchCount": 522,
+  "branches": 97,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27017.0150362-SNAPSHOT",
+      "latest": "9999.9.27022.7c9b3e8-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 34,
+      "total": 35,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27022.7c9b3e8-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-02T03:35:01Z"
+        },
         {
           "v": "9999.9.27017.0150362-SNAPSHOT",
           "pre": true,
@@ -191,15 +196,20 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-11-30T12:22:29Z"
+      "latestDate": "2026-12-02T03:35:01Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27021.3453658",
+      "latest": "2026.1.27025.b180549",
       "latestIsPreRelease": false,
-      "total": 27,
-      "stable": 27,
+      "total": 28,
+      "stable": 28,
       "versions": [
+        {
+          "v": "2026.1.27025.b180549",
+          "pre": false,
+          "d": "2026-12-02T03:32:29Z"
+        },
         {
           "v": "2026.1.27021.3453658",
           "pre": false,
@@ -336,15 +346,20 @@
           "d": "2026-06-23T13:28:12Z"
         }
       ],
-      "latestDate": "2026-12-01T03:27:59Z"
+      "latestDate": "2026-12-02T03:32:29Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27019.e62c34c",
+      "latest": "2025.1.27023.43a24d4",
       "latestIsPreRelease": false,
-      "total": 128,
-      "stable": 128,
+      "total": 129,
+      "stable": 129,
       "versions": [
+        {
+          "v": "2025.1.27023.43a24d4",
+          "pre": false,
+          "d": "2026-12-02T03:31:24Z"
+        },
         {
           "v": "2025.1.27019.e62c34c",
           "pre": false,
@@ -986,7 +1001,7 @@
           "d": "2025-04-29T14:16:32Z"
         }
       ],
-      "latestDate": "2026-12-01T03:27:52Z"
+      "latestDate": "2026-12-02T03:31:24Z"
     },
     {
       "line": "2024.3",
@@ -1170,11 +1185,16 @@
     },
     {
       "line": "2024.1",
-      "latest": "2024.1.27020.2c7c5f4",
+      "latest": "2024.1.27024.ba91f0e",
       "latestIsPreRelease": false,
-      "total": 133,
-      "stable": 133,
+      "total": 134,
+      "stable": 134,
       "versions": [
+        {
+          "v": "2024.1.27024.ba91f0e",
+          "pre": false,
+          "d": "2026-12-02T03:31:40Z"
+        },
         {
           "v": "2024.1.27020.2c7c5f4",
           "pre": false,
@@ -1841,7 +1861,7 @@
           "d": "2024-11-09T19:39:20Z"
         }
       ],
-      "latestDate": "2026-12-01T03:27:56Z"
+      "latestDate": "2026-12-02T03:31:40Z"
     },
     {
       "line": "2023.2",
@@ -5646,12 +5666,6 @@
       "pre": false,
       "branch": "pull-676",
       "d": "2023-11-03T10:34:39Z"
-    },
-    {
-      "v": "premerge-385131.9999.9.1624.0b2f957-SNAPSHOT",
-      "pre": true,
-      "branch": "premerge-385131",
-      "d": "2025-09-27T03:13:00Z"
     },
     {
       "v": "premerge-383826.2024.1.1472.b20346c-SNAPSHOT",

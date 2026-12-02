@@ -4,6 +4,16 @@
   "slug": "org.iets3_opensource",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.11796.97b2a7c": [
+      [
+        "org.mpsqa_all-in-one",
+        "9999.9.1454.1955330"
+      ],
+      [
+        "com.mbeddr_platform",
+        "9999.9.27017.0150362-SNAPSHOT"
+      ]
+    ],
     "9999.9.11777.7570a86": [
       [
         "org.mpsqa_all-in-one",

@@ -4,6 +4,12 @@
   "slug": "com.mbeddr_platform",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.27022.7c9b3e8-SNAPSHOT": [
+      [
+        "de.itemis.mps_extensions",
+        "9999.9.27022.7c9b3e8-SNAPSHOT"
+      ]
+    ],
     "9999.9.27017.0150362-SNAPSHOT": [
       [
         "de.itemis.mps_extensions",
@@ -1531,6 +1537,16 @@
         "9999.9.3492.79ad834-SNAPSHOT"
       ]
     ],
+    "2026.1.27025.b180549": [
+      [
+        "de.itemis.mps_extensions",
+        "2026.1.27025.b180549"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2026.1.2"
+      ]
+    ],
     "2026.1.27021.3453658": [
       [
         "de.itemis.mps_extensions",
@@ -1909,6 +1925,16 @@
       [
         "de.itemis.mps_extensions",
         "2026.1.3628.51e7c81"
+      ]
+    ],
+    "2025.1.27023.43a24d4": [
+      [
+        "de.itemis.mps_extensions",
+        "2025.1.27023.43a24d4"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2025.1.5"
       ]
     ],
     "2025.1.27019.e62c34c": [
@@ -4437,6 +4463,16 @@
       [
         "com.jetbrains_mps",
         "2024.3-EAP1"
+      ]
+    ],
+    "2024.1.27024.ba91f0e": [
+      [
+        "de.itemis.mps_extensions",
+        "2024.1.27024.ba91f0e"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2024.1.6"
       ]
     ],
     "2024.1.27020.2c7c5f4": [
