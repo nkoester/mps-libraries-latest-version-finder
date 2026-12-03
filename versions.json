@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:41:07.963Z",
+  "generatedAt": "2026-12-03T13:03:38.996Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -28,10 +28,10 @@
         {
           "line": "2026.1",
           "latest": "2026.1.3",
+          "latestDate": "2026-12-02T13:09:04Z",
           "latestIsPreRelease": false,
           "total": 5,
-          "stable": 4,
-          "latestDate": "2026-12-02T13:09:04Z"
+          "stable": 4
         },
         {
           "line": "2025.3",
@@ -52,10 +52,10 @@
         {
           "line": "2025.1",
           "latest": "2025.1.6",
+          "latestDate": "2026-12-02T11:58:28Z",
           "latestIsPreRelease": false,
           "total": 8,
-          "stable": 7,
-          "latestDate": "2026-12-02T11:58:28Z"
+          "stable": 7
         },
         {
           "line": "2024.3",
@@ -190,26 +190,26 @@
         {
           "line": "9999.9",
           "latest": "9999.9.27026.adcaada-SNAPSHOT",
+          "latestDate": "2026-12-03T03:03:05Z",
           "latestIsPreRelease": true,
           "total": 36,
-          "stable": 0,
-          "latestDate": "2026-12-03T03:03:05Z"
+          "stable": 0
         },
         {
           "line": "2026.1",
           "latest": "2026.1.27028.5b73fea",
+          "latestDate": "2026-12-03T03:28:28Z",
           "latestIsPreRelease": false,
           "total": 29,
-          "stable": 29,
-          "latestDate": "2026-12-03T03:28:28Z"
+          "stable": 29
         },
         {
           "line": "2025.1",
           "latest": "2025.1.27027.ccc9744",
+          "latestDate": "2026-12-03T03:27:31Z",
           "latestIsPreRelease": false,
           "total": 130,
-          "stable": 130,
-          "latestDate": "2026-12-03T03:27:31Z"
+          "stable": 130
         },
         {
           "line": "2024.3",
@@ -320,18 +320,18 @@
         {
           "line": "2026.1",
           "latest": "2026.1.27028.5b73fea",
+          "latestDate": "2026-12-03T03:29:10Z",
           "latestIsPreRelease": false,
           "total": 50,
-          "stable": 50,
-          "latestDate": "2026-12-03T03:29:10Z"
+          "stable": 50
         },
         {
           "line": "2025.1",
           "latest": "2025.1.27027.ccc9744",
+          "latestDate": "2026-12-03T03:28:13Z",
           "latestIsPreRelease": false,
           "total": 278,
-          "stable": 278,
-          "latestDate": "2026-12-03T03:28:13Z"
+          "stable": 278
         },
         {
           "line": "2024.3",
@@ -458,26 +458,26 @@
         {
           "line": "9999.9",
           "latest": "9999.9.26745.f5e6fd9",
+          "latestDate": "2026-12-03T03:54:40Z",
           "latestIsPreRelease": false,
           "total": 419,
-          "stable": 419,
-          "latestDate": "2026-12-03T03:54:40Z"
+          "stable": 419
         },
         {
           "line": "2026.1",
           "latest": "2026.1.26744.7dcd24d",
+          "latestDate": "2026-12-03T03:51:07Z",
           "latestIsPreRelease": false,
           "total": 50,
-          "stable": 50,
-          "latestDate": "2026-12-03T03:51:07Z"
+          "stable": 50
         },
         {
           "line": "2025.1",
           "latest": "2025.1.26743.dfcaa6a",
+          "latestDate": "2026-12-03T03:49:25Z",
           "latestIsPreRelease": false,
           "total": 276,
-          "stable": 276,
-          "latestDate": "2026-12-03T03:49:25Z"
+          "stable": 276
         },
         {
           "line": "2024.3",
@@ -577,11 +577,11 @@
       "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
       "slug": "org.iets3_opensource",
       "ok": true,
-      "total": 3140,
-      "released": 1788,
-      "stable": 1781,
+      "total": 3149,
+      "released": 1790,
+      "stable": 1783,
       "preRelease": 7,
-      "branchCount": 1352,
+      "branchCount": 1359,
       "branches": 263,
       "dataFile": "data/org.iets3_opensource.json",
       "lines": [
@@ -603,19 +603,19 @@
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.11781.168cfa8",
-          "latestDate": "2026-12-01T07:49:42Z",
+          "latest": "2025.1.11807.aa9c1c6",
           "latestIsPreRelease": false,
-          "total": 157,
-          "stable": 151
+          "total": 158,
+          "stable": 152,
+          "latestDate": "2026-12-03T12:42:48Z"
         },
         {
           "line": "2024.1",
-          "latest": "2024.1.11693.e0732dc",
-          "latestDate": "2026-11-23T09:31:47Z",
+          "latest": "2024.1.11800.613f3bc",
           "latestIsPreRelease": false,
-          "total": 287,
-          "stable": 286
+          "total": 288,
+          "stable": 287,
+          "latestDate": "2026-12-03T07:49:48Z"
         },
         {
           "line": "2023.2",
