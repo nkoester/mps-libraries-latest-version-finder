@@ -5,21 +5,26 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2026-12-02T08:25:12.742Z",
-  "total": 2774,
-  "released": 1932,
-  "stable": 1932,
+  "generatedAt": "2026-12-03T04:41:07.963Z",
+  "total": 2777,
+  "released": 1935,
+  "stable": 1935,
   "preRelease": 0,
   "branchCount": 842,
   "branches": 190,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.26742.f5e6fd9",
+      "latest": "9999.9.26745.f5e6fd9",
       "latestIsPreRelease": false,
-      "total": 418,
-      "stable": 418,
+      "total": 419,
+      "stable": 419,
       "versions": [
+        {
+          "v": "9999.9.26745.f5e6fd9",
+          "pre": false,
+          "d": "2026-12-03T03:54:40Z"
+        },
         {
           "v": "9999.9.26742.f5e6fd9",
           "pre": false,
@@ -2111,15 +2116,20 @@
           "d": "2025-11-04T16:13:32Z"
         }
       ],
-      "latestDate": "2026-12-02T04:01:47Z"
+      "latestDate": "2026-12-03T03:54:40Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.26741.7dcd24d",
+      "latest": "2026.1.26744.7dcd24d",
       "latestIsPreRelease": false,
-      "total": 49,
-      "stable": 49,
+      "total": 50,
+      "stable": 50,
       "versions": [
+        {
+          "v": "2026.1.26744.7dcd24d",
+          "pre": false,
+          "d": "2026-12-03T03:51:07Z"
+        },
         {
           "v": "2026.1.26741.7dcd24d",
           "pre": false,
@@ -2366,15 +2376,20 @@
           "d": "2026-06-29T15:03:08Z"
         }
       ],
-      "latestDate": "2026-12-02T03:57:53Z"
+      "latestDate": "2026-12-03T03:51:07Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.26739.dfcaa6a",
+      "latest": "2025.1.26743.dfcaa6a",
       "latestIsPreRelease": false,
-      "total": 275,
-      "stable": 275,
+      "total": 276,
+      "stable": 276,
       "versions": [
+        {
+          "v": "2025.1.26743.dfcaa6a",
+          "pre": false,
+          "d": "2026-12-03T03:49:25Z"
+        },
         {
           "v": "2025.1.26739.dfcaa6a",
           "pre": false,
@@ -3751,7 +3766,7 @@
           "d": "2025-04-29T17:43:40Z"
         }
       ],
-      "latestDate": "2026-12-02T03:55:51Z"
+      "latestDate": "2026-12-03T03:49:25Z"
     },
     {
       "line": "2024.3",

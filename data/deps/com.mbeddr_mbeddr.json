@@ -4,6 +4,12 @@
   "slug": "com.mbeddr_mbeddr",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.26745.f5e6fd9": [
+      [
+        "com.mbeddr_platform",
+        "9999.9.27026.adcaada-SNAPSHOT"
+      ]
+    ],
     "9999.9.26742.f5e6fd9": [
       [
         "com.mbeddr_platform",
@@ -2512,6 +2518,12 @@
         "unspecified"
       ]
     ],
+    "2026.1.26744.7dcd24d": [
+      [
+        "com.mbeddr_platform",
+        "2026.1.27028.5b73fea"
+      ]
+    ],
     "2026.1.26741.7dcd24d": [
       [
         "com.mbeddr_platform",
@@ -2804,6 +2816,12 @@
       [
         "com.mbeddr_platform",
         "2026.1.26529.78a4a5d"
+      ]
+    ],
+    "2025.1.26743.dfcaa6a": [
+      [
+        "com.mbeddr_platform",
+        "2025.1.27027.ccc9744"
       ]
     ],
     "2025.1.26739.dfcaa6a": [

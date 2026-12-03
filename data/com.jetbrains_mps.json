@@ -5,10 +5,10 @@
   "repo": "JetBrains/MPS",
   "changelog": "https://www.jetbrains.com/mps/whatsnew/",
   "slug": "com.jetbrains_mps",
-  "generatedAt": "2026-12-02T08:25:12.742Z",
-  "total": 63,
-  "released": 63,
-  "stable": 55,
+  "generatedAt": "2026-12-03T04:41:07.963Z",
+  "total": 65,
+  "released": 65,
+  "stable": 57,
   "preRelease": 8,
   "branchCount": 0,
   "branches": 0,
@@ -30,11 +30,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.2",
+      "latest": "2026.1.3",
       "latestIsPreRelease": false,
-      "total": 4,
-      "stable": 3,
+      "total": 5,
+      "stable": 4,
       "versions": [
+        {
+          "v": "2026.1.3",
+          "pre": false,
+          "d": "2026-12-02T13:09:04Z"
+        },
         {
           "v": "2026.1.2",
           "pre": false,
@@ -56,7 +61,7 @@
           "d": "2026-06-23T09:52:46Z"
         }
       ],
-      "latestDate": "2026-11-01T10:38:49Z"
+      "latestDate": "2026-12-02T13:09:04Z"
     },
     {
       "line": "2025.3",
@@ -95,11 +100,16 @@
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.5",
+      "latest": "2025.1.6",
       "latestIsPreRelease": false,
-      "total": 7,
-      "stable": 6,
+      "total": 8,
+      "stable": 7,
       "versions": [
+        {
+          "v": "2025.1.6",
+          "pre": false,
+          "d": "2026-12-02T11:58:28Z"
+        },
         {
           "v": "2025.1.5",
           "pre": false,
@@ -136,7 +146,7 @@
           "d": "2025-04-29T12:22:58Z"
         }
       ],
-      "latestDate": "2026-11-01T10:40:10Z"
+      "latestDate": "2026-12-02T11:58:28Z"
     },
     {
       "line": "2024.3",

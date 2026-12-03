@@ -5,12 +5,12 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-02T08:25:12.742Z",
-  "total": 3139,
+  "generatedAt": "2026-12-03T04:41:07.963Z",
+  "total": 3140,
   "released": 1788,
   "stable": 1781,
   "preRelease": 7,
-  "branchCount": 1351,
+  "branchCount": 1352,
   "branches": 263,
   "lines": [
     {
@@ -9267,7 +9267,7 @@
       "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11780.9f0f9e6-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-third-party-minor",
-      "d": "2026-12-01T07:29:01Z"
+      "d": "2026-12-02T08:26:16Z"
     },
     {
       "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11735.d99a0f0-SNAPSHOT",
@@ -9279,7 +9279,7 @@
       "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11711.f7a1edf-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-third-party-minor",
-      "d": "2026-11-25T10:52:06Z"
+      "d": "2026-12-02T08:26:15Z"
     },
     {
       "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11641.fb98bcb-SNAPSHOT",
@@ -9642,6 +9642,12 @@
       "d": "2026-06-03T09:09:23Z"
     },
     {
+      "v": "renovate-maintenance-mps20241-patch-third-party-minor.2024.1.11798.1ba1062-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-patch-third-party-minor",
+      "d": "2026-12-02T11:48:40Z"
+    },
+    {
       "v": "renovate-maintenance-mps20241-patch-third-party-minor.2024.1.11682.49fd382-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-patch-third-party-minor",
@@ -9969,7 +9975,7 @@
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.11752.49ec76d-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-gradle-9.x",
-      "d": "2026-11-28T03:17:34Z"
+      "d": "2026-12-02T08:26:09Z"
     },
     {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.11691.e1d8a25-SNAPSHOT",
@@ -9981,13 +9987,13 @@
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.11690.ed458c7-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-gradle-9.x",
-      "d": "2026-11-23T08:42:09Z"
+      "d": "2026-12-02T08:26:08Z"
     },
     {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.11687.260f621-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-gradle-9.x",
-      "d": "2026-11-23T08:14:01Z"
+      "d": "2026-12-02T08:26:07Z"
     },
     {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.11672.96e7d89-SNAPSHOT",
@@ -10569,7 +10575,7 @@
       "v": "merge-mps20261.2026.1.11766.b9fb632-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-30T14:38:32Z"
+      "d": "2026-12-02T08:26:03Z"
     },
     {
       "v": "merge-mps20261.2026.1.11733.0623961-SNAPSHOT",
@@ -10581,7 +10587,7 @@
       "v": "merge-mps20261.2026.1.11701.1188ae1-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-24T09:31:00Z"
+      "d": "2026-12-02T08:26:02Z"
     },
     {
       "v": "merge-mps20261.2026.1.11680.630c24f-SNAPSHOT",
@@ -10881,19 +10887,19 @@
       "v": "merge-mps20261.2025.1.11746.721a07b-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-27T13:14:45Z"
+      "d": "2026-12-02T08:25:59Z"
     },
     {
       "v": "merge-mps20261.2025.1.11721.a6c2d0e-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-26T10:44:37Z"
+      "d": "2026-12-02T08:25:58Z"
     },
     {
       "v": "merge-mps20261.2025.1.11697.d89ede0-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-23T10:54:47Z"
+      "d": "2026-12-02T08:25:57Z"
     },
     {
       "v": "merge-mps20261.2025.1.11675.07fd98d-SNAPSHOT",
@@ -11127,13 +11133,13 @@
       "v": "merge-mps20251.2025.1.11765.471de0a-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-30T13:46:45Z"
+      "d": "2026-12-02T08:25:54Z"
     },
     {
       "v": "merge-mps20251.2025.1.11695.5006d28-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-23T09:39:21Z"
+      "d": "2026-12-02T08:25:54Z"
     },
     {
       "v": "merge-mps20251.2025.1.11673.de70163-SNAPSHOT",
@@ -11469,13 +11475,13 @@
       "v": "merge-mps20251.2024.1.11692.e0732dc-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-23T09:11:48Z"
+      "d": "2026-12-02T08:25:50Z"
     },
     {
       "v": "merge-mps20251.2024.1.11688.4d5aa9b-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-23T08:38:29Z"
+      "d": "2026-12-02T08:25:49Z"
     },
     {
       "v": "merge-mps20251.2024.1.11685.40cc3aa-SNAPSHOT",
@@ -12345,13 +12351,13 @@
       "v": "merge-master.2026.1.11774.2764319-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
-      "d": "2026-11-30T22:27:34Z"
+      "d": "2026-12-02T08:25:44Z"
     },
     {
       "v": "merge-master.2026.1.11737.b975509-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
-      "d": "2026-11-26T16:33:26Z"
+      "d": "2026-12-02T08:25:43Z"
     },
     {
       "v": "merge-master.2026.1.10993.9bd2ba8-SNAPSHOT",
@@ -12699,7 +12705,7 @@
       "v": "features-arimer-v263.9999.9.11684.7cc8350-SNAPSHOT",
       "pre": true,
       "branch": "features-arimer-v263",
-      "d": "2026-11-23T08:09:33Z"
+      "d": "2026-12-02T08:25:40Z"
     },
     {
       "v": "features-arimer-v263.9999.9.11668.8dcb916-SNAPSHOT",
@@ -13347,31 +13353,31 @@
       "v": "feature-shared-interpreter-scopes.2025.1.11786.b899a51-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-12-01T08:46:14Z"
+      "d": "2026-12-02T08:25:39Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11785.1ded16d-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-12-01T08:11:15Z"
+      "d": "2026-12-02T08:25:38Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11784.30b2aa6-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-12-01T08:01:54Z"
+      "d": "2026-12-02T08:25:37Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11783.0fb360e-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-12-01T07:54:54Z"
+      "d": "2026-12-02T08:25:37Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11782.f143517-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-12-01T07:48:47Z"
+      "d": "2026-12-02T08:25:36Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11768.bc84446-SNAPSHOT",
@@ -13383,31 +13389,31 @@
       "v": "feature-shared-interpreter-scopes.2025.1.11767.79706ff-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-11-30T15:03:23Z"
+      "d": "2026-12-02T08:25:35Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11763.77c25bc-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-11-30T11:27:07Z"
+      "d": "2026-12-02T08:25:34Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11760.7117593-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-11-30T09:50:27Z"
+      "d": "2026-12-02T08:25:34Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11749.56dc868-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-11-27T16:24:24Z"
+      "d": "2026-12-02T08:25:33Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11748.889d50f-SNAPSHOT",
       "pre": true,
       "branch": "feature-shared-interpreter-scopes",
-      "d": "2026-11-27T16:19:46Z"
+      "d": "2026-12-02T08:25:32Z"
     },
     {
       "v": "feature-shared-interpreter-scopes.2025.1.11745.a32e1fa-SNAPSHOT",
@@ -13881,7 +13887,7 @@
       "v": "feature-list-improvements.2025.1.11761.0ad16d1-SNAPSHOT",
       "pre": true,
       "branch": "feature-list-improvements",
-      "d": "2026-11-30T09:51:45Z"
+      "d": "2026-12-02T08:25:30Z"
     },
     {
       "v": "feature-list-improvements.2025.1.11759.2eb5585-SNAPSHOT",
@@ -13905,13 +13911,13 @@
       "v": "feature-list-improvements.2025.1.11715.f6c2dae-SNAPSHOT",
       "pre": true,
       "branch": "feature-list-improvements",
-      "d": "2026-11-25T13:26:00Z"
+      "d": "2026-12-02T08:25:29Z"
     },
     {
       "v": "feature-list-improvements.2025.1.11708.3049c87-SNAPSHOT",
       "pre": true,
       "branch": "feature-list-improvements",
-      "d": "2026-11-25T10:36:36Z"
+      "d": "2026-12-02T08:25:28Z"
     },
     {
       "v": "feature-list-improvements.2025.1.11568.8a03b3f-SNAPSHOT",
@@ -14073,19 +14079,19 @@
       "v": "feature-genjava_test_node_urls_2054.2025.1.11787.137b972-SNAPSHOT",
       "pre": true,
       "branch": "feature-genjava_test_node_urls_2054",
-      "d": "2026-12-01T10:45:55Z"
+      "d": "2026-12-02T08:25:26Z"
     },
     {
       "v": "feature-genjava_test_node_urls_2054.2025.1.11731.071a252-SNAPSHOT",
       "pre": true,
       "branch": "feature-genjava_test_node_urls_2054",
-      "d": "2026-11-26T13:58:55Z"
+      "d": "2026-12-02T08:25:25Z"
     },
     {
       "v": "feature-genjava_test_node_urls_2054.2025.1.11707.4e3b2ee-SNAPSHOT",
       "pre": true,
       "branch": "feature-genjava_test_node_urls_2054",
-      "d": "2026-11-25T10:06:00Z"
+      "d": "2026-12-02T08:25:25Z"
     },
     {
       "v": "feature-genjava_test_node_urls_2054.2025.1.11659.ce7040b-SNAPSHOT",
@@ -14493,7 +14499,7 @@
       "v": "feature-conventional_commits_2062.2024.1.11726.53a8edb-SNAPSHOT",
       "pre": true,
       "branch": "feature-conventional_commits_2062",
-      "d": "2026-11-26T13:48:06Z"
+      "d": "2026-12-02T08:25:20Z"
     },
     {
       "v": "feature-config_combination_logic_1794.2024.1.10616.ad4b8c0-SNAPSHOT",
@@ -14553,13 +14559,13 @@
       "v": "feature-collection_literal_type_constraint_entry.2025.1.11728.414a472-SNAPSHOT",
       "pre": true,
       "branch": "feature-collection_literal_type_constraint_entry",
-      "d": "2026-11-26T13:49:54Z"
+      "d": "2026-12-02T08:25:19Z"
     },
     {
       "v": "feature-collection_literal_type_constraint_entry.2025.1.11725.d9110fe-SNAPSHOT",
       "pre": true,
       "branch": "feature-collection_literal_type_constraint_entry",
-      "d": "2026-11-26T13:31:28Z"
+      "d": "2026-12-02T08:25:18Z"
     },
     {
       "v": "feature-clean-up-setup.2021.1.5692.53a1c87",

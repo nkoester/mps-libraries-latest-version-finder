@@ -5,21 +5,26 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-02T08:25:12.742Z",
-  "total": 3335,
-  "released": 2112,
-  "stable": 2107,
-  "preRelease": 5,
-  "branchCount": 1223,
-  "branches": 268,
+  "generatedAt": "2026-12-03T04:41:07.963Z",
+  "total": 3364,
+  "released": 2115,
+  "stable": 2109,
+  "preRelease": 6,
+  "branchCount": 1249,
+  "branches": 274,
   "lines": [
     {
       "line": "9999.9",
       "latest": "9999.9.26697.2b07707",
       "latestIsPreRelease": false,
-      "total": 433,
+      "total": 434,
       "stable": 428,
       "versions": [
+        {
+          "v": "9999.9.27026.adcaada-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-03T03:03:05Z"
+        },
         {
           "v": "9999.9.27022.7c9b3e8-SNAPSHOT",
           "pre": true,
@@ -2190,11 +2195,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27025.b180549",
+      "latest": "2026.1.27028.5b73fea",
       "latestIsPreRelease": false,
-      "total": 49,
-      "stable": 49,
+      "total": 50,
+      "stable": 50,
       "versions": [
+        {
+          "v": "2026.1.27028.5b73fea",
+          "pre": false,
+          "d": "2026-12-03T03:29:10Z"
+        },
         {
           "v": "2026.1.27025.b180549",
           "pre": false,
@@ -2441,15 +2451,20 @@
           "d": "2026-06-29T14:48:04Z"
         }
       ],
-      "latestDate": "2026-12-02T03:33:10Z"
+      "latestDate": "2026-12-03T03:29:10Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27023.43a24d4",
+      "latest": "2025.1.27027.ccc9744",
       "latestIsPreRelease": false,
-      "total": 277,
-      "stable": 277,
+      "total": 278,
+      "stable": 278,
       "versions": [
+        {
+          "v": "2025.1.27027.ccc9744",
+          "pre": false,
+          "d": "2026-12-03T03:28:13Z"
+        },
         {
           "v": "2025.1.27023.43a24d4",
           "pre": false,
@@ -3836,7 +3851,7 @@
           "d": "2025-04-29T17:23:19Z"
         }
       ],
-      "latestDate": "2026-12-02T03:32:06Z"
+      "latestDate": "2026-12-03T03:28:13Z"
     },
     {
       "line": "2024.3",
@@ -11660,6 +11675,30 @@
       "d": "2025-10-09T05:55:24Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2897.4e617fe-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-03T00:05:34Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2893.f3b4eac-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-02T15:32:34Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2876.4ae6c78-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-02T12:48:35Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2869.ab01f74-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-02T09:50:36Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2866.7cc3334-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -12218,6 +12257,18 @@
       "d": "2026-08-10T14:04:09Z"
     },
     {
+      "v": "renovate-maintenance-mps20261-patch-mps.2026.1.2886.04245f9-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20261-patch-mps",
+      "d": "2026-12-02T14:16:14Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20261-patch-mps.2026.1.2883.c894c13-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20261-patch-mps",
+      "d": "2026-12-02T13:36:09Z"
+    },
+    {
       "v": "renovate-maintenance-mps20251-third-party-minor.2025.1.24879.1b419e2-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-third-party-minor",
@@ -12612,6 +12663,18 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-mps251",
       "d": "2026-07-29T04:18:56Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-mps.2025.1.2881.35b31b7-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-mps",
+      "d": "2026-12-02T13:29:52Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-mps.2025.1.2877.b195969-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-mps",
+      "d": "2026-12-02T12:50:16Z"
     },
     {
       "v": "renovate-maintenance-mps20251-org.commonmark-commonmark-0.x.2025.1.24647.9a4bd40-SNAPSHOT",
@@ -13728,6 +13791,24 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-07-08T03:43:17Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2888.fc584a2-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-02T14:22:10Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2882.c9841e2-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-02T13:32:40Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2868.1564bf2-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-02T09:47:45Z"
     },
     {
       "v": "merge-mps20261.2026.1.2864.5a76e90-SNAPSHOT",
@@ -15518,6 +15599,30 @@
       "d": "2025-10-08T18:07:56Z"
     },
     {
+      "v": "merge-master.9999.9.2890.c16c12a-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-02T14:45:40Z"
+    },
+    {
+      "v": "merge-master.9999.9.2885.b88267a-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-02T14:04:43Z"
+    },
+    {
+      "v": "merge-master.9999.9.2880.2b0fa22-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-02T13:01:48Z"
+    },
+    {
+      "v": "merge-master.9999.9.2872.989c348-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-02T10:34:54Z"
+    },
+    {
       "v": "merge-master.9999.9.2858.73f1eb5-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -15594,6 +15699,48 @@
       "pre": true,
       "branch": "ignore-flaky-test",
       "d": "2026-02-05T09:29:52Z"
+    },
+    {
+      "v": "hyperlink-underliner-focus.2026.1.2892.482c45d-SNAPSHOT",
+      "pre": true,
+      "branch": "hyperlink-underliner-focus",
+      "d": "2026-12-02T15:14:57Z"
+    },
+    {
+      "v": "hyperlink-underliner-focus.2026.1.2884.bb4e9d9-SNAPSHOT",
+      "pre": true,
+      "branch": "hyperlink-underliner-focus",
+      "d": "2026-12-02T14:02:52Z"
+    },
+    {
+      "v": "hyperlink-underliner-focus.2026.1.2874.61d3ea1-SNAPSHOT",
+      "pre": true,
+      "branch": "hyperlink-underliner-focus",
+      "d": "2026-12-02T11:14:08Z"
+    },
+    {
+      "v": "hyperlink-underliner-focus.2026.1.2873.ed94f77-SNAPSHOT",
+      "pre": true,
+      "branch": "hyperlink-underliner-focus",
+      "d": "2026-12-02T10:36:31Z"
+    },
+    {
+      "v": "fix-viewmodel-sync-under-read-access.2025.1.2895.de7afaf-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-viewmodel-sync-under-read-access",
+      "d": "2026-12-02T16:37:19Z"
+    },
+    {
+      "v": "fix-viewmodel-sync-under-read-access.2025.1.2894.44b868a-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-viewmodel-sync-under-read-access",
+      "d": "2026-12-02T15:45:55Z"
+    },
+    {
+      "v": "fix-viewmodel-sync-under-read-access.2025.1.2891.e03d11e-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-viewmodel-sync-under-read-access",
+      "d": "2026-12-02T15:06:00Z"
     },
     {
       "v": "fix-viewmodel-headless-writes.2025.1.2766.b065d45-SNAPSHOT",
@@ -16964,6 +17111,12 @@
       "d": "2026-11-05T09:57:58Z"
     },
     {
+      "v": "doc-aspect-tool-window.2026.1.2871.ef284c6-SNAPSHOT",
+      "pre": true,
+      "branch": "doc-aspect-tool-window",
+      "d": "2026-12-02T10:04:58Z"
+    },
+    {
       "v": "doc-aspect-tool-window.2026.1.2867.fa2d3ab-SNAPSHOT",
       "pre": true,
       "branch": "doc-aspect-tool-window",
@@ -16974,6 +17127,12 @@
       "pre": false,
       "branch": "cleanup",
       "d": "2024-07-27T17:08:20Z"
+    },
+    {
+      "v": "claude-project-thread-ywhmil.2024.1.2889.90e8a6d-SNAPSHOT",
+      "pre": true,
+      "branch": "claude-project-thread-ywhmil",
+      "d": "2026-12-02T14:33:13Z"
     },
     {
       "v": "claude-fix-f1re-file-editor-headless.2025.1.2837.71c0341-SNAPSHOT",
@@ -17328,6 +17487,12 @@
       "pre": false,
       "branch": "bugfix-pointer_to_arraytype",
       "d": "2024-06-17T14:13:29Z"
+    },
+    {
+      "v": "bugfix-optional-cell-generator-improvements.2026.1.2896.9babed1-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-optional-cell-generator-improvements",
+      "d": "2026-12-02T23:35:43Z"
     },
     {
       "v": "bugfix-only_update_documentation_when_selection_changes.2021.3.24546.effde06",
@@ -18054,6 +18219,12 @@
       "pre": true,
       "branch": "artem-use-editor-nav",
       "d": "2026-10-24T04:23:55Z"
+    },
+    {
+      "v": "artem-temp-module.9999.9.2870.d4b631d-SNAPSHOT",
+      "pre": true,
+      "branch": "artem-temp-module",
+      "d": "2026-12-02T10:03:46Z"
     },
     {
       "v": "artem-temp-module.9999.9.2838.bf706a9-SNAPSHOT",

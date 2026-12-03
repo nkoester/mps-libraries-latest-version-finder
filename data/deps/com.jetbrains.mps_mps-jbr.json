@@ -10,6 +10,12 @@
         "25.0.4.1-b508.41"
       ]
     ],
+    "2026.1.3": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.4.1-b329.142"
+      ]
+    ],
     "2026.1.2": [
       [
         "com.jetbrains.jdk_jbr_jcef",
@@ -50,6 +56,12 @@
       [
         "com.jetbrains.jdk_jbr_jcef",
         "21.0.8-b1038.71"
+      ]
+    ],
+    "2025.1.6": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "21.0.9-b1038.91"
       ]
     ],
     "2025.1.5": [
@@ -194,6 +206,24 @@
       [
         "com.jetbrains.jdk_jbr_jcef",
         "17.0.12-b1000.54"
+      ]
+    ],
+    "263.8311.510": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.102"
+      ]
+    ],
+    "263.8311.508": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.102"
+      ]
+    ],
+    "263.8311.505": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.102"
       ]
     ],
     "263.8311.504": [
