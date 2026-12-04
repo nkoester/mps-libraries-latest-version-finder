@@ -681,6 +681,12 @@
       .chain-note .lg-untested::before {
         border-top-style: dashed;
       }
+      .chain-note .lg-source::before {
+        border-top-style: dashed;
+      }
+      .chain-note .lg-pruned::before {
+        border-top-color: var(--signal);
+      }
       .chain-note .lg-dotted::before {
         border-top-style: dotted;
         border-top-width: 1.5px;
@@ -744,6 +750,21 @@
       }
       .chain .ce.implicit {
         stroke-dasharray: 1.5 3;
+      }
+      /* All versions: build-branch subheading of MPS prerelease builds. */
+      .vsub {
+        margin: 10px 0 4px;
+        font-size: 11.5px;
+        color: var(--ink-3);
+      }
+      /* A development build -> the MPS build its build script pins. */
+      .chain .ce.source {
+        stroke-dasharray: 7 2.5;
+      }
+      .chain .ce.source.pruned,
+      .chain .cn.pruned > rect {
+        stroke: var(--signal);
+        stroke-dasharray: 3 3;
       }
       .chain .ce.hot {
         stroke: var(--accent);
@@ -1678,6 +1699,11 @@
               ><input type="checkbox" id="q-snap" checked /> hide
               SNAPSHOTs</label
             >
+            <label
+              title="com.jetbrains.mps:mps-prerelease build numbers, e.g. 263.8311.516"
+              ><input type="checkbox" id="q-mps-pre" checked /> hide MPS
+              prerelease</label
+            >
             <button class="btn btn--clear" id="q-clear" disabled>
               clear all
             </button>
@@ -1973,6 +1999,7 @@
         pluginContract,
         mpsLineOfTested,
         inVersionRange,
+        lineSchemeOf,
       } from "./versions-lib.js";
 
       /** Release lines given visual priority in the picker. Edit to taste. */
@@ -1989,9 +2016,16 @@
         "org.mpsqa_all-in-one",
         "de.itemis.mps_extensions",
         "com.jetbrains_mps",
+        "com.jetbrains.mps_mps-prerelease",
       ];
 
       const MPS_SLUG = "com.jetbrains_mps";
+      /**
+       * MPS prerelease builds (`263.8311.516`): what the development line
+       * builds against, so they stand in for MPS on it and only there.
+       */
+      const MPS_PRERELEASE_SLUG = "com.jetbrains.mps_mps-prerelease";
+      const MPS_PRERELEASE_LINE = "9999.9";
       const PLUGIN_SLUG = "de.itemis.mps_mps-gradle-plugin";
       /** Plugin marker of `id("de.itemis.mps.gradle.common")`. */
       const PLUGIN_MARKER_SLUG =
@@ -2182,7 +2216,10 @@
           // and the tooling contract their version lists.
           await Promise.all(
             state.libraries
-              .filter((l) => isRuntime(l) || isTool(l))
+              .filter(
+                (l) =>
+                  isRuntime(l) || isTool(l) || l.slug === MPS_PRERELEASE_SLUG,
+              )
               .map((l) => ensureData(l.slug).catch(() => null)),
           );
           state.selected = defaultLine();
@@ -2409,7 +2446,11 @@
           ? `<span class="lead">Development</span> builds <span class="dim">(${esc(line)})</span>`
           : `<span class="lead">Latest</span> for MPS ${esc(line)}`;
 
-        const mpsLibraries = state.libraries.filter(isMpsLibrary);
+        const mpsLibraries = state.libraries.filter(
+          (library) =>
+            isMpsLibrary(library) &&
+            expectedOn(library, line, (slug) => present.has(slug)),
+        );
         const missing = mpsLibraries.filter(
           (library) => library.ok && !present.has(library.slug),
         );
@@ -2500,7 +2541,7 @@
             <article class="node inspectable" ${delay}${inspectAttrs(library, latest)}>
                 <div class="coord">
                     ${coordCells(library, latest, { pre: latestIsPreRelease })}
-                    ${latestIsPreRelease ? '<span class="tag">pre-release</span>' : ""}
+                    ${targetTag(library.slug, latest) || (latestIsPreRelease ? '<span class="tag">pre-release</span>' : "")}
                     ${coordDate(entry.latestDate)}
                 </div>
                 <div class="acts">
@@ -3034,6 +3075,39 @@
         state.libraries.findIndex((library) => library.slug === slug);
 
       /**
+       * Whether a line is expected to have a build of this library: MPS
+       * prerelease builds only exist for the development line, and there
+       * they stand in for MPS.
+       */
+      function expectedOn(library, line, has) {
+        if (library.slug === MPS_PRERELEASE_SLUG)
+          return line === MPS_PRERELEASE_LINE;
+        if (library.slug === MPS_SLUG) return !has(MPS_PRERELEASE_SLUG);
+        return true;
+      }
+
+      /** An MPS prerelease build no longer in the repository (it prunes old ones). */
+      function isPruned(slug, version) {
+        if (slug !== MPS_PRERELEASE_SLUG || !version) return false;
+        const data = state.fullData.get(slug);
+        return Boolean(
+          data &&
+            !data.lines.some((line) =>
+              line.versions.some((entry) => entry.v === version),
+            ),
+        );
+      }
+
+      /** `263.8311.516` -> a "prerelease → 2026.3" tag; empty for anything else. */
+      function targetTag(slug, version) {
+        if (slug !== MPS_PRERELEASE_SLUG) return "";
+        const target = mpsLineOfTested(version)?.line;
+        return target
+          ? `<span class="tag" title="MPS build ${esc(version)}: a prerelease of MPS ${esc(target)}">prerelease → ${esc(target)}</span>`
+          : "";
+      }
+
+      /**
        * Layered drawing of what the latest build of each library in the selected
        * line declares: dependents on top, their dependencies below.
        */
@@ -3212,6 +3286,11 @@
           return `${a} resolves ${b} ${version} at build time (${status}); not declared in its POM`;
         if (kind === "implicit")
           return `${a} is built against MPS ${version}; not declared in its POM`;
+        if (kind === "source")
+          return (
+            `${a} is built against ${b} ${version}; pinned in its build script, not declared in its POM` +
+            (isPruned(to, version) ? "; that build is pruned from the repository" : "")
+          );
         if (kind !== "runtime") return `${a} needs ${b} ≥ ${version}`;
         return runtime.exact
           ? `${a} is made for ${b} ${version}`
@@ -3230,6 +3309,19 @@
           parts.push(
             '<span class="lg lg-dotted">implicit non-POM dependency</span>',
           );
+        if (kinds.has("source"))
+          parts.push(
+            '<span class="lg lg-source">pinned in build script</span>',
+          );
+        if (
+          edges.some(
+            ([, to, version, kind]) =>
+              kind === "source" && isPruned(to, version),
+          )
+        )
+          parts.push(
+            '<span class="lg lg-source lg-pruned">pinned build pruned from repo</span>',
+          );
         const tooling = edges.find(([, , , kind]) => kind === "tooling");
         if (tooling)
           parts.push(
@@ -3246,11 +3338,13 @@
           : "";
       }
 
-      function edgeClass([, , , kind, status], runtime) {
+      function edgeClass([, to, version, kind, status], runtime) {
         if (kind === "implicit") return "ce implicit";
         if (kind === "tooling")
           return status === "tested" ? "ce tooling" : "ce tooling untested";
         if (kind === "backend") return "ce tooling backend";
+        if (kind === "source")
+          return isPruned(to, version) ? "ce source pruned" : "ce source";
         if (kind === "runtime" && !runtime.exact) return "ce fallback";
         return "ce";
       }
@@ -3655,6 +3749,7 @@
               (library) =>
                 library.ok &&
                 isMpsLibrary(library) &&
+                expectedOn(library, line, (slug) => graph.latest[slug]) &&
                 !graph.latest[library.slug],
             );
         const view = (value, text, title) =>
@@ -3782,11 +3877,14 @@
         return depsFiles.get(slug);
       }
 
+      // A pruned MPS prerelease build has no POM left; MPS declares nothing anyway.
       const depsOf = (slug, version) =>
-        loadDeps(slug).then(
-          (versions) => versions[version],
-          () => null,
-        );
+        isPruned(slug, version)
+          ? Promise.resolve([])
+          : loadDeps(slug).then(
+              (versions) => versions[version],
+              () => null,
+            );
 
       function latestIn(slug, line) {
         return (
@@ -3797,7 +3895,9 @@
 
       /** How a required minimum relates to what the line currently offers. */
       function lineStatus(slug, version) {
-        const line = lineOf(version);
+        if (isPruned(slug, version))
+          return `<span class="bad">pruned from the repository</span>`;
+        const line = lineOf(version, lineSchemeOf(bySlug(slug)));
         const latest = line ? latestIn(slug, line) : null;
         if (!latest)
           return `<span class="bad">no ${esc(line ?? "")} build in the index</span>`;
@@ -3871,8 +3971,9 @@
         }
         const edges = [];
         for (const [slug, v] of Object.entries(latest)) {
-          for (const [dep, min] of (await depsOf(slug, v)) ?? []) {
-            if (latest[dep] && dep !== slug) edges.push([slug, dep, min]);
+          for (const [dep, min, kind] of (await depsOf(slug, v)) ?? []) {
+            if (latest[dep] && dep !== slug)
+              edges.push(kind ? [slug, dep, min, kind] : [slug, dep, min]);
           }
         }
         addImplicitEdges(latest, edges);
@@ -3899,17 +4000,21 @@
                   over: (l) => l.groupId,
                   fitSub: true,
                   sub: (l, v) =>
-                    l.slug === library.slug ||
-                    l.slug === JBR_PRIMARY ||
-                    free.has(l.slug)
-                      ? v
-                      : `≥ ${v}`,
+                    isPruned(l.slug, v)
+                      ? `${v} · pruned from repo`
+                      : l.slug === library.slug ||
+                          l.slug === JBR_PRIMARY ||
+                          free.has(l.slug)
+                        ? v
+                        : `≥ ${v}`,
                   nodeClass: (l) =>
                     l.slug === library.slug
                       ? " root"
                       : free.has(l.slug)
                         ? " free"
-                        : "",
+                        : isPruned(l.slug, latest[l.slug])
+                          ? " pruned"
+                          : "",
                   edgeExtra: ([from]) => (free.has(from) ? " free" : ""),
                   nodeAct: () => false,
                   verb: "show in the list",
@@ -4110,7 +4215,7 @@
         );
         if (inspecting !== token) return;
 
-        const line = lineOf(version);
+        const line = lineOf(version, lineSchemeOf(bySlug(slug)));
         const ordered = required
           .filter((entry) => bySlug(entry.slug))
           .sort((a, b) => rankOf(a.slug) - rankOf(b.slug));
@@ -4362,11 +4467,14 @@
         return html.replace(/\u0001/g, "<mark>").replace(/\u0002/g, "</mark>");
       }
 
-      function renderHits(terms, from, to, hideSnapshots) {
+      function renderHits(terms, from, to, hideSnapshots, hideMpsPrerelease) {
         const dated = Boolean(from || to);
         const byTerms = searchIndex.filter(
           (entry) =>
             !(hideSnapshots && isSnapshot(entry.v)) &&
+            !(
+              hideMpsPrerelease && entry.library.slug === MPS_PRERELEASE_SLUG
+            ) &&
             terms.every((term) => entry.hay.includes(term)),
         );
         const matches = byTerms.filter((entry) =>
@@ -4444,9 +4552,16 @@
         const from = $("q-from").value;
         const to = $("q-to").value;
         const hideSnapshots = $("q-snap").checked;
+        const hideMpsPrerelease = $("q-mps-pre").checked;
         // Enabled while there is something to reset to the defaults.
         $("q-clear-dates").disabled = !(from || to);
-        $("q-clear").disabled = !(terms.length || from || to || !hideSnapshots);
+        $("q-clear").disabled = !(
+          terms.length ||
+          from ||
+          to ||
+          !hideSnapshots ||
+          !hideMpsPrerelease
+        );
         // The checkbox only narrows a search; on its own it lists nothing.
         if (terms.length === 0 && !from && !to) {
           setSearching(false);
@@ -4469,17 +4584,19 @@
             $("q").value.trim().toLowerCase() !== query ||
             $("q-from").value !== from ||
             $("q-to").value !== to ||
-            $("q-snap").checked !== hideSnapshots
+            $("q-snap").checked !== hideSnapshots ||
+            $("q-mps-pre").checked !== hideMpsPrerelease
           )
             return;
         }
-        renderHits(terms, from, to, hideSnapshots);
+        renderHits(terms, from, to, hideSnapshots, hideMpsPrerelease);
       }
 
       $("q").addEventListener("input", runSearch);
       $("q-from").addEventListener("change", runSearch);
       $("q-to").addEventListener("change", runSearch);
       $("q-snap").addEventListener("change", runSearch);
+      $("q-mps-pre").addEventListener("change", runSearch);
       $("q-clear-dates").addEventListener("click", () => {
         $("q-from").value = "";
         $("q-to").value = "";
@@ -4490,6 +4607,7 @@
         $("q-from").value = "";
         $("q-to").value = "";
         $("q-snap").checked = true;
+        $("q-mps-pre").checked = true;
         runSearch();
         $("q").focus();
       });
@@ -4661,7 +4779,7 @@
                       renderVersion: (text) =>
                         `<span class="hit-text">${mark(text, terms)}</span>`,
                     })}
-                    ${tag}
+                    ${targetTag(library.slug, entry.v) || tag}
                 </div>
                 <span class="acts">${entryActs(library, entry)}</span>
             </div>`;
@@ -4798,12 +4916,28 @@
           key === "__branch"
             ? (data.branchBuilds ?? [])
             : (data.lines.find((line) => line.line === key)?.versions ?? []);
+        // MPS prerelease builds come from several build branches at once
+        // (`263.7307.*`, `263.8311.*`); newest first already groups them, so
+        // a subheading goes where the branch changes.
+        const branchOfBuild = (v) =>
+          library.slug === MPS_PRERELEASE_SLUG
+            ? v.split(".").slice(0, 2).join(".")
+            : null;
+        let previousBranch = null;
         body.innerHTML = source
           .filter(
             (entry) =>
               (pre || !entry.pre) && !(hideSnapshots && isSnapshot(entry.v)),
           )
-          .map((entry) => vrow(library, entry))
+          .map((entry) => {
+            const branch = branchOfBuild(entry.v);
+            const heading =
+              branch && branch !== previousBranch
+                ? `<p class="vsub">build branch <code>${esc(branch)}</code> · MPS ${esc(mpsLineOfTested(entry.v)?.line ?? "")}</p>`
+                : "";
+            previousBranch = branch;
+            return heading + vrow(library, entry);
+          })
           .join("");
         body.dataset.filled = "true";
       }

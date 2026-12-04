@@ -15,6 +15,12 @@
 const PRE_RELEASE_RE =
   /(?:^|[.\-_+])(snapshot|alpha|beta|rc\d*|eap\d*|m\d+|pre|preview|dev|nightly)(?:[.\-_+]?\d+)?$/i;
 
+/**
+ * An MPS build number (`263.8311.516`): the IntelliJ branch (`263` = 2026.3),
+ * the build and its patch. MPS publishes these as com.jetbrains.mps:mps-prerelease.
+ */
+const MPS_BUILD_RE = /^\d{3}\.\d+\.\d+$/;
+
 /** Leading `<major>.<minor>`, e.g. `2024.1.3193.ccbdc48` -> `2024.1`. */
 const LINE_RE = /^(\d+)\.(\d+)/;
 
@@ -111,6 +117,8 @@ export function snapshotFileVersion(metadataXml, extension) {
  * grouped by major version.
  */
 export function lineOf(version, scheme = 'mps') {
+  // MPS prerelease builds are what the development lines build against.
+  if (scheme === 'prerelease') return MPS_BUILD_RE.test(version) ? '9999.9' : null;
   if (scheme === 'java') return version.match(JAVA_LINE_RE)?.[1] ?? null;
   if (scheme === 'major') {
     const major = version.match(/^(\d+)\./)?.[1];
@@ -195,7 +203,7 @@ export function buildLibraryData(rawVersions, { lineScheme = 'mps', discouraged 
     seen.add(version);
     all.push({
       v: version,
-      pre: isPreRelease(version),
+      pre: lineScheme === 'prerelease' || isPreRelease(version),
       line: lineOf(version, lineScheme),
       branch: branchOf(version),
     });

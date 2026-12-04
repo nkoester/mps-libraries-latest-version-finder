@@ -7,6 +7,13 @@
     "changelog": "https://www.jetbrains.com/mps/whatsnew/"
   },
   {
+    "groupId": "com.jetbrains.mps",
+    "artifactId": "mps-prerelease",
+    "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/jetbrains/mps/mps-prerelease/maven-metadata.xml",
+    "repo": "JetBrains/MPS",
+    "lineScheme": "prerelease"
+  },
+  {
     "groupId": "de.itemis.mps",
     "artifactId": "extensions",
     "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/de/itemis/mps/extensions/maven-metadata.xml",
@@ -18,6 +25,7 @@
     "artifactId": "platform",
     "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/mbeddr/platform/maven-metadata.xml",
     "repo": "mbeddr/mbeddr.core",
+    "pinFiles": ["subprojects/com.mbeddr/build.gradle", "subprojects/com.mbeddr/platform/build.gradle"],
     "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md"
   },
   {
@@ -25,6 +33,7 @@
     "artifactId": "mbeddr",
     "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/mbeddr/mbeddr/maven-metadata.xml",
     "repo": "mbeddr/mbeddr.core",
+    "pinFiles": ["subprojects/com.mbeddr/build.gradle", "subprojects/com.mbeddr/platform/build.gradle"],
     "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md"
   },
   {

@@ -7,6 +7,9 @@
  *   data/deps/graph.json       edges between the latest builds of every line
  *   data/deps/mps-jbr.json     MPS version -> the JBR build it is made for
  *
+ * Development builds also get the MPS build they were compiled against,
+ * from data/deps/mps-pins.json (fetch-mps-pins.mjs), as `[slug, version, 'source']`.
+ *
  * The MPS -> JBR link is not in the MPS POM. Since 2023.3.1 a marker artifact,
  * com.jetbrains.mps:mps-jbr, carries it as its one dependency (on jbr_jcef);
  * older releases fall back to scripts/mps-jbr-legacy.json. Runtime artifacts
@@ -245,6 +248,22 @@ async function main() {
     }
   });
 
+  // Development builds declare no MPS in their POM; fetch-mps-pins.mjs read
+  // the build they were compiled against from their sources. Appended as a
+  // third-element-tagged edge, replacing any earlier copy, only where the POM
+  // itself is known (a pending version stays missing).
+  const pins = (await readJsonIfExists(join(DEPS_DIR, 'mps-pins.json')))?.libraries ?? {};
+  for (const [slug, versions] of Object.entries(pins)) {
+    const cache = caches.get(slug);
+    if (!cache) continue;
+    for (const [version, pin] of Object.entries(versions)) {
+      const declared = cache.versions[version];
+      if (!pin || !Array.isArray(declared)) continue;
+      const [depSlug, depVersion] = pin;
+      cache.versions[version] = [...declared.filter(([dep]) => dep !== depSlug), [depSlug, depVersion, 'source']];
+    }
+  }
+
   const newestFirst = (entries) => Object.fromEntries(entries.sort(([a], [b]) => compareVersions(b, a)));
   let written = 0;
   for (const { library, released, versions, pending } of caches.values()) {
@@ -270,8 +289,8 @@ async function main() {
     for (const { line, latest } of library.lines ?? []) {
       lines[line] ??= { latest: {}, edges: [] };
       lines[line].latest[library.slug] = latest;
-      for (const [depSlug, depVersion] of caches.get(library.slug)?.versions[latest] ?? []) {
-        lines[line].edges.push([library.slug, depSlug, depVersion]);
+      for (const [depSlug, depVersion, kind] of caches.get(library.slug)?.versions[latest] ?? []) {
+        lines[line].edges.push(kind ? [library.slug, depSlug, depVersion, kind] : [library.slug, depSlug, depVersion]);
       }
     }
   }

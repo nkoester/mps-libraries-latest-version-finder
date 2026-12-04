@@ -44,6 +44,12 @@ jobs:
           SNAPSHOTS: ${{ github.event.schedule == '0 5 * * *' && '--snapshots' || '' }}
         run: node scripts/fetch-dates.mjs --max 400 $SNAPSHOTS
 
+      # Incremental: the MPS build each new development (9999.9) build pins,
+      # read from GitHub at the build's commit, at most 150 per run. Before
+      # the POM step, which merges the pins into data/deps.
+      - name: Fetch MPS pins of development builds
+        run: node scripts/fetch-mps-pins.mjs --max 150
+
       # Incremental: only POMs not cached in data/deps yet, at most 150 per
       # run, so the initial backfill spreads over many runs. Also rebuilds
       # data/deps/mps-jbr.json (MPS version -> JBR build).

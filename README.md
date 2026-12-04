@@ -95,6 +95,25 @@ labelled as not being releases.
   separately. They outnumber real releases in some repositories.
 - **`9999.9` and `999.9`** are synthetic development-branch versions, not real
   MPS releases, and are labelled as such.
+- **MPS prerelease builds** (`com.jetbrains.mps:mps-prerelease`, build numbers
+  such as `263.8311.516`) are what the development builds compile against. They
+  form the `9999.9` line, stand in for MPS there, and carry the release they lead
+  to (`263` → "prerelease → 2026.3"). Search hides them by default
+  (**hide MPS prerelease**). The repository prunes old builds; a build that is
+  gone is marked **pruned from repo**.
+
+## MPS pins of development builds
+
+Development-build POMs never declare MPS. `fetch-mps-pins.mjs` reads the pin from
+the library's build script at the commit in the version
+(`9999.9.27026.adcaada-SNAPSHOT` → `adcaada`), via `raw.githubusercontent.com`:
+`gradle/libs.versions.toml` (both catalog forms), `build.gradle(.kts)`, the
+library's `pinFiles` from `scripts/libraries.json`, with `$variables` resolved
+across those files and `gradle.properties`. A commit missing from the library's
+own repository is looked up in the other tracked ones (`com.mbeddr:platform`
+SNAPSHOTs carry MPS-extensions commits). Results are cached in
+`data/deps/mps-pins.json`; `fetch-deps.mjs` merges them into `data/deps/` as
+`[slug, version, "source"]`, drawn as a dashed "pinned in build script" edge.
 
 - **JetBrains Runtime** artifacts are grouped by Java version (`8`, `11`, `17`,
   `21`, `25`), not by MPS line. All three spellings JBR has used are read:
@@ -191,7 +210,7 @@ it.
 
 | Workflow | Schedule | Does |
 | --- | --- | --- |
-| `update-versions.yml` | every 6 h — 05:00, 11:00, 17:00, 23:00 UTC (SNAPSHOT dates re-read at 05:00 only) | fetch metadata, dates and POM dependencies, extract the Gradle plugin contract, check assumptions; commit `versions.json`, `data/` and `scripts/gradle-plugin-compat.json` **only if something changed** |
+| `update-versions.yml` | every 6 h — 05:00, 11:00, 17:00, 23:00 UTC (SNAPSHOT dates re-read at 05:00 only) | fetch metadata, dates, MPS pins of development builds and POM dependencies, extract the Gradle plugin contract, check assumptions; commit `versions.json`, `data/` and `scripts/gradle-plugin-compat.json` **only if something changed** |
 | `monthly-release.yml` | 1st of month, 06:00 UTC | publish one consolidated version list as a GitHub Release |
 
 The update job skips the commit when only the timestamp would change, so
@@ -217,7 +236,8 @@ To adjust the cron timezone, edit the `cron:` line in `update-versions.yml`
 ```bash
 node scripts/fetch-versions.mjs   # refresh versions.json + data/
 node scripts/fetch-dates.mjs      # publication dates (--max <n>, --snapshots, --full)
-node scripts/fetch-deps.mjs       # POM dependencies + MPS -> JBR (--max <n>)
+node scripts/fetch-mps-pins.mjs   # MPS pin of each 9999.9 build, from GitHub (--max <n>|all)
+node scripts/fetch-deps.mjs       # POM dependencies + MPS -> JBR + pins (--max <n>)
 node scripts/extract-gradle-plugin-compat.mjs  # plugin contract (clones 2 public repos)
 node scripts/check-assumptions.mjs             # writes data/assumptions-report.md
 npm run serve                     # http://localhost:8080
