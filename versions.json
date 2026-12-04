@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:15:17.154Z",
+  "generatedAt": "2026-12-08T09:13:15.227Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -172,6 +172,32 @@
       ]
     },
     {
+      "groupId": "com.jetbrains.mps",
+      "artifactId": "mps-prerelease",
+      "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/jetbrains/mps/mps-prerelease/maven-metadata.xml",
+      "repo": "JetBrains/MPS",
+      "lineScheme": "prerelease",
+      "slug": "com.jetbrains.mps_mps-prerelease",
+      "ok": true,
+      "total": 64,
+      "released": 64,
+      "stable": 0,
+      "preRelease": 64,
+      "branchCount": 0,
+      "branches": 0,
+      "dataFile": "data/com.jetbrains.mps_mps-prerelease.json",
+      "lines": [
+        {
+          "line": "9999.9",
+          "latest": "263.8311.537",
+          "latestIsPreRelease": true,
+          "total": 64,
+          "stable": 0,
+          "latestDate": "2026-12-08T09:05:27Z"
+        }
+      ]
+    },
+    {
       "groupId": "de.itemis.mps",
       "artifactId": "extensions",
       "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/de/itemis/mps/extensions/maven-metadata.xml",
@@ -179,37 +205,37 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1431,
-      "released": 886,
-      "stable": 849,
-      "preRelease": 37,
-      "branchCount": 545,
+      "total": 1435,
+      "released": 889,
+      "stable": 851,
+      "preRelease": 38,
+      "branchCount": 546,
       "branches": 96,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.27029.f80aa15-SNAPSHOT",
-          "latestDate": "2026-12-06T15:49:03Z",
+          "latest": "9999.9.27032.518b3e9-SNAPSHOT",
           "latestIsPreRelease": true,
-          "total": 37,
-          "stable": 0
+          "total": 38,
+          "stable": 0,
+          "latestDate": "2026-12-08T03:02:58Z"
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.27030.64a5a91",
-          "latestDate": "2026-12-05T03:24:29Z",
+          "latest": "2026.1.27034.dbee2c5",
           "latestIsPreRelease": false,
-          "total": 30,
-          "stable": 30
+          "total": 31,
+          "stable": 31,
+          "latestDate": "2026-12-08T03:24:39Z"
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.27027.ccc9744",
-          "latestDate": "2026-12-03T03:27:31Z",
+          "latest": "2025.1.27033.0dbbd90",
           "latestIsPreRelease": false,
-          "total": 130,
-          "stable": 130
+          "total": 131,
+          "stable": 131,
+          "latestDate": "2026-12-08T03:24:40Z"
         },
         {
           "line": "2024.3",
@@ -298,14 +324,18 @@
       "artifactId": "platform",
       "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/mbeddr/platform/maven-metadata.xml",
       "repo": "mbeddr/mbeddr.core",
+      "pinFiles": [
+        "subprojects/com.mbeddr/build.gradle",
+        "subprojects/com.mbeddr/platform/build.gradle"
+      ],
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3379,
-      "released": 2118,
-      "stable": 2111,
-      "preRelease": 7,
-      "branchCount": 1261,
+      "total": 3383,
+      "released": 2121,
+      "stable": 2113,
+      "preRelease": 8,
+      "branchCount": 1262,
       "branches": 275,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
@@ -314,24 +344,24 @@
           "latest": "9999.9.26697.2b07707",
           "latestDate": "2026-11-19T11:45:42Z",
           "latestIsPreRelease": false,
-          "total": 435,
+          "total": 436,
           "stable": 428
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.27030.64a5a91",
-          "latestDate": "2026-12-05T03:25:11Z",
+          "latest": "2026.1.27034.dbee2c5",
           "latestIsPreRelease": false,
-          "total": 51,
-          "stable": 51
+          "total": 52,
+          "stable": 52,
+          "latestDate": "2026-12-08T03:25:24Z"
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.27027.ccc9744",
-          "latestDate": "2026-12-03T03:28:13Z",
+          "latest": "2025.1.27033.0dbbd90",
           "latestIsPreRelease": false,
-          "total": 278,
-          "stable": 278
+          "total": 279,
+          "stable": 279,
+          "latestDate": "2026-12-08T03:25:28Z"
         },
         {
           "line": "2024.3",
@@ -444,40 +474,44 @@
       "artifactId": "mbeddr",
       "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/mbeddr/mbeddr/maven-metadata.xml",
       "repo": "mbeddr/mbeddr.core",
+      "pinFiles": [
+        "subprojects/com.mbeddr/build.gradle",
+        "subprojects/com.mbeddr/platform/build.gradle"
+      ],
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_mbeddr",
       "ok": true,
-      "total": 2790,
-      "released": 1938,
-      "stable": 1938,
+      "total": 2797,
+      "released": 1941,
+      "stable": 1941,
       "preRelease": 0,
-      "branchCount": 852,
+      "branchCount": 856,
       "branches": 190,
       "dataFile": "data/com.mbeddr_mbeddr.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.26747.f5e6fd9",
-          "latestDate": "2026-12-05T03:58:05Z",
+          "latest": "9999.9.26751.f5e6fd9",
           "latestIsPreRelease": false,
-          "total": 420,
-          "stable": 420
+          "total": 421,
+          "stable": 421,
+          "latestDate": "2026-12-08T03:58:05Z"
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.26746.7dcd24d",
-          "latestDate": "2026-12-05T03:45:14Z",
+          "latest": "2026.1.26749.7dcd24d",
           "latestIsPreRelease": false,
-          "total": 51,
-          "stable": 51
+          "total": 52,
+          "stable": 52,
+          "latestDate": "2026-12-08T03:45:40Z"
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.26743.dfcaa6a",
-          "latestDate": "2026-12-03T03:49:25Z",
+          "latest": "2025.1.26750.dfcaa6a",
           "latestIsPreRelease": false,
-          "total": 276,
-          "stable": 276
+          "total": 277,
+          "stable": 277,
+          "latestDate": "2026-12-08T03:45:34Z"
         },
         {
           "line": "2024.3",
@@ -1464,17 +1498,17 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.532",
+          "latest": "263.8311.537",
           "latestIsPreRelease": false,
-          "total": 37,
-          "stable": 37
+          "total": 39,
+          "stable": 39
         },
         {
           "line": "263.7307",
           "latest": "263.7307.368",
           "latestIsPreRelease": false,
-          "total": 26,
-          "stable": 26
+          "total": 24,
+          "stable": 24
         },
         {
           "line": "261.27258",

@@ -12,6 +12,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27029.f80aa15-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "source"
       ]
     ],
     "9999.9.11851.f191db4": [
@@ -22,6 +27,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27029.f80aa15-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "source"
       ]
     ],
     "9999.9.11849.a40e8d8": [
@@ -32,6 +42,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27029.f80aa15-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "source"
       ]
     ],
     "9999.9.11843.b50d74d": [
@@ -42,6 +57,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "source"
       ]
     ],
     "9999.9.11836.6518a5e": [
@@ -52,6 +72,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.479",
+        "source"
       ]
     ],
     "9999.9.11834.c445d9a": [
@@ -62,6 +87,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.479",
+        "source"
       ]
     ],
     "9999.9.11822.80469ee": [
@@ -72,6 +102,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.290",
+        "source"
       ]
     ],
     "9999.9.11796.97b2a7c": [
@@ -82,6 +117,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.290",
+        "source"
       ]
     ],
     "9999.9.11777.7570a86": [
@@ -92,6 +132,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.290",
+        "source"
       ]
     ],
     "9999.9.11772.c23836d": [
@@ -102,6 +147,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27017.0150362-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.290",
+        "source"
       ]
     ],
     "9999.9.11705.b860dea": [
@@ -112,6 +162,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.27007.df5a4e9-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.290",
+        "source"
       ]
     ],
     "9999.9.10936.1f10368": [
@@ -122,6 +177,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26559.7732e79"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10928.170886c": [
@@ -132,6 +192,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26543.792ce5c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10907.97bafee": [
@@ -142,6 +207,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26543.792ce5c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10892.5617be5": [
@@ -152,6 +222,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26543.792ce5c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10879.33b95d0": [
@@ -162,6 +237,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26543.792ce5c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10873.94a495f": [
@@ -172,6 +252,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10861.ab87087": [
@@ -182,6 +267,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10847.23ad917": [
@@ -192,6 +282,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10249",
+        "source"
       ]
     ],
     "9999.9.10844.5a3edd3": [
@@ -202,6 +297,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10210",
+        "source"
       ]
     ],
     "9999.9.10841.f846847": [
@@ -212,6 +312,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10210",
+        "source"
       ]
     ],
     "9999.9.10828.a0ceaf3": [
@@ -222,6 +327,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26535.e3fa6d6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10195",
+        "source"
       ]
     ],
     "9999.9.10821.a5cd8b1": [
@@ -232,6 +342,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26517.f1a39c7"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10195",
+        "source"
       ]
     ],
     "9999.9.10819.bee6c32": [
@@ -242,6 +357,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26517.f1a39c7"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10195",
+        "source"
       ]
     ],
     "9999.9.10810.9788afb": [
@@ -252,6 +372,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26517.f1a39c7"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10195",
+        "source"
       ]
     ],
     "9999.9.10794.4b5135f": [
@@ -262,6 +387,11 @@
       [
         "com.mbeddr_platform",
         "2026.1.26532.5b4aae7"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2026.1",
+        "source"
       ]
     ],
     "9999.9.10787.ca5564f": [
@@ -272,6 +402,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26517.f1a39c7"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10129",
+        "source"
       ]
     ],
     "9999.9.10645.ca431cf": [
@@ -282,6 +417,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26517.f1a39c7"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10129",
+        "source"
       ]
     ],
     "9999.9.10639.a67a5cc": [
@@ -292,6 +432,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26509.e087b14"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10129",
+        "source"
       ]
     ],
     "9999.9.10626.a01fef8": [
@@ -302,6 +447,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26509.e087b14"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10125",
+        "source"
       ]
     ],
     "9999.9.10590.cd511af": [
@@ -312,6 +462,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26509.e087b14"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10105",
+        "source"
       ]
     ],
     "9999.9.10572.277334c": [
@@ -322,6 +477,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26504.482e2cf"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10099",
+        "source"
       ]
     ],
     "9999.9.10564.4dcdb58": [
@@ -332,6 +492,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26504.482e2cf"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10099",
+        "source"
       ]
     ],
     "9999.9.10563.c7fc669": [
@@ -342,6 +507,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26493.a448940"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10099",
+        "source"
       ]
     ],
     "9999.9.10555.1ee0dee": [
@@ -352,6 +522,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26493.a448940"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10085",
+        "source"
       ]
     ],
     "9999.9.10542.568cfed": [
@@ -362,6 +537,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26493.a448940"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10085",
+        "source"
       ]
     ],
     "9999.9.10538.61ff2c7": [
@@ -372,6 +552,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26493.a448940"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10085",
+        "source"
       ]
     ],
     "9999.9.10510.0a93329": [
@@ -382,6 +567,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26483.1d8a146"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10000",
+        "source"
       ]
     ],
     "9999.9.10507.45c1c2c": [
@@ -392,6 +582,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26483.1d8a146"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10000",
+        "source"
       ]
     ],
     "9999.9.10493.f0763ef": [
@@ -402,6 +597,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26483.1d8a146"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.359",
+        "source"
       ]
     ],
     "9999.9.10482.953bdcd": [
@@ -412,6 +612,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26483.1d8a146"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.359",
+        "source"
       ]
     ],
     "9999.9.10426.193a637": [
@@ -422,6 +627,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26451.564bb04"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10805",
+        "source"
       ]
     ],
     "9999.9.10338.75ccdef": [
@@ -432,6 +642,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26451.564bb04"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10805",
+        "source"
       ]
     ],
     "9999.9.10321.2e49bf3": [
@@ -442,6 +657,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26451.564bb04"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10317.a6d1e85": [
@@ -452,6 +672,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26441.752fe2c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10309.4853ecf": [
@@ -462,6 +687,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26441.752fe2c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10302.21f8471": [
@@ -472,6 +702,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26441.752fe2c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10248.21f8471": [
@@ -482,6 +717,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26441.752fe2c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10246.1336c02": [
@@ -492,6 +732,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26441.752fe2c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10777",
+        "source"
       ]
     ],
     "9999.9.10161.82242cf": [
@@ -502,6 +747,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10118.50a7f9b": [
@@ -512,6 +762,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10105.a7334d5": [
@@ -522,6 +777,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10090.86fc094": [
@@ -532,6 +792,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10089.a87c8af": [
@@ -542,6 +807,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10081.2e232be": [
@@ -552,6 +822,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26396.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10066.9a64d50": [
@@ -562,6 +837,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10046.d29c011": [
@@ -572,6 +852,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10041.3f918b5": [
@@ -582,6 +867,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.10014.badbad6": [
@@ -592,6 +882,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9972.8bd4dc9": [
@@ -602,6 +897,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9968.e80eadd": [
@@ -612,6 +912,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26391.3b16a84"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9943.a035e14": [
@@ -622,6 +927,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26390.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9941.32b0151": [
@@ -632,6 +942,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26387.7f24448"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9939.e91a528": [
@@ -642,6 +957,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26379.0fd1478"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9937.047a0a7": [
@@ -652,6 +972,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26379.0fd1478"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9912.e677f8e": [
@@ -662,6 +987,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26372.d0ddb1b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9899.e6cf12a": [
@@ -672,6 +1002,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26372.d0ddb1b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9891.14a30cb": [
@@ -682,6 +1017,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26371.d0ddb1b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9867.39449c1": [
@@ -692,6 +1032,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9862.74ad753": [
@@ -702,6 +1047,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10374",
+        "source"
       ]
     ],
     "9999.9.9859.b97c494": [
@@ -712,6 +1062,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10348",
+        "source"
       ]
     ],
     "9999.9.9858.b97c494": [
@@ -722,6 +1077,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10348",
+        "source"
       ]
     ],
     "9999.9.9854.b97c494": [
@@ -732,6 +1092,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10348",
+        "source"
       ]
     ],
     "9999.9.9853.b97c494": [
@@ -742,6 +1107,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10348",
+        "source"
       ]
     ],
     "9999.9.9849.e22b95c": [
@@ -752,6 +1122,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10346",
+        "source"
       ]
     ],
     "9999.9.9846.55f404a": [
@@ -762,6 +1137,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10346",
+        "source"
       ]
     ],
     "9999.9.9832.6a9d562": [
@@ -772,6 +1152,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10346",
+        "source"
       ]
     ],
     "9999.9.9830.65c646f": [
@@ -782,6 +1167,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10345",
+        "source"
       ]
     ],
     "9999.9.9828.4f1a016": [
@@ -792,6 +1182,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10345",
+        "source"
       ]
     ],
     "9999.9.9827.62a6a42": [
@@ -802,6 +1197,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10345",
+        "source"
       ]
     ],
     "9999.9.9819.12096a2": [
@@ -812,6 +1212,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10345",
+        "source"
       ]
     ],
     "9999.9.9813.a513c95": [
@@ -822,6 +1227,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26358.cde7cb6"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10341",
+        "source"
       ]
     ],
     "9999.9.9735.0996129": [
@@ -832,6 +1242,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26324.28c0601"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10232",
+        "source"
       ]
     ],
     "9999.9.9731.07d6346": [
@@ -842,6 +1257,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26324.28c0601"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10232",
+        "source"
       ]
     ],
     "9999.9.9722.4813ec0": [
@@ -852,6 +1272,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26324.28c0601"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10232",
+        "source"
       ]
     ],
     "9999.9.9706.c804c9b": [
@@ -862,6 +1287,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26321.c019224"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10232",
+        "source"
       ]
     ],
     "9999.9.9705.8160a4f": [
@@ -872,6 +1302,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26320.40c99e8"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10232",
+        "source"
       ]
     ],
     "9999.9.9695.f88d3f9": [
@@ -882,6 +1317,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26319.7cb547d"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10196",
+        "source"
       ]
     ],
     "9999.9.9682.455aec2": [
@@ -892,6 +1332,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26309.04b2844"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10196",
+        "source"
       ]
     ],
     "9999.9.9679.0e5039c": [
@@ -902,6 +1347,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26309.04b2844"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10196",
+        "source"
       ]
     ],
     "9999.9.9660.94d7cc0": [
@@ -912,6 +1362,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26309.04b2844"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10180",
+        "source"
       ]
     ],
     "9999.9.9652.af57c15": [
@@ -922,6 +1377,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26303.aa8adce"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10155",
+        "source"
       ]
     ],
     "9999.9.9650.dc1954e": [
@@ -932,6 +1392,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26303.aa8adce"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10137",
+        "source"
       ]
     ],
     "9999.9.9638.808d0f1": [
@@ -942,6 +1407,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26303.aa8adce"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10137",
+        "source"
       ]
     ],
     "9999.9.9635.e2a7f35": [
@@ -952,6 +1422,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26303.aa8adce"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10127",
+        "source"
       ]
     ],
     "9999.9.9622.e2a7f35": [
@@ -962,6 +1437,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26299.d5f4528"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10127",
+        "source"
       ]
     ],
     "9999.9.9600.b2a2b61": [
@@ -972,6 +1452,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26294.043e3d9"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10127",
+        "source"
       ]
     ],
     "9999.9.9592.ef25834": [
@@ -982,6 +1467,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26291.9a2cbc4"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10103",
+        "source"
       ]
     ],
     "9999.9.9581.9818c48": [
@@ -992,6 +1482,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26284.4e88dcd"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10103",
+        "source"
       ]
     ],
     "9999.9.9572.264187f": [
@@ -1002,6 +1497,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10098",
+        "source"
       ]
     ],
     "9999.9.9564.39600df": [
@@ -1012,6 +1512,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10098",
+        "source"
       ]
     ],
     "9999.9.9555.f75b86f": [
@@ -1022,6 +1527,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9551.1ac3abb": [
@@ -1032,6 +1542,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9545.b98b45f": [
@@ -1042,6 +1557,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9542.618e92b": [
@@ -1052,6 +1572,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9541.e769186": [
@@ -1062,6 +1587,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9539.0269acb": [
@@ -1072,6 +1602,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9533.051674a": [
@@ -1082,6 +1617,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10092",
+        "source"
       ]
     ],
     "9999.9.9528.3e35381": [
@@ -1092,6 +1632,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26279.e95f79c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10044",
+        "source"
       ]
     ],
     "9999.9.9334.0a5e3a4": [
@@ -1102,6 +1647,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26179.5f31b4f"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10506",
+        "source"
       ]
     ],
     "9999.9.9323.e34958f": [
@@ -1112,6 +1662,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26166.3bf7268"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10506",
+        "source"
       ]
     ],
     "9999.9.9315.37be39e": [
@@ -1122,6 +1677,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26166.3bf7268"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10498",
+        "source"
       ]
     ],
     "9999.9.9300.23cd1b0": [
@@ -1132,6 +1692,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26162.8d53f9c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10458",
+        "source"
       ]
     ],
     "9999.9.9297.13c69a4": [
@@ -1142,6 +1707,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26162.8d53f9c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10457",
+        "source"
       ]
     ],
     "9999.9.9293.13c69a4": [
@@ -1152,6 +1722,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26162.8d53f9c"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10457",
+        "source"
       ]
     ],
     "9999.9.9274.e107c15": [
@@ -1162,6 +1737,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26152.fc24275"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10448",
+        "source"
       ]
     ],
     "9999.9.9271.c3e15a9": [
@@ -1172,6 +1752,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26152.fc24275"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10444",
+        "source"
       ]
     ],
     "9999.9.9258.fd1653b": [
@@ -1182,6 +1767,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26152.fc24275"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10428",
+        "source"
       ]
     ],
     "9999.9.9240.274da73": [
@@ -1192,6 +1782,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26143.ddef604"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10418",
+        "source"
       ]
     ],
     "9999.9.9231.8c5dfde": [
@@ -1202,6 +1797,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26138.da590de"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10413",
+        "source"
       ]
     ],
     "9999.9.9228.8447121": [
@@ -1212,6 +1812,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26133.2a2cab4"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10406",
+        "source"
       ]
     ],
     "9999.9.9215.0becfc9": [
@@ -1222,6 +1827,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26133.2a2cab4"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10406",
+        "source"
       ]
     ],
     "9999.9.9210.7e56103": [
@@ -1232,6 +1842,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26130.2a2cab4"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10385",
+        "source"
       ]
     ],
     "9999.9.9207.39d14af": [
@@ -1242,6 +1857,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26130.2a2cab4"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10385",
+        "source"
       ]
     ],
     "9999.9.9199.258cbc1": [
@@ -1252,6 +1872,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26127.391a82e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10377",
+        "source"
       ]
     ],
     "9999.9.9197.434d033": [
@@ -1262,6 +1887,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26127.391a82e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10377",
+        "source"
       ]
     ],
     "9999.9.9189.fc1d92e": [
@@ -1272,6 +1902,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26127.391a82e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10377",
+        "source"
       ]
     ],
     "9999.9.9182.0078343": [
@@ -1282,6 +1917,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26127.391a82e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10374",
+        "source"
       ]
     ],
     "9999.9.9179.941b5be": [
@@ -1292,6 +1932,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26127.391a82e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10373",
+        "source"
       ]
     ],
     "9999.9.9169.17dff2a": [
@@ -1302,6 +1947,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26119.4e00b44"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.26199.10347",
+        "source"
       ]
     ],
     "9999.9.9164.2508762": [
@@ -1312,6 +1962,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26119.4e00b44"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.25557.10320",
+        "source"
       ]
     ],
     "9999.9.9134.7508542": [
@@ -1322,6 +1977,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26103.e548e5f"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9133.af24ba1": [
@@ -1332,6 +1992,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26103.e548e5f"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9118.1215635": [
@@ -1342,6 +2007,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26091.0d20463"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9109.f264d77": [
@@ -1352,6 +2022,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26082.f86de3b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9099.0e81525": [
@@ -1362,6 +2037,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26081.c026d5e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9092.1fd0e3c": [
@@ -1372,6 +2052,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26081.c026d5e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9067.d6afb40": [
@@ -1382,6 +2067,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9065.49975c3": [
@@ -1392,6 +2082,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9064.168d208": [
@@ -1402,6 +2097,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9063.fcde08f": [
@@ -1412,6 +2112,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9062.fcde08f": [
@@ -1422,6 +2127,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9055.fcde08f": [
@@ -1432,6 +2142,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26057.3c46a23"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9029.fcde08f": [
@@ -1442,6 +2157,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26041.e530c1f"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9023.2e62a53": [
@@ -1452,6 +2172,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26033.74d3921"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.9004.678491b": [
@@ -1462,6 +2187,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26010.a159a7e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8984.fc053fe": [
@@ -1472,6 +2202,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25545.58644b5"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8970.3d9029c": [
@@ -1482,6 +2217,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25545.58644b5"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8955.678491b": [
@@ -1492,6 +2232,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26010.a159a7e"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8941.3d9029c": [
@@ -1502,6 +2247,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25540.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8936.3d9029c": [
@@ -1512,6 +2262,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8933.5409488": [
@@ -1522,6 +2277,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26000.75abad9"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8932.3d9029c": [
@@ -1532,6 +2292,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8931.3d9029c": [
@@ -1542,6 +2307,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8922.7aef2c2": [
@@ -1552,6 +2322,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.26000.75abad9"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8922.0fc9bd5": [
@@ -1562,6 +2337,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8921.683bab7": [
@@ -1572,6 +2352,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8915.683bab7": [
@@ -1582,6 +2367,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8911.ebf74b0": [
@@ -1592,6 +2382,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8909.ebf74b0": [
@@ -1602,6 +2397,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8903.75affd6": [
@@ -1612,6 +2412,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25556.108d7a0"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8892.312679c": [
@@ -1622,6 +2427,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8891.d012499": [
@@ -1632,6 +2442,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25556.108d7a0"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8874.fc053fe": [
@@ -1642,6 +2457,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25555.108d7a0"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8869.312679c": [
@@ -1652,6 +2472,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8863.3e85ee3": [
@@ -1662,6 +2487,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.148",
+        "source"
       ]
     ],
     "9999.9.8861.9b43c9d": [
@@ -1672,6 +2502,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.147",
+        "source"
       ]
     ],
     "9999.9.8856.d6caf8b": [
@@ -1682,6 +2517,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.147",
+        "source"
       ]
     ],
     "9999.9.8839.fbe95e5": [
@@ -1692,6 +2532,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25519.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.138",
+        "source"
       ]
     ],
     "9999.9.8832.fbe95e5": [
@@ -1702,6 +2547,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25519.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.138",
+        "source"
       ]
     ],
     "9999.9.8827.4cc770b": [
@@ -1712,6 +2562,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25519.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.129",
+        "source"
       ]
     ],
     "9999.9.8824.28f6b32": [
@@ -1722,6 +2577,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25519.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.90",
+        "source"
       ]
     ],
     "9999.9.8819.4200eaa": [
@@ -1732,6 +2592,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25511.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8815.fc053fe": [
@@ -1742,6 +2607,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25555.108d7a0"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8814.0c6c4ac": [
@@ -1752,6 +2622,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25510.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8813.1645130": [
@@ -1762,6 +2637,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25510.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8812.ebf74b0": [
@@ -1772,6 +2652,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25523.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "252.18003.155",
+        "source"
       ]
     ],
     "9999.9.8810.1645130": [
@@ -1782,6 +2667,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25510.9b91520"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8796.a056bbb": [
@@ -1792,6 +2682,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25502.d46b289"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8790.7c56bcb": [
@@ -1802,6 +2697,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25502.d46b289"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8788.85abddb": [
@@ -1812,6 +2712,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25502.d46b289"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8787.208518d": [
@@ -1822,6 +2727,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25502.d46b289"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8782.208518d": [
@@ -1832,6 +2742,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25500.d46b289"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8767.68aa4f7": [
@@ -1842,6 +2757,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25493.b3e860a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10228",
+        "source"
       ]
     ],
     "9999.9.8761.738342f": [
@@ -1852,6 +2772,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25490.b3e860a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.25410.10152",
+        "source"
       ]
     ],
     "9999.9.8690.0ec9258": [
@@ -1862,6 +2787,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25431.e2e87b1"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8675.1886e66": [
@@ -1872,6 +2802,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25416.e4576d5"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8667.beb75a4": [
@@ -1882,6 +2817,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25414.e76058b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8662.7e2e0ba": [
@@ -1892,6 +2832,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25410.e75d54a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8624.8a71d53": [
@@ -1902,6 +2847,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25396.e75d54a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8610.afb2106": [
@@ -1912,6 +2862,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25391.e75d54a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8601.3636513": [
@@ -1922,6 +2877,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25391.e75d54a"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8598.3636513": [
@@ -1932,6 +2892,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25387.8004623"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8593.9caff3e": [
@@ -1942,6 +2907,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8548.31bf359": [
@@ -1952,6 +2922,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8534.31bf359": [
@@ -1962,6 +2937,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8522.e7380ec": [
@@ -1972,6 +2952,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8502.7f463f7": [
@@ -1982,6 +2967,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8499.ae8a539": [
@@ -1992,6 +2982,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.234",
+        "source"
       ]
     ],
     "9999.9.8484.6669d13": [
@@ -2002,6 +2997,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25317.71e370b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.216",
+        "source"
       ]
     ],
     "9999.9.8480.3d49af0": [
@@ -2012,6 +3012,11 @@
       [
         "com.mbeddr_platform",
         "9999.9.25315.441e38b"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.216",
+        "source"
       ]
     ],
     "2026.1.11844.8ea760d": [

@@ -3,23 +3,32 @@
   "artifactId": "mbeddr",
   "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/mbeddr/mbeddr/maven-metadata.xml",
   "repo": "mbeddr/mbeddr.core",
+  "pinFiles": [
+    "subprojects/com.mbeddr/build.gradle",
+    "subprojects/com.mbeddr/platform/build.gradle"
+  ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2026-12-08T00:15:17.154Z",
-  "total": 2790,
-  "released": 1938,
-  "stable": 1938,
+  "generatedAt": "2026-12-08T09:13:15.227Z",
+  "total": 2797,
+  "released": 1941,
+  "stable": 1941,
   "preRelease": 0,
-  "branchCount": 852,
+  "branchCount": 856,
   "branches": 190,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.26747.f5e6fd9",
+      "latest": "9999.9.26751.f5e6fd9",
       "latestIsPreRelease": false,
-      "total": 420,
-      "stable": 420,
+      "total": 421,
+      "stable": 421,
       "versions": [
+        {
+          "v": "9999.9.26751.f5e6fd9",
+          "pre": false,
+          "d": "2026-12-08T03:58:05Z"
+        },
         {
           "v": "9999.9.26747.f5e6fd9",
           "pre": false,
@@ -2121,15 +2130,20 @@
           "d": "2025-11-04T16:13:32Z"
         }
       ],
-      "latestDate": "2026-12-05T03:58:05Z"
+      "latestDate": "2026-12-08T03:58:05Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.26746.7dcd24d",
+      "latest": "2026.1.26749.7dcd24d",
       "latestIsPreRelease": false,
-      "total": 51,
-      "stable": 51,
+      "total": 52,
+      "stable": 52,
       "versions": [
+        {
+          "v": "2026.1.26749.7dcd24d",
+          "pre": false,
+          "d": "2026-12-08T03:45:40Z"
+        },
         {
           "v": "2026.1.26746.7dcd24d",
           "pre": false,
@@ -2386,15 +2400,20 @@
           "d": "2026-06-29T15:03:08Z"
         }
       ],
-      "latestDate": "2026-12-05T03:45:14Z"
+      "latestDate": "2026-12-08T03:45:40Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.26743.dfcaa6a",
+      "latest": "2025.1.26750.dfcaa6a",
       "latestIsPreRelease": false,
-      "total": 276,
-      "stable": 276,
+      "total": 277,
+      "stable": 277,
       "versions": [
+        {
+          "v": "2025.1.26750.dfcaa6a",
+          "pre": false,
+          "d": "2026-12-08T03:45:34Z"
+        },
         {
           "v": "2025.1.26743.dfcaa6a",
           "pre": false,
@@ -3776,7 +3795,7 @@
           "d": "2025-04-29T17:43:40Z"
         }
       ],
-      "latestDate": "2026-12-03T03:49:25Z"
+      "latestDate": "2026-12-08T03:45:34Z"
     },
     {
       "line": "2024.3",
@@ -9882,6 +9901,12 @@
       "d": "2026-12-05T23:06:53Z"
     },
     {
+      "v": "renovate-master-patch-platformmaster.9999.9.25475.0b703f1-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-patch-platformmaster",
+      "d": "2026-12-08T04:13:10Z"
+    },
+    {
       "v": "renovate-master-patch-platformmaster.9999.9.25473.e21641c-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-platformmaster",
@@ -10090,6 +10115,12 @@
       "pre": true,
       "branch": "renovate-master-mpsmaster",
       "d": "2026-11-26T06:48:45Z"
+    },
+    {
+      "v": "renovate-master-mpsmaster.9999.9.25475.781c3ef-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsmaster",
+      "d": "2026-12-08T04:13:14Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25475.66c3845-SNAPSHOT",
@@ -10494,6 +10525,12 @@
       "d": "2026-12-05T04:01:55Z"
     },
     {
+      "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.96f1088-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20261-patch-platform261",
+      "d": "2026-12-08T04:13:10Z"
+    },
+    {
       "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.8ecb6c5-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-platform261",
@@ -10738,6 +10775,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-platform251",
       "d": "2026-12-05T23:06:49Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.89cf663-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-platform251",
+      "d": "2026-12-08T04:11:27Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.6e60010-SNAPSHOT",

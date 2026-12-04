@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-08T00:15:17.154Z",
-  "total": 1431,
-  "released": 886,
-  "stable": 849,
-  "preRelease": 37,
-  "branchCount": 545,
+  "generatedAt": "2026-12-08T09:13:15.227Z",
+  "total": 1435,
+  "released": 889,
+  "stable": 851,
+  "preRelease": 38,
+  "branchCount": 546,
   "branches": 96,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27029.f80aa15-SNAPSHOT",
+      "latest": "9999.9.27032.518b3e9-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 37,
+      "total": 38,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27032.518b3e9-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-08T03:02:58Z"
+        },
         {
           "v": "9999.9.27029.f80aa15-SNAPSHOT",
           "pre": true,
@@ -206,15 +211,20 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-06T15:49:03Z"
+      "latestDate": "2026-12-08T03:02:58Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27030.64a5a91",
+      "latest": "2026.1.27034.dbee2c5",
       "latestIsPreRelease": false,
-      "total": 30,
-      "stable": 30,
+      "total": 31,
+      "stable": 31,
       "versions": [
+        {
+          "v": "2026.1.27034.dbee2c5",
+          "pre": false,
+          "d": "2026-12-08T03:24:39Z"
+        },
         {
           "v": "2026.1.27030.64a5a91",
           "pre": false,
@@ -366,15 +376,20 @@
           "d": "2026-06-23T13:28:12Z"
         }
       ],
-      "latestDate": "2026-12-05T03:24:29Z"
+      "latestDate": "2026-12-08T03:24:39Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27027.ccc9744",
+      "latest": "2025.1.27033.0dbbd90",
       "latestIsPreRelease": false,
-      "total": 130,
-      "stable": 130,
+      "total": 131,
+      "stable": 131,
       "versions": [
+        {
+          "v": "2025.1.27033.0dbbd90",
+          "pre": false,
+          "d": "2026-12-08T03:24:40Z"
+        },
         {
           "v": "2025.1.27027.ccc9744",
           "pre": false,
@@ -1026,7 +1041,7 @@
           "d": "2025-04-29T14:16:32Z"
         }
       ],
-      "latestDate": "2026-12-03T03:27:31Z"
+      "latestDate": "2026-12-08T03:24:40Z"
     },
     {
       "line": "2024.3",
@@ -4688,6 +4703,12 @@
       "pre": true,
       "branch": "renovate-mps-jbr",
       "d": "2026-08-10T09:03:16Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2914.6f61444-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-08T01:43:32Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2913.057c430-SNAPSHOT",

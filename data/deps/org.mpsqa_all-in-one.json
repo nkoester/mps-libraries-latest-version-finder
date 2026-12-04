@@ -4,37 +4,223 @@
   "slug": "org.mpsqa_all-in-one",
   "snapshotLookup": "timestamped",
   "versions": {
-    "9999.9.1521.e2414a6": [],
-    "9999.9.1517.b568f67": [],
-    "9999.9.1512.4591bc3": [],
-    "9999.9.1506.ed63b25": [],
-    "9999.9.1502.30a4283": [],
-    "9999.9.1500.dd15601": [],
-    "9999.9.1484.7a37b52": [],
-    "9999.9.1479.e79c062": [],
-    "9999.9.1477.f06e800": [],
-    "9999.9.1454.1955330": [],
-    "9999.9.1440.86f5cf0": [],
-    "9999.9.1434.281ce77": [],
-    "9999.9.1378.0734814": [],
-    "9999.9.1369.9997a20": [],
-    "9999.9.1367.f25ac65": [],
-    "9999.9.1365.0c17823": [],
-    "9999.9.1364.ddd7529": [],
-    "9999.9.1363.0c17823": [],
-    "9999.9.1362.fa3e2ed": [],
-    "9999.9.1310.182c87c": [],
-    "9999.9.1264.2b2934b": [],
-    "9999.9.1195.1eecd98": [],
-    "9999.9.1179.bf4a89d": [],
-    "9999.9.1156.38180d5": [],
-    "9999.9.1153.0b9f24c": [],
-    "9999.9.1152.65564fe": [],
-    "9999.9.1109.42c3942": [],
-    "9999.9.1104.c31eaa2": [],
-    "9999.9.1100.c31eaa2": [],
-    "9999.9.1094.6cd48b0": [],
-    "9999.9.1088.7b8bae8": [],
+    "9999.9.1521.e2414a6": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1517.b568f67": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1512.4591bc3": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1506.ed63b25": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1502.30a4283": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1500.dd15601": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.6259.158",
+        "source"
+      ]
+    ],
+    "9999.9.1484.7a37b52": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "262.9437.404",
+        "source"
+      ]
+    ],
+    "9999.9.1479.e79c062": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "262.9437.404",
+        "source"
+      ]
+    ],
+    "9999.9.1477.f06e800": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "262.9437.404",
+        "source"
+      ]
+    ],
+    "9999.9.1454.1955330": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10152",
+        "source"
+      ]
+    ],
+    "9999.9.1440.86f5cf0": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.25134.10152",
+        "source"
+      ]
+    ],
+    "9999.9.1434.281ce77": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.24374.10105",
+        "source"
+      ]
+    ],
+    "9999.9.1378.0734814": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1369.9997a20": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1367.f25ac65": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1365.0c17823": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1364.ddd7529": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1363.0c17823": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1362.fa3e2ed": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "261.23567.195",
+        "source"
+      ]
+    ],
+    "9999.9.1310.182c87c": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10325",
+        "source"
+      ]
+    ],
+    "9999.9.1264.2b2934b": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "253.28294.10325",
+        "source"
+      ]
+    ],
+    "9999.9.1195.1eecd98": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1179.bf4a89d": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1156.38180d5": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1153.0b9f24c": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1152.65564fe": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1109.42c3942": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1104.c31eaa2": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1100.c31eaa2": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "251.23774.10102",
+        "source"
+      ]
+    ],
+    "9999.9.1094.6cd48b0": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "243.21565.10057",
+        "source"
+      ]
+    ],
+    "9999.9.1088.7b8bae8": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "243.21565.10057",
+        "source"
+      ]
+    ],
     "2026.1.1519.a63cf82": [
       [
         "com.jetbrains_mps",
