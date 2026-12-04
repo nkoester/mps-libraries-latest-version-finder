@@ -5,12 +5,12 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-03T13:03:38.996Z",
-  "total": 3364,
+  "generatedAt": "2026-12-04T05:46:25.713Z",
+  "total": 3366,
   "released": 2115,
   "stable": 2109,
   "preRelease": 6,
-  "branchCount": 1249,
+  "branchCount": 1251,
   "branches": 274,
   "lines": [
     {
@@ -11675,6 +11675,12 @@
       "d": "2025-10-09T05:55:24Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2899.d7ae874-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-03T22:08:51Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2897.4e617fe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -17487,6 +17493,12 @@
       "pre": false,
       "branch": "bugfix-pointer_to_arraytype",
       "d": "2024-06-17T14:13:29Z"
+    },
+    {
+      "v": "bugfix-optional-cell-generator-improvements.2026.1.2898.9ccb60a-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-optional-cell-generator-improvements",
+      "d": "2026-12-03T21:52:59Z"
     },
     {
       "v": "bugfix-optional-cell-generator-improvements.2026.1.2896.9babed1-SNAPSHOT",

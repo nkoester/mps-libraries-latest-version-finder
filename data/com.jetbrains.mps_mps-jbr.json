@@ -4,10 +4,10 @@
   "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/jetbrains/mps/mps-jbr/maven-metadata.xml",
   "kind": "marker",
   "slug": "com.jetbrains.mps_mps-jbr",
-  "generatedAt": "2026-12-03T13:03:38.996Z",
-  "total": 109,
-  "released": 109,
-  "stable": 102,
+  "generatedAt": "2026-12-04T05:46:25.713Z",
+  "total": 108,
+  "released": 108,
+  "stable": 101,
   "preRelease": 7,
   "branchCount": 0,
   "branches": 0,
@@ -231,11 +231,19 @@
     },
     {
       "line": "263.8311",
-      "latest": "263.8311.510",
+      "latest": "263.8311.514",
       "latestIsPreRelease": false,
-      "total": 29,
-      "stable": 29,
+      "total": 31,
+      "stable": 31,
       "versions": [
+        {
+          "v": "263.8311.514",
+          "pre": false
+        },
+        {
+          "v": "263.8311.512",
+          "pre": false
+        },
         {
           "v": "263.8311.510",
           "pre": false
@@ -531,23 +539,11 @@
       "line": "263.6259",
       "latest": "263.6259.166",
       "latestIsPreRelease": false,
-      "total": 4,
-      "stable": 4,
+      "total": 1,
+      "stable": 1,
       "versions": [
         {
           "v": "263.6259.166",
-          "pre": false
-        },
-        {
-          "v": "263.6259.164",
-          "pre": false
-        },
-        {
-          "v": "263.6259.161",
-          "pre": false
-        },
-        {
-          "v": "263.6259.158",
           "pre": false
         }
       ]

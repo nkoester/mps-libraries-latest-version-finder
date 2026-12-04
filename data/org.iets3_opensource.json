@@ -5,21 +5,31 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-03T13:03:38.996Z",
-  "total": 3149,
-  "released": 1790,
-  "stable": 1783,
+  "generatedAt": "2026-12-04T05:46:25.713Z",
+  "total": 3172,
+  "released": 1796,
+  "stable": 1789,
   "preRelease": 7,
-  "branchCount": 1359,
+  "branchCount": 1376,
   "branches": 263,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.11796.97b2a7c",
+      "latest": "9999.9.11834.c445d9a",
       "latestIsPreRelease": false,
-      "total": 194,
-      "stable": 194,
+      "total": 196,
+      "stable": 196,
       "versions": [
+        {
+          "v": "9999.9.11834.c445d9a",
+          "pre": false,
+          "d": "2026-12-03T20:16:04Z"
+        },
+        {
+          "v": "9999.9.11822.80469ee",
+          "pre": false,
+          "d": "2026-12-03T16:25:39Z"
+        },
         {
           "v": "9999.9.11796.97b2a7c",
           "pre": false,
@@ -991,15 +1001,25 @@
           "d": "2025-04-10T03:39:00Z"
         }
       ],
-      "latestDate": "2026-12-02T07:34:49Z"
+      "latestDate": "2026-12-03T20:16:04Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.11794.b65a75d",
+      "latest": "2026.1.11832.1949e9f",
       "latestIsPreRelease": false,
-      "total": 39,
-      "stable": 39,
+      "total": 41,
+      "stable": 41,
       "versions": [
+        {
+          "v": "2026.1.11832.1949e9f",
+          "pre": false,
+          "d": "2026-12-03T19:58:38Z"
+        },
+        {
+          "v": "2026.1.11813.8b5b111",
+          "pre": false,
+          "d": "2026-12-03T15:11:54Z"
+        },
         {
           "v": "2026.1.11794.b65a75d",
           "pre": false,
@@ -1196,15 +1216,25 @@
           "d": "2026-07-15T12:14:32Z"
         }
       ],
-      "latestDate": "2026-12-01T18:31:04Z"
+      "latestDate": "2026-12-03T19:58:38Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.11807.aa9c1c6",
+      "latest": "2025.1.11819.be39ebb",
       "latestIsPreRelease": false,
-      "total": 158,
-      "stable": 152,
+      "total": 160,
+      "stable": 154,
       "versions": [
+        {
+          "v": "2025.1.11819.be39ebb",
+          "pre": false,
+          "d": "2026-12-03T16:12:27Z"
+        },
+        {
+          "v": "2025.1.11811.16be346",
+          "pre": false,
+          "d": "2026-12-03T15:05:43Z"
+        },
         {
           "v": "2025.1.11807.aa9c1c6",
           "pre": false,
@@ -1996,7 +2026,7 @@
           "d": "2025-06-04T16:21:17Z"
         }
       ],
-      "latestDate": "2026-12-03T12:42:48Z"
+      "latestDate": "2026-12-03T16:12:27Z"
     },
     {
       "line": "2024.1",
@@ -9202,6 +9232,24 @@
       "d": "2026-04-16T14:50:29Z"
     },
     {
+      "v": "renovate-master-mpsversion.9999.9.11831.aa7e9fe-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsversion",
+      "d": "2026-12-03T19:27:57Z"
+    },
+    {
+      "v": "renovate-master-mpsversion.9999.9.11828.26814ea-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsversion",
+      "d": "2026-12-03T18:43:58Z"
+    },
+    {
+      "v": "renovate-master-mpsversion.9999.9.11827.da10325-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsversion",
+      "d": "2026-12-03T18:20:48Z"
+    },
+    {
       "v": "renovate-master-mpsversion.9999.9.10840.053f99d-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsversion",
@@ -9338,6 +9386,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-third-party-minor",
       "d": "2026-10-07T01:43:56Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-third-party-minor.2025.1.11815.d3123ef-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-third-party-minor",
+      "d": "2026-12-03T14:45:29Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-third-party-minor.2025.1.11809.97350dd-SNAPSHOT",
@@ -9679,7 +9733,7 @@
       "v": "renovate-maintenance-mps20241-patch-third-party-minor.2024.1.11798.1ba1062-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-patch-third-party-minor",
-      "d": "2026-12-02T11:48:40Z"
+      "d": "2026-12-03T07:50:03Z"
     },
     {
       "v": "renovate-maintenance-mps20241-patch-third-party-minor.2024.1.11682.49fd382-SNAPSHOT",
@@ -10462,6 +10516,12 @@
       "d": "2026-02-24T12:32:16Z"
     },
     {
+      "v": "refactor-SkeletonNode-should-have-more-than-one-Pivot#1474.2024.1.11817.d7aa7f9-SNAPSHOT",
+      "pre": true,
+      "branch": "refactor-SkeletonNode-should-have-more-than-one-Pivot#1474",
+      "d": "2026-12-03T15:31:12Z"
+    },
+    {
       "v": "refactor-SkeletonNode-should-have-more-than-one-Pivot#1474.2024.1.11700.e43cb9b-SNAPSHOT",
       "pre": true,
       "branch": "refactor-SkeletonNode-should-have-more-than-one-Pivot#1474",
@@ -10586,6 +10646,24 @@
       "pre": false,
       "branch": "merge-20213",
       "d": "2024-02-12T12:33:47Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.11830.4802abb-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-03T19:11:25Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.11826.33786e0-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-03T16:20:29Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.11825.0d7e8ab-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-03T16:17:52Z"
     },
     {
       "v": "merge-mps20261.2026.1.11793.29384a6-SNAPSHOT",
@@ -10912,6 +10990,18 @@
       "d": "2026-07-16T07:49:03Z"
     },
     {
+      "v": "merge-mps20261.2025.1.11820.be39ebb-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-03T15:49:34Z"
+    },
+    {
+      "v": "merge-mps20261.2025.1.11810.16be346-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-03T14:44:12Z"
+    },
+    {
       "v": "merge-mps20261.2025.1.11806.aa9c1c6-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -11162,6 +11252,18 @@
       "pre": true,
       "branch": "merge-mps20251",
       "d": "2026-01-16T02:44:52Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.11821.fd9edde-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-03T15:49:34Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.11812.1f029e9-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-03T14:45:27Z"
     },
     {
       "v": "merge-mps20251.2025.1.11802.5f1385f-SNAPSHOT",
@@ -12250,6 +12352,12 @@
       "d": "2024-02-22T08:30:19Z"
     },
     {
+      "v": "merge-master.9999.9.11816.5c1d5f6-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-03T14:46:20Z"
+    },
+    {
       "v": "merge-master.9999.9.11776.57460d3-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -12386,6 +12494,18 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-04-17T07:50:41Z"
+    },
+    {
+      "v": "merge-master.2026.1.11833.1949e9f-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-03T19:37:59Z"
+    },
+    {
+      "v": "merge-master.2026.1.11814.8b5b111-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-03T14:45:28Z"
     },
     {
       "v": "merge-master.2026.1.11795.b65a75d-SNAPSHOT",
@@ -14582,6 +14702,18 @@
       "pre": false,
       "branch": "feature-comment-constraint-support-regular",
       "d": "2023-07-18T15:14:35Z"
+    },
+    {
+      "v": "feature-collection_literal_type_constraint_entry.2025.1.11823.990d3de-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-collection_literal_type_constraint_entry",
+      "d": "2026-12-03T16:06:40Z"
+    },
+    {
+      "v": "feature-collection_literal_type_constraint_entry.2025.1.11818.6a67e71-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-collection_literal_type_constraint_entry",
+      "d": "2026-12-03T15:33:59Z"
     },
     {
       "v": "feature-collection_literal_type_constraint_entry.2025.1.11792.266e044-SNAPSHOT",

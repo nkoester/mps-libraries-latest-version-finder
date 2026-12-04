@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-03T13:03:38.996Z",
-  "total": 1426,
+  "generatedAt": "2026-12-04T05:46:25.713Z",
+  "total": 1428,
   "released": 883,
   "stable": 847,
   "preRelease": 36,
-  "branchCount": 543,
+  "branchCount": 545,
   "branches": 98,
   "lines": [
     {
@@ -4681,6 +4681,12 @@
       "d": "2026-08-07T13:43:47Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2899.d7ae874-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-03T22:08:51Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2897.4e617fe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -7685,6 +7691,12 @@
       "pre": true,
       "branch": "bugfix-ovrlapping-line-numbers",
       "d": "2026-09-25T14:20:42Z"
+    },
+    {
+      "v": "bugfix-optional-cell-generator-improvements.2026.1.2898.9ccb60a-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-optional-cell-generator-improvements",
+      "d": "2026-12-03T21:52:59Z"
     },
     {
       "v": "bugfix-optional-cell-generator-improvements.2026.1.2896.9babed1-SNAPSHOT",
