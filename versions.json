@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:04:07.879Z",
+  "generatedAt": "2026-12-04T19:33:12.727Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -179,12 +179,12 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1428,
+      "total": 1421,
       "released": 883,
       "stable": 847,
       "preRelease": 36,
-      "branchCount": 545,
-      "branches": 98,
+      "branchCount": 538,
+      "branches": 96,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
         {
@@ -301,11 +301,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3366,
+      "total": 3368,
       "released": 2115,
       "stable": 2109,
       "preRelease": 6,
-      "branchCount": 1251,
+      "branchCount": 1253,
       "branches": 274,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
@@ -577,21 +577,21 @@
       "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
       "slug": "org.iets3_opensource",
       "ok": true,
-      "total": 3172,
-      "released": 1796,
-      "stable": 1789,
+      "total": 3174,
+      "released": 1797,
+      "stable": 1790,
       "preRelease": 7,
-      "branchCount": 1376,
+      "branchCount": 1377,
       "branches": 263,
       "dataFile": "data/org.iets3_opensource.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.11834.c445d9a",
-          "latestDate": "2026-12-03T20:16:04Z",
+          "latest": "9999.9.11836.6518a5e",
           "latestIsPreRelease": false,
-          "total": 196,
-          "stable": 196
+          "total": 197,
+          "stable": 197,
+          "latestDate": "2026-12-04T15:22:57Z"
         },
         {
           "line": "2026.1",
@@ -1391,9 +1391,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 108,
-      "released": 108,
-      "stable": 101,
+      "total": 107,
+      "released": 107,
+      "stable": 100,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1464,24 +1464,17 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.514",
+          "latest": "263.8311.519",
           "latestIsPreRelease": false,
-          "total": 31,
-          "stable": 31
+          "total": 33,
+          "stable": 33
         },
         {
           "line": "263.7307",
           "latest": "263.7307.368",
           "latestIsPreRelease": false,
-          "total": 41,
-          "stable": 41
-        },
-        {
-          "line": "263.6259",
-          "latest": "263.6259.166",
-          "latestIsPreRelease": false,
-          "total": 1,
-          "stable": 1
+          "total": 39,
+          "stable": 39
         },
         {
           "line": "261.27258",
