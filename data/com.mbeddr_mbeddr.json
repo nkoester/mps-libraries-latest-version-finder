@@ -5,7 +5,7 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "generatedAt": "2026-12-05T14:03:22.200Z",
   "total": 2778,
   "released": 1937,
   "stable": 1937,
@@ -9874,7 +9874,7 @@
       "v": "renovate-master-patch-platformmaster.9999.9.25473.e21641c-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-platformmaster",
-      "d": "2026-11-21T08:33:14Z"
+      "d": "2026-12-05T04:02:13Z"
     },
     {
       "v": "renovate-master-patch-mpsextensionsversion.9999.9.25040.c9b6cff-SNAPSHOT",
@@ -9886,7 +9886,7 @@
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25451.6c20bca-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-mpsextensionsmaster",
-      "d": "2026-11-19T11:50:28Z"
+      "d": "2026-12-05T04:02:12Z"
     },
     {
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25451.5dc5651-SNAPSHOT",
@@ -9904,7 +9904,7 @@
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25399.22cc0a0-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-mpsextensionsmaster",
-      "d": "2026-11-17T15:16:31Z"
+      "d": "2026-12-05T04:02:11Z"
     },
     {
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25385.ffb452f-SNAPSHOT",
@@ -9916,7 +9916,7 @@
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25385.b77a3a8-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-mpsextensionsmaster",
-      "d": "2026-11-07T19:43:57Z"
+      "d": "2026-12-05T04:02:10Z"
     },
     {
       "v": "renovate-master-patch-mpsextensionsmaster.9999.9.25382.dec8d90-SNAPSHOT",
@@ -10066,7 +10066,7 @@
       "v": "renovate-master-mpsmaster.9999.9.25475.de033e5-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-12-01T01:51:19Z"
+      "d": "2026-12-05T04:02:07Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25475.b3274e4-SNAPSHOT",
@@ -10084,13 +10084,13 @@
       "v": "renovate-master-mpsmaster.9999.9.25475.659ec3f-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-30T13:34:13Z"
+      "d": "2026-12-05T04:02:08Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25475.61e5187-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-25T21:21:56Z"
+      "d": "2026-12-05T04:02:08Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25475.60be207-SNAPSHOT",
@@ -10114,13 +10114,13 @@
       "v": "renovate-master-mpsmaster.9999.9.25473.b8abef7-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-21T01:45:30Z"
+      "d": "2026-12-05T04:02:03Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25473.a32bdd3-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-20T02:29:12Z"
+      "d": "2026-12-05T04:02:03Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25473.9909f6f-SNAPSHOT",
@@ -10132,7 +10132,7 @@
       "v": "renovate-master-mpsmaster.9999.9.25473.65f4958-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-19T12:20:44Z"
+      "d": "2026-12-05T04:02:05Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25473.5e4286c-SNAPSHOT",
@@ -10156,25 +10156,25 @@
       "v": "renovate-master-mpsmaster.9999.9.25473.25ced67-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-23T18:05:52Z"
+      "d": "2026-12-05T04:02:04Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25473.2246a5b-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-20T09:17:55Z"
+      "d": "2026-12-05T04:02:06Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25451.ac24735-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-18T16:32:49Z"
+      "d": "2026-12-05T04:02:01Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25451.2d0c18d-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-19T09:39:43Z"
+      "d": "2026-12-05T04:02:02Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25451.20d4e12-SNAPSHOT",
@@ -10186,7 +10186,7 @@
       "v": "renovate-master-mpsmaster.9999.9.25449.fd946a5-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
-      "d": "2026-11-18T09:09:13Z"
+      "d": "2026-12-05T04:02:00Z"
     },
     {
       "v": "renovate-master-mpsmaster.9999.9.25449.1ff1a98-SNAPSHOT",
@@ -10426,7 +10426,7 @@
       "v": "renovate-master-major-mpsmaster.9999.9.25393.364793b-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-major-mpsmaster",
-      "d": "2026-11-17T09:07:43Z"
+      "d": "2026-12-05T04:01:58Z"
     },
     {
       "v": "renovate-master-com.jetbrains.mps-mps-prerelease-253.x.9999.9.25048.fe74dd2-SNAPSHOT",
@@ -10456,19 +10456,19 @@
       "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.f18ec6f-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-platform261",
-      "d": "2026-11-19T11:48:44Z"
+      "d": "2026-12-05T04:01:57Z"
     },
     {
       "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.d8cb216-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-platform261",
-      "d": "2026-11-26T06:48:49Z"
+      "d": "2026-12-05T04:01:56Z"
     },
     {
       "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.c512738-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-platform261",
-      "d": "2026-11-25T21:21:54Z"
+      "d": "2026-12-05T04:01:55Z"
     },
     {
       "v": "renovate-maintenance-mps20261-patch-platform261.2026.1.25393.18e1214-SNAPSHOT",
@@ -10702,7 +10702,7 @@
       "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.6e60010-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-platform251",
-      "d": "2026-11-26T06:48:32Z"
+      "d": "2026-12-05T04:01:53Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.472be5e-SNAPSHOT",
@@ -10714,19 +10714,19 @@
       "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.3f91d4e-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-platform251",
-      "d": "2026-11-19T10:22:38Z"
+      "d": "2026-12-05T04:01:52Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-platform251.2025.1.24982.0a76336-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-platform251",
-      "d": "2026-11-25T21:19:45Z"
+      "d": "2026-12-05T04:01:51Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-mpsextensions251.2025.1.24968.76c5f28-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-mpsextensions251",
-      "d": "2026-11-18T12:22:25Z"
+      "d": "2026-12-05T04:01:51Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-mpsextensions251.2025.1.24937.7015398-SNAPSHOT",
@@ -10966,7 +10966,7 @@
       "v": "renovate-maintenance-mps20251-patch-mps251.2025.1.24939.7fb3053-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-mps251",
-      "d": "2026-11-10T12:40:37Z"
+      "d": "2026-12-05T04:01:48Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-mps251.2025.1.24937.592f7bc-SNAPSHOT",
@@ -11014,7 +11014,7 @@
       "v": "renovate-maintenance-mps20241-third-party-minor.2024.1.24249.7383737-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-third-party-minor",
-      "d": "2026-11-17T12:48:52Z"
+      "d": "2026-12-05T04:01:47Z"
     },
     {
       "v": "renovate-maintenance-mps20241-third-party-minor.2024.1.24202.6adc452-SNAPSHOT",
@@ -11032,7 +11032,7 @@
       "v": "renovate-maintenance-mps20241-prek-0.x.2024.1.24261.d2297ca-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-prek-0.x",
-      "d": "2026-12-01T01:51:27Z"
+      "d": "2026-12-05T04:01:46Z"
     },
     {
       "v": "renovate-maintenance-mps20241-prek-0.x.2024.1.24197.99bd6da-SNAPSHOT",
@@ -11050,7 +11050,7 @@
       "v": "renovate-maintenance-mps20241-patch-platform241.2024.1.24259.da70ec2-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-patch-platform241",
-      "d": "2026-11-21T08:33:48Z"
+      "d": "2026-12-05T04:01:45Z"
     },
     {
       "v": "renovate-maintenance-mps20241-patch-mpsextensions241.2024.1.24252.f37971f-SNAPSHOT",
@@ -11170,7 +11170,7 @@
       "v": "renovate-maintenance-mps20241-github-actions.2024.1.24261.c3a53a9-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-github-actions",
-      "d": "2026-12-01T01:51:35Z"
+      "d": "2026-12-05T04:01:43Z"
     },
     {
       "v": "renovate-maintenance-mps20241-apache-poi-monorepo.2024.1.24094.20df846-SNAPSHOT",
@@ -11506,7 +11506,7 @@
       "v": "migration-remove-platform-20241.2024.1.24253.32071c4-SNAPSHOT",
       "pre": true,
       "branch": "migration-remove-platform-20241",
-      "d": "2026-11-18T09:32:10Z"
+      "d": "2026-12-05T04:01:42Z"
     },
     {
       "v": "merge-2021.1-to-2021.2.2021.2.23463.257cc08",
@@ -11530,7 +11530,7 @@
       "v": "merge-mps20261.2026.1.25391.a2bafb0-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-19T09:51:46Z"
+      "d": "2026-12-05T04:01:42Z"
     },
     {
       "v": "merge-mps20261.2026.1.25385.86bc1cd-SNAPSHOT",
@@ -11554,13 +11554,13 @@
       "v": "merge-mps20261.2026.1.25345.3e49315-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-11T06:22:24Z"
+      "d": "2026-12-05T04:01:41Z"
     },
     {
       "v": "merge-mps20261.2026.1.25341.88bd78f-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
-      "d": "2026-11-10T12:32:12Z"
+      "d": "2026-12-05T04:01:40Z"
     },
     {
       "v": "merge-mps20261.2026.1.25335.01a9f32-SNAPSHOT",
@@ -11734,13 +11734,13 @@
       "v": "merge-mps20251.2025.1.24980.ee28dea-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-19T09:06:17Z"
+      "d": "2026-12-05T04:01:38Z"
     },
     {
       "v": "merge-mps20251.2025.1.24976.3bc0a8e-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-18T13:14:05Z"
+      "d": "2026-12-05T04:01:37Z"
     },
     {
       "v": "merge-mps20251.2025.1.24973.9ac01fa-SNAPSHOT",
@@ -11752,13 +11752,13 @@
       "v": "merge-mps20251.2025.1.24966.ada58b6-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-17T15:39:04Z"
+      "d": "2026-12-05T04:01:37Z"
     },
     {
       "v": "merge-mps20251.2025.1.24965.2bd2f5b-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-17T14:45:25Z"
+      "d": "2026-12-05T04:01:36Z"
     },
     {
       "v": "merge-mps20251.2025.1.24961.c398c24-SNAPSHOT",
@@ -11770,7 +11770,7 @@
       "v": "merge-mps20251.2025.1.24960.d4a7f4c-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
-      "d": "2026-11-17T09:53:56Z"
+      "d": "2026-12-05T04:01:35Z"
     },
     {
       "v": "merge-mps20251.2025.1.24957.f685aed-SNAPSHOT",
@@ -12652,7 +12652,7 @@
       "v": "merge-master.9999.9.25444.274e6d8-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
-      "d": "2026-11-17T19:03:39Z"
+      "d": "2026-12-05T04:01:33Z"
     },
     {
       "v": "merge-master.9999.9.25395.de31771-SNAPSHOT",
@@ -12850,7 +12850,7 @@
       "v": "fix-teamcity-publish-dep-id-20241.2024.1.24255.46db084-SNAPSHOT",
       "pre": true,
       "branch": "fix-teamcity-publish-dep-id-20241",
-      "d": "2026-11-18T12:37:02Z"
+      "d": "2026-12-05T04:01:31Z"
     },
     {
       "v": "fix-search-tool-toolwindow-registration.2026.1.25263.aaa41ed-SNAPSHOT",
@@ -13426,19 +13426,19 @@
       "v": "feature-interpreter-performance.2025.1.24944.c37b524-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
-      "d": "2026-11-17T09:15:05Z"
+      "d": "2026-12-05T04:01:29Z"
     },
     {
       "v": "feature-interpreter-performance.2025.1.24944.9f8671f-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
-      "d": "2026-11-17T11:26:41Z"
+      "d": "2026-12-05T04:01:30Z"
     },
     {
       "v": "feature-interpreter-performance.2025.1.24943.9ed48ba-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
-      "d": "2026-11-16T14:15:38Z"
+      "d": "2026-12-05T04:01:29Z"
     },
     {
       "v": "feature-interpreter-performance.2025.1.24943.639118a-SNAPSHOT",
@@ -13456,7 +13456,7 @@
       "v": "feature-interpreter-performance.2025.1.24942.e05ac0f-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
-      "d": "2026-11-17T14:46:21Z"
+      "d": "2026-12-05T04:01:28Z"
     },
     {
       "v": "feature-interpreter-performance.2025.1.24942.dd68ef9-SNAPSHOT",
@@ -13474,7 +13474,7 @@
       "v": "feature-interpreter-performance.2025.1.24941.f2fc11e-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
-      "d": "2026-11-10T14:42:15Z"
+      "d": "2026-12-05T04:01:27Z"
     },
     {
       "v": "feature-interpreter-performance.2025.1.24940.31c75b1-SNAPSHOT",
@@ -13900,7 +13900,7 @@
       "v": "feature-Add-tests-for-the-review-intention-#3584.2024.1.24242.3cc8e07-SNAPSHOT",
       "pre": true,
       "branch": "feature-Add-tests-for-the-review-intention-#3584",
-      "d": "2026-11-06T12:51:56Z"
+      "d": "2026-12-05T04:01:26Z"
     },
     {
       "v": "feature-Add-tests-for-the-review-intention-#3584.2024.1.24241.0493520-SNAPSHOT",
@@ -13918,13 +13918,13 @@
       "v": "feature-Add-tests-for-the-review-intention-#3584.2024.1.24236.7329288-SNAPSHOT",
       "pre": true,
       "branch": "feature-Add-tests-for-the-review-intention-#3584",
-      "d": "2026-11-05T11:32:05Z"
+      "d": "2026-12-05T04:01:25Z"
     },
     {
       "v": "feature-Add-tests-for-the-review-intention-#3584.2024.1.24235.4c45127-SNAPSHOT",
       "pre": true,
       "branch": "feature-Add-tests-for-the-review-intention-#3584",
-      "d": "2026-11-05T09:57:58Z"
+      "d": "2026-12-05T04:01:24Z"
     },
     {
       "v": "cleanup.2022.3.24775.b780aec",

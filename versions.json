@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "generatedAt": "2026-12-05T14:03:22.200Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -190,18 +190,18 @@
         {
           "line": "9999.9",
           "latest": "9999.9.27029.f80aa15-SNAPSHOT",
+          "latestDate": "2026-12-05T03:02:58Z",
           "latestIsPreRelease": true,
           "total": 37,
-          "stable": 0,
-          "latestDate": "2026-12-05T03:02:58Z"
+          "stable": 0
         },
         {
           "line": "2026.1",
           "latest": "2026.1.27030.64a5a91",
+          "latestDate": "2026-12-05T03:24:29Z",
           "latestIsPreRelease": false,
           "total": 30,
-          "stable": 30,
-          "latestDate": "2026-12-05T03:24:29Z"
+          "stable": 30
         },
         {
           "line": "2025.1",
@@ -320,10 +320,10 @@
         {
           "line": "2026.1",
           "latest": "2026.1.27030.64a5a91",
+          "latestDate": "2026-12-05T03:25:11Z",
           "latestIsPreRelease": false,
           "total": 51,
-          "stable": 51,
-          "latestDate": "2026-12-05T03:25:11Z"
+          "stable": 51
         },
         {
           "line": "2025.1",
@@ -458,18 +458,18 @@
         {
           "line": "9999.9",
           "latest": "9999.9.26747.f5e6fd9",
+          "latestDate": "2026-12-05T03:58:05Z",
           "latestIsPreRelease": false,
           "total": 420,
-          "stable": 420,
-          "latestDate": "2026-12-05T03:58:05Z"
+          "stable": 420
         },
         {
           "line": "2026.1",
           "latest": "2026.1.26746.7dcd24d",
+          "latestDate": "2026-12-05T03:45:14Z",
           "latestIsPreRelease": false,
           "total": 51,
-          "stable": 51,
-          "latestDate": "2026-12-05T03:45:14Z"
+          "stable": 51
         },
         {
           "line": "2025.1",
@@ -1391,9 +1391,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 108,
-      "released": 108,
-      "stable": 101,
+      "total": 106,
+      "released": 106,
+      "stable": 99,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1464,17 +1464,17 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.523",
+          "latest": "263.8311.528",
           "latestIsPreRelease": false,
-          "total": 34,
-          "stable": 34
+          "total": 35,
+          "stable": 35
         },
         {
           "line": "263.7307",
           "latest": "263.7307.368",
           "latestIsPreRelease": false,
-          "total": 39,
-          "stable": 39
+          "total": 36,
+          "stable": 36
         },
         {
           "line": "261.27258",

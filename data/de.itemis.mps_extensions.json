@@ -5,7 +5,7 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "generatedAt": "2026-12-05T14:03:22.200Z",
   "total": 1425,
   "released": 885,
   "stable": 848,
@@ -28,7 +28,7 @@
         {
           "v": "9999.9.27026.adcaada-SNAPSHOT",
           "pre": true,
-          "d": "2026-12-03T03:03:05Z"
+          "d": "2026-12-04T11:40:18Z"
         },
         {
           "v": "9999.9.27022.7c9b3e8-SNAPSHOT",
@@ -4712,7 +4712,7 @@
       "v": "renovate-master-mps.9999.9.2899.d7ae874-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-03T22:08:51Z"
+      "d": "2026-12-04T11:40:14Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2897.4e617fe-SNAPSHOT",
@@ -7676,7 +7676,7 @@
       "v": "bugfix-optional-cell-generator-improvements.2026.1.2898.9ccb60a-SNAPSHOT",
       "pre": true,
       "branch": "bugfix-optional-cell-generator-improvements",
-      "d": "2026-12-03T21:52:59Z"
+      "d": "2026-12-04T11:39:50Z"
     },
     {
       "v": "bugfix-optional-cell-generator-improvements.2026.1.2896.9babed1-SNAPSHOT",
