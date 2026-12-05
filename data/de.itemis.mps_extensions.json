@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-04T19:33:12.727Z",
-  "total": 1421,
-  "released": 883,
-  "stable": 847,
-  "preRelease": 36,
-  "branchCount": 538,
+  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "total": 1425,
+  "released": 885,
+  "stable": 848,
+  "preRelease": 37,
+  "branchCount": 540,
   "branches": 96,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27026.adcaada-SNAPSHOT",
+      "latest": "9999.9.27029.f80aa15-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 36,
+      "total": 37,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27029.f80aa15-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-05T03:02:58Z"
+        },
         {
           "v": "9999.9.27026.adcaada-SNAPSHOT",
           "pre": true,
@@ -201,15 +206,20 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-03T03:03:05Z"
+      "latestDate": "2026-12-05T03:02:58Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27028.5b73fea",
+      "latest": "2026.1.27030.64a5a91",
       "latestIsPreRelease": false,
-      "total": 29,
-      "stable": 29,
+      "total": 30,
+      "stable": 30,
       "versions": [
+        {
+          "v": "2026.1.27030.64a5a91",
+          "pre": false,
+          "d": "2026-12-05T03:24:29Z"
+        },
         {
           "v": "2026.1.27028.5b73fea",
           "pre": false,
@@ -356,7 +366,7 @@
           "d": "2026-06-23T13:28:12Z"
         }
       ],
-      "latestDate": "2026-12-03T03:28:28Z"
+      "latestDate": "2026-12-05T03:24:29Z"
     },
     {
       "line": "2025.1",
@@ -4679,6 +4689,18 @@
       "pre": true,
       "branch": "renovate-mps-jbr",
       "d": "2026-08-07T13:43:47Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2904.3c14c20-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-04T23:19:36Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2903.b41e343-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-04T19:15:57Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2900.a88622b-SNAPSHOT",

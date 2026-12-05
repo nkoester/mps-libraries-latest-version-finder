@@ -5,21 +5,26 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-04T19:33:12.727Z",
-  "total": 3368,
-  "released": 2115,
-  "stable": 2109,
-  "preRelease": 6,
-  "branchCount": 1253,
+  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "total": 3372,
+  "released": 2117,
+  "stable": 2110,
+  "preRelease": 7,
+  "branchCount": 1255,
   "branches": 274,
   "lines": [
     {
       "line": "9999.9",
       "latest": "9999.9.26697.2b07707",
       "latestIsPreRelease": false,
-      "total": 434,
+      "total": 435,
       "stable": 428,
       "versions": [
+        {
+          "v": "9999.9.27029.f80aa15-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-05T03:02:58Z"
+        },
         {
           "v": "9999.9.27026.adcaada-SNAPSHOT",
           "pre": true,
@@ -2195,11 +2200,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27028.5b73fea",
+      "latest": "2026.1.27030.64a5a91",
       "latestIsPreRelease": false,
-      "total": 50,
-      "stable": 50,
+      "total": 51,
+      "stable": 51,
       "versions": [
+        {
+          "v": "2026.1.27030.64a5a91",
+          "pre": false,
+          "d": "2026-12-05T03:25:11Z"
+        },
         {
           "v": "2026.1.27028.5b73fea",
           "pre": false,
@@ -2451,7 +2461,7 @@
           "d": "2026-06-29T14:48:04Z"
         }
       ],
-      "latestDate": "2026-12-03T03:29:10Z"
+      "latestDate": "2026-12-05T03:25:11Z"
     },
     {
       "line": "2025.1",
@@ -11673,6 +11683,18 @@
       "pre": true,
       "branch": "renovate-master-mpsbuild",
       "d": "2025-10-09T05:55:24Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2904.3c14c20-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-04T23:19:36Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2903.b41e343-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-04T19:15:57Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2900.a88622b-SNAPSHOT",

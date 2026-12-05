@@ -4,6 +4,7 @@
   "slug": "de.itemis.mps_extensions",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.27029.f80aa15-SNAPSHOT": [],
     "9999.9.27026.adcaada-SNAPSHOT": [],
     "9999.9.27022.7c9b3e8-SNAPSHOT": [],
     "9999.9.27017.0150362-SNAPSHOT": [],
@@ -40,6 +41,7 @@
     "9999.9.3458.117f0df-SNAPSHOT": [],
     "9999.9.3454.4971881-SNAPSHOT": [],
     "9999.9.3431.d5ea3b6-SNAPSHOT": [],
+    "2026.1.27030.64a5a91": [],
     "2026.1.27028.5b73fea": [],
     "2026.1.27025.b180549": [],
     "2026.1.27021.3453658": [],

@@ -5,21 +5,26 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2026-12-04T19:33:12.727Z",
-  "total": 2777,
-  "released": 1935,
-  "stable": 1935,
+  "generatedAt": "2026-12-05T04:01:25.193Z",
+  "total": 2778,
+  "released": 1937,
+  "stable": 1937,
   "preRelease": 0,
-  "branchCount": 842,
+  "branchCount": 841,
   "branches": 190,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.26745.f5e6fd9",
+      "latest": "9999.9.26747.f5e6fd9",
       "latestIsPreRelease": false,
-      "total": 419,
-      "stable": 419,
+      "total": 420,
+      "stable": 420,
       "versions": [
+        {
+          "v": "9999.9.26747.f5e6fd9",
+          "pre": false,
+          "d": "2026-12-05T03:58:05Z"
+        },
         {
           "v": "9999.9.26745.f5e6fd9",
           "pre": false,
@@ -2116,15 +2121,20 @@
           "d": "2025-11-04T16:13:32Z"
         }
       ],
-      "latestDate": "2026-12-03T03:54:40Z"
+      "latestDate": "2026-12-05T03:58:05Z"
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.26744.7dcd24d",
+      "latest": "2026.1.26746.7dcd24d",
       "latestIsPreRelease": false,
-      "total": 50,
-      "stable": 50,
+      "total": 51,
+      "stable": 51,
       "versions": [
+        {
+          "v": "2026.1.26746.7dcd24d",
+          "pre": false,
+          "d": "2026-12-05T03:45:14Z"
+        },
         {
           "v": "2026.1.26744.7dcd24d",
           "pre": false,
@@ -2376,7 +2386,7 @@
           "d": "2026-06-29T15:03:08Z"
         }
       ],
-      "latestDate": "2026-12-03T03:51:07Z"
+      "latestDate": "2026-12-05T03:45:14Z"
     },
     {
       "line": "2025.1",
@@ -10903,12 +10913,6 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-patch-mpsextensions251",
       "d": "2026-08-06T08:54:12Z"
-    },
-    {
-      "v": "renovate-maintenance-mps20251-patch-mpsextensions251.2025.1.24845.6142b88-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-maintenance-mps20251-patch-mpsextensions251",
-      "d": "2026-08-06T05:16:00Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-mpsextensions251.2025.1.24843.80e3204-SNAPSHOT",

@@ -4,6 +4,12 @@
   "slug": "com.mbeddr_platform",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.27029.f80aa15-SNAPSHOT": [
+      [
+        "de.itemis.mps_extensions",
+        "9999.9.27029.f80aa15-SNAPSHOT"
+      ]
+    ],
     "9999.9.27026.adcaada-SNAPSHOT": [
       [
         "de.itemis.mps_extensions",
@@ -1541,6 +1547,16 @@
       [
         "de.itemis.mps_extensions",
         "9999.9.3492.79ad834-SNAPSHOT"
+      ]
+    ],
+    "2026.1.27030.64a5a91": [
+      [
+        "de.itemis.mps_extensions",
+        "2026.1.27030.64a5a91"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2026.1.3"
       ]
     ],
     "2026.1.27028.5b73fea": [

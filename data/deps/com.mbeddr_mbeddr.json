@@ -4,6 +4,12 @@
   "slug": "com.mbeddr_mbeddr",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.26747.f5e6fd9": [
+      [
+        "com.mbeddr_platform",
+        "9999.9.27029.f80aa15-SNAPSHOT"
+      ]
+    ],
     "9999.9.26745.f5e6fd9": [
       [
         "com.mbeddr_platform",
@@ -2516,6 +2522,12 @@
       [
         "com.mbeddr_platform",
         "unspecified"
+      ]
+    ],
+    "2026.1.26746.7dcd24d": [
+      [
+        "com.mbeddr_platform",
+        "2026.1.27030.64a5a91"
       ]
     ],
     "2026.1.26744.7dcd24d": [
