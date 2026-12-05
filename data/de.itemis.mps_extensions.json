@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-05T14:03:22.200Z",
-  "total": 1425,
+  "generatedAt": "2026-12-05T19:01:36.275Z",
+  "total": 1426,
   "released": 885,
   "stable": 848,
   "preRelease": 37,
-  "branchCount": 540,
+  "branchCount": 541,
   "branches": 96,
   "lines": [
     {
@@ -4689,6 +4689,12 @@
       "pre": true,
       "branch": "renovate-mps-jbr",
       "d": "2026-08-07T13:43:47Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2905.8d6a28b-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-05T14:15:07Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2904.3c14c20-SNAPSHOT",
