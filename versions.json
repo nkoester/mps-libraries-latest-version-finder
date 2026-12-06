@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:01:36.275Z",
+  "generatedAt": "2026-12-06T03:39:37.574Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -447,11 +447,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_mbeddr",
       "ok": true,
-      "total": 2778,
+      "total": 2786,
       "released": 1937,
       "stable": 1937,
       "preRelease": 0,
-      "branchCount": 841,
+      "branchCount": 849,
       "branches": 190,
       "dataFile": "data/com.mbeddr_mbeddr.json",
       "lines": [
