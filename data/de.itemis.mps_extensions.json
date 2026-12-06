@@ -5,7 +5,7 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-06T03:39:37.574Z",
+  "generatedAt": "2026-12-06T18:59:35.989Z",
   "total": 1426,
   "released": 885,
   "stable": 848,
@@ -4685,12 +4685,6 @@
       "d": "2026-08-10T09:03:16Z"
     },
     {
-      "v": "renovate-mps-jbr.9999.9.2306.d0690ef-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-mps-jbr",
-      "d": "2026-08-07T13:43:47Z"
-    },
-    {
       "v": "renovate-master-mps.9999.9.2905.8d6a28b-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -7455,6 +7449,12 @@
       "pre": true,
       "branch": "claude-project-thread-ywhmil",
       "d": "2026-12-03T02:20:11Z"
+    },
+    {
+      "v": "claude-pre-commit-hooks-mps20241.2024.1.2906.a98aa7d-SNAPSHOT",
+      "pre": true,
+      "branch": "claude-pre-commit-hooks-mps20241",
+      "d": "2026-12-06T15:48:35Z"
     },
     {
       "v": "claude-pre-commit-hooks-mps20241.2024.1.2612.2477de2-SNAPSHOT",
