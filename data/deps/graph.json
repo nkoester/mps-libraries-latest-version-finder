@@ -136,9 +136,9 @@
     "2024.1": {
       "latest": {
         "com.jetbrains_mps": "2024.1.6",
-        "de.itemis.mps_extensions": "2024.1.27024.ba91f0e",
-        "com.mbeddr_platform": "2024.1.27024.ba91f0e",
-        "com.mbeddr_mbeddr": "2024.1.26740.81d9fa9",
+        "de.itemis.mps_extensions": "2024.1.27031.c13a6f1",
+        "com.mbeddr_platform": "2024.1.27031.c13a6f1",
+        "com.mbeddr_mbeddr": "2024.1.26748.81d9fa9",
         "org.iets3_opensource": "2024.1.11800.613f3bc",
         "org.mpsqa_all-in-one": "2024.1.1436.3cd3456"
       },
@@ -146,7 +146,7 @@
         [
           "com.mbeddr_platform",
           "de.itemis.mps_extensions",
-          "2024.1.27024.ba91f0e"
+          "2024.1.27031.c13a6f1"
         ],
         [
           "com.mbeddr_platform",
@@ -156,7 +156,7 @@
         [
           "com.mbeddr_mbeddr",
           "com.mbeddr_platform",
-          "2024.1.27024.ba91f0e"
+          "2024.1.27031.c13a6f1"
         ],
         [
           "org.iets3_opensource",

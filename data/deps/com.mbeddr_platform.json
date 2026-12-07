@@ -4507,6 +4507,16 @@
         "2024.3-EAP1"
       ]
     ],
+    "2024.1.27031.c13a6f1": [
+      [
+        "de.itemis.mps_extensions",
+        "2024.1.27031.c13a6f1"
+      ],
+      [
+        "com.jetbrains_mps",
+        "2024.1.6"
+      ]
+    ],
     "2024.1.27024.ba91f0e": [
       [
         "de.itemis.mps_extensions",
