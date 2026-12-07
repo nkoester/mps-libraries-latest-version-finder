@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-07T03:57:27.638Z",
-  "total": 1427,
+  "generatedAt": "2026-12-07T16:42:46.891Z",
+  "total": 1431,
   "released": 886,
   "stable": 849,
   "preRelease": 37,
-  "branchCount": 541,
+  "branchCount": 545,
   "branches": 96,
   "lines": [
     {
@@ -23,7 +23,7 @@
         {
           "v": "9999.9.27029.f80aa15-SNAPSHOT",
           "pre": true,
-          "d": "2026-12-05T03:02:58Z"
+          "d": "2026-12-06T15:49:03Z"
         },
         {
           "v": "9999.9.27026.adcaada-SNAPSHOT",
@@ -206,7 +206,7 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-05T03:02:58Z"
+      "latestDate": "2026-12-06T15:49:03Z"
     },
     {
       "line": "2026.1",
@@ -4690,22 +4690,28 @@
       "d": "2026-08-10T09:03:16Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2913.057c430-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-07T10:42:19Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2905.8d6a28b-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-05T14:15:07Z"
+      "d": "2026-12-06T15:48:59Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2904.3c14c20-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-04T23:19:36Z"
+      "d": "2026-12-06T15:48:59Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2903.b41e343-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-04T19:15:57Z"
+      "d": "2026-12-06T15:48:58Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2900.a88622b-SNAPSHOT",
@@ -5812,6 +5818,12 @@
       "d": "2026-10-23T02:01:24Z"
     },
     {
+      "v": "merge-mps20261.2026.1.2911.7cdf939-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-07T09:17:42Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.2888.fc584a2-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -6032,6 +6044,12 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-08-10T09:56:18Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2909.e46005f-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2026-12-07T07:40:53Z"
     },
     {
       "v": "merge-mps20251.2025.1.2865.d6b640f-SNAPSHOT",
@@ -6304,10 +6322,16 @@
       "d": "2024-01-16T08:47:43Z"
     },
     {
+      "v": "merge-master.9999.9.2912.e1e50fb-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-07T10:39:53Z"
+    },
+    {
       "v": "merge-master.9999.9.2902.f8f5bdc-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
-      "d": "2026-12-04T14:07:49Z"
+      "d": "2026-12-06T15:48:45Z"
     },
     {
       "v": "merge-master.9999.9.2890.c16c12a-SNAPSHOT",
