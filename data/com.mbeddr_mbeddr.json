@@ -5,12 +5,12 @@
   "repo": "mbeddr/mbeddr.core",
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2026-12-07T16:42:46.891Z",
-  "total": 2788,
+  "generatedAt": "2026-12-08T00:15:17.154Z",
+  "total": 2790,
   "released": 1938,
   "stable": 1938,
   "preRelease": 0,
-  "branchCount": 850,
+  "branchCount": 852,
   "branches": 190,
   "lines": [
     {
@@ -10092,6 +10092,12 @@
       "d": "2026-11-26T06:48:45Z"
     },
     {
+      "v": "renovate-master-mpsmaster.9999.9.25475.66c3845-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsmaster",
+      "d": "2026-12-07T18:43:47Z"
+    },
+    {
       "v": "renovate-master-mpsmaster.9999.9.25475.659ec3f-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsmaster",
@@ -11080,6 +11086,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20241-prek-0.x",
       "d": "2026-12-05T23:06:58Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20241-prek-0.x.2024.1.24261.435cd6b-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-prek-0.x",
+      "d": "2026-12-07T18:44:27Z"
     },
     {
       "v": "renovate-maintenance-mps20241-prek-0.x.2024.1.24197.99bd6da-SNAPSHOT",

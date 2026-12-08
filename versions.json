@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:42:46.891Z",
+  "generatedAt": "2026-12-08T00:15:17.154Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -447,11 +447,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_mbeddr",
       "ok": true,
-      "total": 2788,
+      "total": 2790,
       "released": 1938,
       "stable": 1938,
       "preRelease": 0,
-      "branchCount": 850,
+      "branchCount": 852,
       "branches": 190,
       "dataFile": "data/com.mbeddr_mbeddr.json",
       "lines": [
@@ -588,34 +588,34 @@
         {
           "line": "9999.9",
           "latest": "9999.9.11853.22aecc7",
+          "latestDate": "2026-12-07T14:01:15Z",
           "latestIsPreRelease": false,
           "total": 201,
-          "stable": 201,
-          "latestDate": "2026-12-07T14:01:15Z"
+          "stable": 201
         },
         {
           "line": "2026.1",
           "latest": "2026.1.11844.8ea760d",
+          "latestDate": "2026-12-07T10:33:49Z",
           "latestIsPreRelease": false,
           "total": 42,
-          "stable": 42,
-          "latestDate": "2026-12-07T10:33:49Z"
+          "stable": 42
         },
         {
           "line": "2025.1",
           "latest": "2025.1.11855.dc2c8ea",
+          "latestDate": "2026-12-07T13:59:30Z",
           "latestIsPreRelease": false,
           "total": 161,
-          "stable": 155,
-          "latestDate": "2026-12-07T13:59:30Z"
+          "stable": 155
         },
         {
           "line": "2024.1",
           "latest": "2024.1.11838.0cee195",
+          "latestDate": "2026-12-07T08:17:56Z",
           "latestIsPreRelease": false,
           "total": 289,
-          "stable": 288,
-          "latestDate": "2026-12-07T08:17:56Z"
+          "stable": 288
         },
         {
           "line": "2023.2",
@@ -1391,9 +1391,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 97,
-      "released": 97,
-      "stable": 90,
+      "total": 98,
+      "released": 98,
+      "stable": 91,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1464,10 +1464,10 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.530",
+          "latest": "263.8311.532",
           "latestIsPreRelease": false,
-          "total": 36,
-          "stable": 36
+          "total": 37,
+          "stable": 37
         },
         {
           "line": "263.7307",
