@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:18:05.586Z",
+  "generatedAt": "2026-12-08T22:11:01.337Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -179,21 +179,21 @@
       "lineScheme": "prerelease",
       "slug": "com.jetbrains.mps_mps-prerelease",
       "ok": true,
-      "total": 66,
-      "released": 66,
+      "total": 67,
+      "released": 67,
       "stable": 0,
-      "preRelease": 66,
+      "preRelease": 67,
       "branchCount": 0,
       "branches": 0,
       "dataFile": "data/com.jetbrains.mps_mps-prerelease.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "263.8311.541",
+          "latest": "263.8311.543",
           "latestIsPreRelease": true,
-          "total": 66,
+          "total": 67,
           "stable": 0,
-          "latestDate": "2026-12-08T15:07:38Z"
+          "latestDate": "2026-12-08T18:07:31Z"
         }
       ]
     },
@@ -205,11 +205,11 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1436,
+      "total": 1437,
       "released": 889,
       "stable": 851,
       "preRelease": 38,
-      "branchCount": 547,
+      "branchCount": 548,
       "branches": 96,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
@@ -331,11 +331,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3384,
+      "total": 3385,
       "released": 2121,
       "stable": 2113,
       "preRelease": 8,
-      "branchCount": 1263,
+      "branchCount": 1264,
       "branches": 275,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
@@ -481,11 +481,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_mbeddr",
       "ok": true,
-      "total": 2798,
+      "total": 2799,
       "released": 1941,
       "stable": 1941,
       "preRelease": 0,
-      "branchCount": 857,
+      "branchCount": 858,
       "branches": 190,
       "dataFile": "data/com.mbeddr_mbeddr.json",
       "lines": [
@@ -630,10 +630,10 @@
         {
           "line": "2026.1",
           "latest": "2026.1.11856.8ea760d",
+          "latestDate": "2026-12-08T09:31:27Z",
           "latestIsPreRelease": false,
           "total": 43,
-          "stable": 43,
-          "latestDate": "2026-12-08T09:31:27Z"
+          "stable": 43
         },
         {
           "line": "2025.1",
@@ -1425,9 +1425,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 100,
-      "released": 100,
-      "stable": 93,
+      "total": 101,
+      "released": 101,
+      "stable": 94,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1498,10 +1498,10 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.541",
+          "latest": "263.8311.543",
           "latestIsPreRelease": false,
-          "total": 41,
-          "stable": 41
+          "total": 42,
+          "stable": 42
         },
         {
           "line": "263.7307",
