@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:13:15.227Z",
+  "generatedAt": "2026-12-08T09:13:46.054Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -190,10 +190,10 @@
         {
           "line": "9999.9",
           "latest": "263.8311.537",
+          "latestDate": "2026-12-08T09:05:27Z",
           "latestIsPreRelease": true,
           "total": 64,
-          "stable": 0,
-          "latestDate": "2026-12-08T09:05:27Z"
+          "stable": 0
         }
       ]
     },
@@ -216,26 +216,26 @@
         {
           "line": "9999.9",
           "latest": "9999.9.27032.518b3e9-SNAPSHOT",
+          "latestDate": "2026-12-08T03:02:58Z",
           "latestIsPreRelease": true,
           "total": 38,
-          "stable": 0,
-          "latestDate": "2026-12-08T03:02:58Z"
+          "stable": 0
         },
         {
           "line": "2026.1",
           "latest": "2026.1.27034.dbee2c5",
+          "latestDate": "2026-12-08T03:24:39Z",
           "latestIsPreRelease": false,
           "total": 31,
-          "stable": 31,
-          "latestDate": "2026-12-08T03:24:39Z"
+          "stable": 31
         },
         {
           "line": "2025.1",
           "latest": "2025.1.27033.0dbbd90",
+          "latestDate": "2026-12-08T03:24:40Z",
           "latestIsPreRelease": false,
           "total": 131,
-          "stable": 131,
-          "latestDate": "2026-12-08T03:24:40Z"
+          "stable": 131
         },
         {
           "line": "2024.3",
@@ -350,18 +350,18 @@
         {
           "line": "2026.1",
           "latest": "2026.1.27034.dbee2c5",
+          "latestDate": "2026-12-08T03:25:24Z",
           "latestIsPreRelease": false,
           "total": 52,
-          "stable": 52,
-          "latestDate": "2026-12-08T03:25:24Z"
+          "stable": 52
         },
         {
           "line": "2025.1",
           "latest": "2025.1.27033.0dbbd90",
+          "latestDate": "2026-12-08T03:25:28Z",
           "latestIsPreRelease": false,
           "total": 279,
-          "stable": 279,
-          "latestDate": "2026-12-08T03:25:28Z"
+          "stable": 279
         },
         {
           "line": "2024.3",
@@ -492,26 +492,26 @@
         {
           "line": "9999.9",
           "latest": "9999.9.26751.f5e6fd9",
+          "latestDate": "2026-12-08T03:58:05Z",
           "latestIsPreRelease": false,
           "total": 421,
-          "stable": 421,
-          "latestDate": "2026-12-08T03:58:05Z"
+          "stable": 421
         },
         {
           "line": "2026.1",
           "latest": "2026.1.26749.7dcd24d",
+          "latestDate": "2026-12-08T03:45:40Z",
           "latestIsPreRelease": false,
           "total": 52,
-          "stable": 52,
-          "latestDate": "2026-12-08T03:45:40Z"
+          "stable": 52
         },
         {
           "line": "2025.1",
           "latest": "2025.1.26750.dfcaa6a",
+          "latestDate": "2026-12-08T03:45:34Z",
           "latestIsPreRelease": false,
           "total": 277,
-          "stable": 277,
-          "latestDate": "2026-12-08T03:45:34Z"
+          "stable": 277
         },
         {
           "line": "2024.3",
