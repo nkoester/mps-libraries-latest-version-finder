@@ -5,12 +5,12 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-09T07:25:23.375Z",
-  "total": 3196,
+  "generatedAt": "2026-12-09T18:43:58.623Z",
+  "total": 3200,
   "released": 1805,
   "stable": 1798,
   "preRelease": 7,
-  "branchCount": 1391,
+  "branchCount": 1395,
   "branches": 263,
   "lines": [
     {
@@ -9313,6 +9313,12 @@
       "d": "2026-04-16T14:50:29Z"
     },
     {
+      "v": "renovate-master-mpsversion.9999.9.11860.1242d5e-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsversion",
+      "d": "2026-12-09T14:56:59Z"
+    },
+    {
       "v": "renovate-master-mpsversion.9999.9.11840.9dfaaf5-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mpsversion",
@@ -9409,6 +9415,12 @@
       "d": "2026-03-04T14:02:10Z"
     },
     {
+      "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11863.ced5552-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20261-patch-third-party-minor",
+      "d": "2026-12-09T15:00:56Z"
+    },
+    {
       "v": "renovate-maintenance-mps20261-patch-third-party-minor.2026.1.11839.2433592-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20261-patch-third-party-minor",
@@ -9479,6 +9491,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-third-party-minor",
       "d": "2026-10-07T01:43:56Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-third-party-minor.2025.1.11862.b6746c9-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-third-party-minor",
+      "d": "2026-12-09T15:00:30Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-third-party-minor.2025.1.11815.d3123ef-SNAPSHOT",
@@ -10745,6 +10763,12 @@
       "pre": false,
       "branch": "merge-20213",
       "d": "2024-02-12T12:33:47Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.11859.7c964b0-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-09T08:59:59Z"
     },
     {
       "v": "merge-mps20261.2026.1.11830.4802abb-SNAPSHOT",
