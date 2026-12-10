@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:43:58.623Z",
+  "generatedAt": "2026-12-10T20:38:22.038Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -179,21 +179,21 @@
       "lineScheme": "prerelease",
       "slug": "com.jetbrains.mps_mps-prerelease",
       "ok": true,
-      "total": 67,
-      "released": 67,
+      "total": 66,
+      "released": 66,
       "stable": 0,
-      "preRelease": 67,
+      "preRelease": 66,
       "branchCount": 0,
       "branches": 0,
       "dataFile": "data/com.jetbrains.mps_mps-prerelease.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "263.8311.543",
-          "latestDate": "2026-12-08T18:07:31Z",
+          "latest": "263.8311.561",
           "latestIsPreRelease": true,
-          "total": 67,
-          "stable": 0
+          "total": 66,
+          "stable": 0,
+          "latestDate": "2026-12-10T18:05:20Z"
         }
       ]
     },
@@ -205,12 +205,12 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1437,
+      "total": 1428,
       "released": 889,
       "stable": 851,
       "preRelease": 38,
-      "branchCount": 548,
-      "branches": 96,
+      "branchCount": 539,
+      "branches": 94,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
         {
@@ -331,12 +331,12 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3385,
+      "total": 3389,
       "released": 2121,
       "stable": 2113,
       "preRelease": 8,
-      "branchCount": 1264,
-      "branches": 275,
+      "branchCount": 1268,
+      "branches": 276,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
         {
@@ -611,37 +611,37 @@
       "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
       "slug": "org.iets3_opensource",
       "ok": true,
-      "total": 3200,
-      "released": 1805,
-      "stable": 1798,
+      "total": 3214,
+      "released": 1810,
+      "stable": 1803,
       "preRelease": 7,
-      "branchCount": 1395,
+      "branchCount": 1404,
       "branches": 263,
       "dataFile": "data/org.iets3_opensource.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.11853.22aecc7",
-          "latestDate": "2026-12-07T14:01:15Z",
+          "latest": "9999.9.11873.30b80bc",
           "latestIsPreRelease": false,
-          "total": 201,
-          "stable": 201
+          "total": 203,
+          "stable": 203,
+          "latestDate": "2026-12-10T11:19:27Z"
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.11856.8ea760d",
-          "latestDate": "2026-12-08T09:31:27Z",
+          "latest": "2026.1.11870.3577f0d",
           "latestIsPreRelease": false,
-          "total": 43,
-          "stable": 43
+          "total": 45,
+          "stable": 45,
+          "latestDate": "2026-12-10T09:05:17Z"
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.11855.dc2c8ea",
-          "latestDate": "2026-12-07T13:59:30Z",
+          "latest": "2025.1.11867.9baac14",
           "latestIsPreRelease": false,
-          "total": 161,
-          "stable": 155
+          "total": 162,
+          "stable": 156,
+          "latestDate": "2026-12-10T08:42:26Z"
         },
         {
           "line": "2024.1",
@@ -740,9 +740,9 @@
       "repo": "mbeddr/mps-qa",
       "slug": "org.mpsqa_all-in-one",
       "ok": true,
-      "total": 447,
-      "released": 418,
-      "stable": 418,
+      "total": 448,
+      "released": 419,
+      "stable": 419,
       "preRelease": 0,
       "branchCount": 29,
       "branches": 13,
@@ -758,11 +758,11 @@
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.1519.a63cf82",
-          "latestDate": "2026-11-09T10:40:20Z",
+          "latest": "2026.1.1530.025aa97",
           "latestIsPreRelease": false,
-          "total": 11,
-          "stable": 11
+          "total": 12,
+          "stable": 12,
+          "latestDate": "2026-12-10T14:36:18Z"
         },
         {
           "line": "2025.1",
@@ -1425,9 +1425,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 101,
-      "released": 101,
-      "stable": 94,
+      "total": 100,
+      "released": 100,
+      "stable": 93,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1498,17 +1498,17 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.543",
+          "latest": "263.8311.561",
           "latestIsPreRelease": false,
-          "total": 42,
-          "stable": 42
+          "total": 44,
+          "stable": 44
         },
         {
           "line": "263.7307",
           "latest": "263.7307.368",
           "latestIsPreRelease": false,
-          "total": 24,
-          "stable": 24
+          "total": 21,
+          "stable": 21
         },
         {
           "line": "261.27258",

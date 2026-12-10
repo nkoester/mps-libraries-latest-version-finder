@@ -5377,6 +5377,18 @@
       ]
     },
     "org.iets3_opensource": {
+      "9999.9.11873.30b80bc": [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.543",
+        "IETS3/iets3.opensource",
+        "gradle/libs.versions.toml"
+      ],
+      "9999.9.11864.ad820ed": [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.543",
+        "IETS3/iets3.opensource",
+        "gradle/libs.versions.toml"
+      ],
       "9999.9.11853.22aecc7": [
         "com.jetbrains.mps_mps-prerelease",
         "263.8311.528",
