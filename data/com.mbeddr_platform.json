@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-11T21:44:38.412Z",
-  "total": 3390,
+  "generatedAt": "2026-12-12T03:54:42.877Z",
+  "total": 3391,
   "released": 2121,
   "stable": 2113,
   "preRelease": 8,
-  "branchCount": 1269,
-  "branches": 276,
+  "branchCount": 1270,
+  "branches": 277,
   "lines": [
     {
       "line": "9999.9",
@@ -17815,6 +17815,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_optionalCell_generator_speedup",
       "d": "2026-11-25T23:22:50Z"
+    },
+    {
+      "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2923.0a59b33-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
+      "d": "2026-12-12T00:10:59Z"
     },
     {
       "v": "bugfix-grammarcells_flag_generator_speedup.2026.1.2806.cfece7b-SNAPSHOT",

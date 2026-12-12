@@ -3296,6 +3296,7 @@
     "bugfix-grammarcells_optionalCell_generator_speedup.2026.1.2818.f3d68db-SNAPSHOT": "2026-11-26T10:52:27Z",
     "bugfix-grammarcells_optionalCell_generator_speedup.2026.1.2817.b9225b5-SNAPSHOT": "2026-11-26T09:44:41Z",
     "bugfix-grammarcells_optionalCell_generator_speedup.2026.1.2816.7dd621f-SNAPSHOT": "2026-11-25T23:22:50Z",
+    "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2923.0a59b33-SNAPSHOT": "2026-12-12T00:10:59Z",
     "bugfix-grammarcells_flag_generator_speedup.2026.1.2806.cfece7b-SNAPSHOT": "2026-11-25T14:40:22Z",
     "bugfix-grammarcells_flag_generator_speedup.2026.1.2780.9ecbf43-SNAPSHOT": "2026-11-24T14:27:21Z",
     "bugfix-grammarcells-flag-generation-size.2026.1.2846.f0ebe54-SNAPSHOT": "2026-11-30T18:08:02Z",

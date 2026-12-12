@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-11T21:44:38.412Z",
-  "total": 1429,
+  "generatedAt": "2026-12-12T03:54:42.877Z",
+  "total": 1430,
   "released": 889,
   "stable": 851,
   "preRelease": 38,
-  "branchCount": 540,
-  "branches": 94,
+  "branchCount": 541,
+  "branches": 95,
   "lines": [
     {
       "line": "9999.9",
@@ -7727,6 +7727,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_optionalCell_generator_speedup",
       "d": "2026-11-27T03:50:26Z"
+    },
+    {
+      "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2923.0a59b33-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
+      "d": "2026-12-12T00:10:59Z"
     },
     {
       "v": "bugfix-grammarcells_flag_generator_speedup.2026.1.2806.cfece7b-SNAPSHOT",
