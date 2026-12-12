@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:54:42.877Z",
+  "generatedAt": "2026-12-12T20:28:21.236Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -179,21 +179,21 @@
       "lineScheme": "prerelease",
       "slug": "com.jetbrains.mps_mps-prerelease",
       "ok": true,
-      "total": 67,
-      "released": 67,
+      "total": 65,
+      "released": 65,
       "stable": 0,
-      "preRelease": 67,
+      "preRelease": 65,
       "branchCount": 0,
       "branches": 0,
       "dataFile": "data/com.jetbrains.mps_mps-prerelease.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "263.8311.589",
-          "latestDate": "2026-12-11T21:07:13Z",
+          "latest": "263.8311.593",
           "latestIsPreRelease": true,
-          "total": 67,
-          "stable": 0
+          "total": 65,
+          "stable": 0,
+          "latestDate": "2026-12-12T12:07:24Z"
         }
       ]
     },
@@ -205,11 +205,11 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1430,
+      "total": 1431,
       "released": 889,
       "stable": 851,
       "preRelease": 38,
-      "branchCount": 541,
+      "branchCount": 542,
       "branches": 95,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
@@ -336,7 +336,7 @@
       "stable": 2113,
       "preRelease": 8,
       "branchCount": 1270,
-      "branches": 277,
+      "branches": 276,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
         {
@@ -1425,9 +1425,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 101,
-      "released": 101,
-      "stable": 94,
+      "total": 99,
+      "released": 99,
+      "stable": 92,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1498,17 +1498,17 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.589",
+          "latest": "263.8311.593",
           "latestIsPreRelease": false,
-          "total": 48,
-          "stable": 48
+          "total": 49,
+          "stable": 49
         },
         {
           "line": "263.7307",
           "latest": "263.7307.368",
           "latestIsPreRelease": false,
-          "total": 18,
-          "stable": 18
+          "total": 15,
+          "stable": 15
         },
         {
           "line": "261.27258",
