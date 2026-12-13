@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:28:21.236Z",
+  "generatedAt": "2026-12-13T02:31:27.139Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -190,10 +190,10 @@
         {
           "line": "9999.9",
           "latest": "263.8311.593",
+          "latestDate": "2026-12-12T12:07:24Z",
           "latestIsPreRelease": true,
           "total": 65,
-          "stable": 0,
-          "latestDate": "2026-12-12T12:07:24Z"
+          "stable": 0
         }
       ]
     },
