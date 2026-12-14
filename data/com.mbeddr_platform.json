@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-14T02:18:25.584Z",
-  "total": 3391,
+  "generatedAt": "2026-12-14T22:01:40.343Z",
+  "total": 3396,
   "released": 2121,
   "stable": 2113,
   "preRelease": 8,
-  "branchCount": 1270,
-  "branches": 276,
+  "branchCount": 1275,
+  "branches": 277,
   "lines": [
     {
       "line": "9999.9",
@@ -13593,6 +13593,18 @@
       "d": "2026-03-18T04:36:31Z"
     },
     {
+      "v": "perf-celllayout-incremental-postprocessing.2025.1.2929.4ce3818-SNAPSHOT",
+      "pre": true,
+      "branch": "perf-celllayout-incremental-postprocessing",
+      "d": "2026-12-14T15:19:55Z"
+    },
+    {
+      "v": "perf-celllayout-incremental-postprocessing.2025.1.2925.74dbc36-SNAPSHOT",
+      "pre": true,
+      "branch": "perf-celllayout-incremental-postprocessing",
+      "d": "2026-12-14T09:14:42Z"
+    },
+    {
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2920.dfd404e-SNAPSHOT",
       "pre": true,
       "branch": "perf-celllayout-incremental-postprocessing",
@@ -16803,6 +16815,18 @@
       "d": "2023-06-25T21:20:35Z"
     },
     {
+      "v": "feature-expressions-layout.2025.1.2928.d011dca-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-14T14:00:41Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2927.b5dbbae-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-14T13:06:20Z"
+    },
+    {
       "v": "feature-enh-name-dup-check.2021.1.23523.5134586",
       "pre": false,
       "branch": "feature-enh-name-dup-check",
@@ -17809,6 +17833,12 @@
       "pre": true,
       "branch": "bugfix-grammarcells_optionalCell_generator_speedup",
       "d": "2026-12-12T08:37:29Z"
+    },
+    {
+      "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2931.c7a2e65-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
+      "d": "2026-12-14T21:15:01Z"
     },
     {
       "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2924.8832fb4-SNAPSHOT",

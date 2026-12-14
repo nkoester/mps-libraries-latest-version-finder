@@ -4,6 +4,21 @@
   "slug": "org.iets3_opensource",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.11893.d1cb2d0": [
+      [
+        "org.mpsqa_all-in-one",
+        "9999.9.1521.e2414a6"
+      ],
+      [
+        "com.mbeddr_platform",
+        "9999.9.27029.f80aa15-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.543",
+        "source"
+      ]
+    ],
     "9999.9.11873.30b80bc": [
       [
         "org.mpsqa_all-in-one",
@@ -3049,6 +3064,16 @@
         "source"
       ]
     ],
+    "2026.1.11891.597403d": [
+      [
+        "org.mpsqa_all-in-one",
+        "2026.1.1519.a63cf82"
+      ],
+      [
+        "com.mbeddr_platform",
+        "2026.1.27034.dbee2c5"
+      ]
+    ],
     "2026.1.11870.3577f0d": [
       [
         "org.mpsqa_all-in-one",
@@ -3497,6 +3522,16 @@
       [
         "com.mbeddr_platform",
         "2026.1.26532.5b4aae7"
+      ]
+    ],
+    "2025.1.11889.30c58ca": [
+      [
+        "org.mpsqa_all-in-one",
+        "2025.1.1486.22468db"
+      ],
+      [
+        "com.mbeddr_platform",
+        "2025.1.27033.0dbbd90"
       ]
     ],
     "2025.1.11867.9baac14": [
@@ -5117,6 +5152,26 @@
       [
         "com.mbeddr_platform",
         "2025.1.25488.d49ff8e"
+      ]
+    ],
+    "2024.1.11884.94fcc1d": [
+      [
+        "org.mpsqa_all-in-one",
+        "2024.1.1436.3cd3456"
+      ],
+      [
+        "com.mbeddr_platform",
+        "2024.1.27031.c13a6f1"
+      ]
+    ],
+    "2024.1.11881.299fb17": [
+      [
+        "org.mpsqa_all-in-one",
+        "2024.1.1436.3cd3456"
+      ],
+      [
+        "com.mbeddr_platform",
+        "2024.1.27031.c13a6f1"
       ]
     ],
     "2024.1.11838.0cee195": [

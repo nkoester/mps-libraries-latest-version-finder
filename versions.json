@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:18:25.584Z",
+  "generatedAt": "2026-12-14T22:01:40.343Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -189,11 +189,11 @@
       "lines": [
         {
           "line": "9999.9",
-          "latest": "263.8311.596",
+          "latest": "263.8311.602",
           "latestIsPreRelease": true,
           "total": 64,
           "stable": 0,
-          "latestDate": "2026-12-14T00:07:39Z"
+          "latestDate": "2026-12-14T18:07:28Z"
         }
       ]
     },
@@ -205,12 +205,12 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1431,
+      "total": 1436,
       "released": 889,
       "stable": 851,
       "preRelease": 38,
-      "branchCount": 542,
-      "branches": 95,
+      "branchCount": 547,
+      "branches": 96,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
         {
@@ -331,12 +331,12 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3391,
+      "total": 3396,
       "released": 2121,
       "stable": 2113,
       "preRelease": 8,
-      "branchCount": 1270,
-      "branches": 276,
+      "branchCount": 1275,
+      "branches": 277,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
         {
@@ -611,45 +611,45 @@
       "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
       "slug": "org.iets3_opensource",
       "ok": true,
-      "total": 3215,
-      "released": 1810,
-      "stable": 1803,
+      "total": 3228,
+      "released": 1815,
+      "stable": 1808,
       "preRelease": 7,
-      "branchCount": 1405,
-      "branches": 263,
+      "branchCount": 1413,
+      "branches": 264,
       "dataFile": "data/org.iets3_opensource.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.11873.30b80bc",
-          "latestDate": "2026-12-10T11:19:27Z",
+          "latest": "9999.9.11893.d1cb2d0",
           "latestIsPreRelease": false,
-          "total": 203,
-          "stable": 203
+          "total": 204,
+          "stable": 204,
+          "latestDate": "2026-12-14T21:06:48Z"
         },
         {
           "line": "2026.1",
-          "latest": "2026.1.11870.3577f0d",
-          "latestDate": "2026-12-10T09:05:17Z",
+          "latest": "2026.1.11891.597403d",
           "latestIsPreRelease": false,
-          "total": 45,
-          "stable": 45
+          "total": 46,
+          "stable": 46,
+          "latestDate": "2026-12-14T20:01:48Z"
         },
         {
           "line": "2025.1",
-          "latest": "2025.1.11867.9baac14",
-          "latestDate": "2026-12-10T08:42:26Z",
+          "latest": "2025.1.11889.30c58ca",
           "latestIsPreRelease": false,
-          "total": 162,
-          "stable": 156
+          "total": 163,
+          "stable": 157,
+          "latestDate": "2026-12-14T18:52:22Z"
         },
         {
           "line": "2024.1",
-          "latest": "2024.1.11838.0cee195",
-          "latestDate": "2026-12-07T08:17:56Z",
+          "latest": "2024.1.11884.94fcc1d",
           "latestIsPreRelease": false,
-          "total": 289,
-          "stable": 288
+          "total": 291,
+          "stable": 290,
+          "latestDate": "2026-12-14T08:18:55Z"
         },
         {
           "line": "2023.2",
@@ -1425,9 +1425,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 96,
-      "released": 96,
-      "stable": 89,
+      "total": 98,
+      "released": 98,
+      "stable": 91,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1498,10 +1498,10 @@
         },
         {
           "line": "263.8311",
-          "latest": "263.8311.596",
+          "latest": "263.8311.602",
           "latestIsPreRelease": false,
-          "total": 50,
-          "stable": 50
+          "total": 52,
+          "stable": 52
         },
         {
           "line": "263.7307",

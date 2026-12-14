@@ -5,7 +5,7 @@
   "repo": "JetBrains/MPS",
   "lineScheme": "prerelease",
   "slug": "com.jetbrains.mps_mps-prerelease",
-  "generatedAt": "2026-12-14T02:18:25.584Z",
+  "generatedAt": "2026-12-14T22:01:40.343Z",
   "total": 64,
   "released": 64,
   "stable": 0,
@@ -15,11 +15,21 @@
   "lines": [
     {
       "line": "9999.9",
-      "latest": "263.8311.596",
+      "latest": "263.8311.602",
       "latestIsPreRelease": true,
       "total": 64,
       "stable": 0,
       "versions": [
+        {
+          "v": "263.8311.602",
+          "pre": true,
+          "d": "2026-12-14T18:07:28Z"
+        },
+        {
+          "v": "263.8311.599",
+          "pre": true,
+          "d": "2026-12-14T12:05:04Z"
+        },
         {
           "v": "263.8311.596",
           "pre": true,
@@ -326,22 +336,12 @@
           "d": "2026-11-16T12:07:49Z"
         },
         {
-          "v": "263.7307.320",
-          "pre": true,
-          "d": "2026-11-13T21:07:16Z"
-        },
-        {
-          "v": "263.7307.318",
-          "pre": true,
-          "d": "2026-11-13T18:06:44Z"
-        },
-        {
           "v": "261.27258.1164",
           "pre": true,
           "d": "2026-11-17T08:03:49Z"
         }
       ],
-      "latestDate": "2026-12-14T00:07:39Z"
+      "latestDate": "2026-12-14T18:07:28Z"
     }
   ],
   "branchBuilds": []
