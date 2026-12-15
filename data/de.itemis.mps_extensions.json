@@ -5,7 +5,7 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-14T22:01:40.343Z",
+  "generatedAt": "2026-12-15T08:11:22.085Z",
   "total": 1436,
   "released": 889,
   "stable": 851,
@@ -5437,12 +5437,6 @@
       "d": "2026-08-19T02:54:42Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2320.e3c709e-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-16T08:21:03Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -7367,6 +7361,12 @@
       "pre": true,
       "branch": "feature-interpreter-performance",
       "d": "2026-11-20T03:09:34Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2933.dea4fda-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-15T08:10:47Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2928.d011dca-SNAPSHOT",
