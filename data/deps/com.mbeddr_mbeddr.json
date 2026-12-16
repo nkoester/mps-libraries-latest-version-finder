@@ -4,6 +4,17 @@
   "slug": "com.mbeddr_mbeddr",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.26752.f5e6fd9": [
+      [
+        "com.mbeddr_platform",
+        "9999.9.27035.6e08bae-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.7307.336",
+        "source"
+      ]
+    ],
     "9999.9.26751.f5e6fd9": [
       [
         "com.mbeddr_platform",

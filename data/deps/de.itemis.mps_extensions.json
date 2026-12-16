@@ -4,6 +4,13 @@
   "slug": "de.itemis.mps_extensions",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.27035.6e08bae-SNAPSHOT": [
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "source"
+      ]
+    ],
     "9999.9.27032.518b3e9-SNAPSHOT": [
       [
         "com.jetbrains.mps_mps-prerelease",

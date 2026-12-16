@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-15T08:11:22.085Z",
-  "total": 1436,
-  "released": 889,
+  "generatedAt": "2026-12-16T00:56:37.420Z",
+  "total": 1446,
+  "released": 890,
   "stable": 851,
-  "preRelease": 38,
-  "branchCount": 547,
-  "branches": 96,
+  "preRelease": 39,
+  "branchCount": 556,
+  "branches": 99,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27032.518b3e9-SNAPSHOT",
+      "latest": "9999.9.27035.6e08bae-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 38,
+      "total": 39,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27035.6e08bae-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-15T18:46:20Z"
+        },
         {
           "v": "9999.9.27032.518b3e9-SNAPSHOT",
           "pre": true,
@@ -211,7 +216,7 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-08T03:02:58Z"
+      "latestDate": "2026-12-15T18:46:20Z"
     },
     {
       "line": "2026.1",
@@ -4702,7 +4707,7 @@
       "v": "renovate-master-mps.9999.9.2922.b5ac758-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-11T12:57:14Z"
+      "d": "2026-12-15T08:11:13Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2916.fc3a159-SNAPSHOT",
@@ -5758,7 +5763,7 @@
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2929.4ce3818-SNAPSHOT",
       "pre": true,
       "branch": "perf-celllayout-incremental-postprocessing",
-      "d": "2026-12-14T15:19:55Z"
+      "d": "2026-12-15T08:11:02Z"
     },
     {
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2925.74dbc36-SNAPSHOT",
@@ -5776,13 +5781,13 @@
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2919.2dd00ac-SNAPSHOT",
       "pre": true,
       "branch": "perf-celllayout-incremental-postprocessing",
-      "d": "2026-12-10T13:03:20Z"
+      "d": "2026-12-15T08:11:01Z"
     },
     {
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2918.5df23ef-SNAPSHOT",
       "pre": true,
       "branch": "perf-celllayout-incremental-postprocessing",
-      "d": "2026-12-10T11:37:38Z"
+      "d": "2026-12-15T08:11:00Z"
     },
     {
       "v": "perf-celllayout-incremental-postprocessing.2025.1.2917.d69bf53-SNAPSHOT",
@@ -5855,6 +5860,12 @@
       "pre": true,
       "branch": "migration-provisional-platform-20241",
       "d": "2026-10-23T02:01:24Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2934.e530969-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-15T08:08:08Z"
     },
     {
       "v": "merge-mps20261.2026.1.2911.7cdf939-SNAPSHOT",
@@ -6841,6 +6852,12 @@
       "d": "2026-10-22T07:24:02Z"
     },
     {
+      "v": "fix-logicalchild-sandbox-duplicate.2026.1.2946.ed69df2-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-logicalchild-sandbox-duplicate",
+      "d": "2026-12-15T16:26:22Z"
+    },
+    {
       "v": "fix-langvis-tool-init-261.2026.1.2811.db64727-SNAPSHOT",
       "pre": true,
       "branch": "fix-langvis-tool-init-261",
@@ -7345,6 +7362,12 @@
       "d": "2026-10-23T02:01:02Z"
     },
     {
+      "v": "feature-mcptools_documentation_ForConcept.9999.9.2943.366bd5f-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-mcptools_documentation_ForConcept",
+      "d": "2026-12-15T14:53:00Z"
+    },
+    {
       "v": "feature-interpreter-performance.2025.1.2822.31da038-SNAPSHOT",
       "pre": true,
       "branch": "feature-interpreter-performance",
@@ -7363,6 +7386,24 @@
       "d": "2026-11-20T03:09:34Z"
     },
     {
+      "v": "feature-expressions-layout.2025.1.2944.f73e1ea-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-15T15:19:47Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2940.45eb7d2-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-15T14:28:38Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2938.805108b-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-15T10:41:38Z"
+    },
+    {
       "v": "feature-expressions-layout.2025.1.2933.dea4fda-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
@@ -7372,7 +7413,7 @@
       "v": "feature-expressions-layout.2025.1.2928.d011dca-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
-      "d": "2026-12-14T14:00:41Z"
+      "d": "2026-12-15T08:10:47Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2927.b5dbbae-SNAPSHOT",
@@ -7729,6 +7770,12 @@
       "d": "2026-12-03T02:20:08Z"
     },
     {
+      "v": "bugfix-jcef-packaging.9999.9.2937.d7a007f-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-jcef-packaging",
+      "d": "2026-12-15T09:53:29Z"
+    },
+    {
       "v": "bugfix-grammarcells_optionalCell_generator_speedup.2026.1.2820.04b652f-SNAPSHOT",
       "pre": true,
       "branch": "bugfix-grammarcells_optionalCell_generator_speedup",
@@ -7753,10 +7800,22 @@
       "d": "2026-11-27T03:50:26Z"
     },
     {
+      "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2947.952f05c-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
+      "d": "2026-12-15T18:13:51Z"
+    },
+    {
+      "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2941.26c6f36-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
+      "d": "2026-12-15T14:33:28Z"
+    },
+    {
       "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2931.c7a2e65-SNAPSHOT",
       "pre": true,
       "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
-      "d": "2026-12-14T21:15:01Z"
+      "d": "2026-12-15T08:10:42Z"
     },
     {
       "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2924.8832fb4-SNAPSHOT",
@@ -7768,7 +7827,7 @@
       "v": "bugfix-grammarcells_improve_generator_for_sideTransformActions.2026.1.2923.0a59b33-SNAPSHOT",
       "pre": true,
       "branch": "bugfix-grammarcells_improve_generator_for_sideTransformActions",
-      "d": "2026-12-12T00:10:59Z"
+      "d": "2026-12-15T08:10:42Z"
     },
     {
       "v": "bugfix-grammarcells_flag_generator_speedup.2026.1.2806.cfece7b-SNAPSHOT",
