@@ -5,21 +5,26 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-16T04:54:45.619Z",
-  "total": 3229,
-  "released": 1815,
-  "stable": 1808,
+  "generatedAt": "2026-12-16T15:50:31.107Z",
+  "total": 3240,
+  "released": 1818,
+  "stable": 1811,
   "preRelease": 7,
-  "branchCount": 1414,
-  "branches": 265,
+  "branchCount": 1422,
+  "branches": 266,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.11893.d1cb2d0",
+      "latest": "9999.9.11900.c944e05",
       "latestIsPreRelease": false,
-      "total": 204,
-      "stable": 204,
+      "total": 205,
+      "stable": 205,
       "versions": [
+        {
+          "v": "9999.9.11900.c944e05",
+          "pre": false,
+          "d": "2026-12-16T08:25:29Z"
+        },
         {
           "v": "9999.9.11893.d1cb2d0",
           "pre": false,
@@ -1041,7 +1046,7 @@
           "d": "2025-04-10T03:39:00Z"
         }
       ],
-      "latestDate": "2026-12-14T21:06:48Z"
+      "latestDate": "2026-12-16T08:25:29Z"
     },
     {
       "line": "2026.1",
@@ -1285,11 +1290,21 @@
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.11889.30c58ca",
+      "latest": "2025.1.11912.579d675",
       "latestIsPreRelease": false,
-      "total": 163,
-      "stable": 157,
+      "total": 165,
+      "stable": 159,
       "versions": [
+        {
+          "v": "2025.1.11912.579d675",
+          "pre": false,
+          "d": "2026-12-16T14:51:57Z"
+        },
+        {
+          "v": "2025.1.11907.08cb20f",
+          "pre": false,
+          "d": "2026-12-16T13:47:57Z"
+        },
         {
           "v": "2025.1.11889.30c58ca",
           "pre": false,
@@ -2106,7 +2121,7 @@
           "d": "2025-06-04T16:21:17Z"
         }
       ],
-      "latestDate": "2026-12-14T18:52:22Z"
+      "latestDate": "2026-12-16T14:51:57Z"
     },
     {
       "line": "2024.1",
@@ -9309,6 +9324,12 @@
       "d": "2026-06-02T06:47:49Z"
     },
     {
+      "v": "renovate-master-patch-third-party-minor.9999.9.11899.4101a4b-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-patch-third-party-minor",
+      "d": "2026-12-16T07:36:04Z"
+    },
+    {
       "v": "renovate-master-patch-third-party-minor.9999.9.11848.e18143d-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-patch-third-party-minor",
@@ -9541,6 +9562,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20251-third-party-minor",
       "d": "2026-10-07T01:43:56Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20251-patch-third-party-minor_.2025.1.11903.38e1989-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20251-patch-third-party-minor_",
+      "d": "2026-12-16T11:46:09Z"
     },
     {
       "v": "renovate-maintenance-mps20251-patch-third-party-minor.2025.1.11862.b6746c9-SNAPSHOT",
@@ -10833,6 +10860,18 @@
       "d": "2024-02-12T12:33:47Z"
     },
     {
+      "v": "merge-mps20261.2026.1.11913.1bb8837-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-16T14:34:13Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.11910.b1aeb33-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-16T14:13:19Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.11890.4d090a2-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -11191,6 +11230,12 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-07-16T07:49:03Z"
+    },
+    {
+      "v": "merge-mps20261.2025.1.11906.08cb20f-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-16T13:27:30Z"
     },
     {
       "v": "merge-mps20261.2025.1.11888.30c58ca-SNAPSHOT",
@@ -14685,6 +14730,18 @@
       "d": "2023-01-19T11:00:53Z"
     },
     {
+      "v": "feature-fm_configurations_finder_2116.2025.1.11908.c1efd00-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-fm_configurations_finder_2116",
+      "d": "2026-12-16T14:06:02Z"
+    },
+    {
+      "v": "feature-fm_configurations_finder_2116.2025.1.11905.60ea79c-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-fm_configurations_finder_2116",
+      "d": "2026-12-16T13:19:47Z"
+    },
+    {
       "v": "feature-fm_configurations_finder_2116.2025.1.11895.9fed1e9-SNAPSHOT",
       "pre": true,
       "branch": "feature-fm_configurations_finder_2116",
@@ -14935,6 +14992,12 @@
       "pre": false,
       "branch": "feature-data-table-look-up-with-default-value-squashed",
       "d": "2023-01-24T11:19:52Z"
+    },
+    {
+      "v": "feature-conventional_commits_2062.2024.1.11911.d2a5ad7-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-conventional_commits_2062",
+      "d": "2026-12-16T14:13:51Z"
     },
     {
       "v": "feature-conventional_commits_2062.2024.1.11877.c114c41-SNAPSHOT",
