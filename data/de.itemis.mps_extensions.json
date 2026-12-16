@@ -5,10 +5,10 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-16T00:56:37.420Z",
-  "total": 1446,
-  "released": 890,
-  "stable": 851,
+  "generatedAt": "2026-12-16T04:54:45.619Z",
+  "total": 1448,
+  "released": 892,
+  "stable": 853,
   "preRelease": 39,
   "branchCount": 556,
   "branches": 99,
@@ -220,11 +220,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27034.dbee2c5",
+      "latest": "2026.1.27037.3db2cfb",
       "latestIsPreRelease": false,
-      "total": 31,
-      "stable": 31,
+      "total": 32,
+      "stable": 32,
       "versions": [
+        {
+          "v": "2026.1.27037.3db2cfb",
+          "pre": false,
+          "d": "2026-12-16T03:31:17Z"
+        },
         {
           "v": "2026.1.27034.dbee2c5",
           "pre": false,
@@ -381,15 +386,20 @@
           "d": "2026-06-23T13:28:12Z"
         }
       ],
-      "latestDate": "2026-12-08T03:24:39Z"
+      "latestDate": "2026-12-16T03:31:17Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27033.0dbbd90",
+      "latest": "2025.1.27036.0555091",
       "latestIsPreRelease": false,
-      "total": 131,
-      "stable": 131,
+      "total": 132,
+      "stable": 132,
       "versions": [
+        {
+          "v": "2025.1.27036.0555091",
+          "pre": false,
+          "d": "2026-12-16T03:30:40Z"
+        },
         {
           "v": "2025.1.27033.0dbbd90",
           "pre": false,
@@ -1046,7 +1056,7 @@
           "d": "2025-04-29T14:16:32Z"
         }
       ],
-      "latestDate": "2026-12-08T03:24:40Z"
+      "latestDate": "2026-12-16T03:30:40Z"
     },
     {
       "line": "2024.3",

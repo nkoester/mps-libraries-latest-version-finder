@@ -9,10 +9,10 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-16T00:56:37.420Z",
-  "total": 3407,
-  "released": 2122,
-  "stable": 2113,
+  "generatedAt": "2026-12-16T04:54:45.619Z",
+  "total": 3409,
+  "released": 2124,
+  "stable": 2115,
   "preRelease": 9,
   "branchCount": 1285,
   "branches": 280,
@@ -2214,11 +2214,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.27034.dbee2c5",
+      "latest": "2026.1.27037.3db2cfb",
       "latestIsPreRelease": false,
-      "total": 52,
-      "stable": 52,
+      "total": 53,
+      "stable": 53,
       "versions": [
+        {
+          "v": "2026.1.27037.3db2cfb",
+          "pre": false,
+          "d": "2026-12-16T03:32:02Z"
+        },
         {
           "v": "2026.1.27034.dbee2c5",
           "pre": false,
@@ -2480,15 +2485,20 @@
           "d": "2026-06-29T14:48:04Z"
         }
       ],
-      "latestDate": "2026-12-08T03:25:24Z"
+      "latestDate": "2026-12-16T03:32:02Z"
     },
     {
       "line": "2025.1",
-      "latest": "2025.1.27033.0dbbd90",
+      "latest": "2025.1.27036.0555091",
       "latestIsPreRelease": false,
-      "total": 279,
-      "stable": 279,
+      "total": 280,
+      "stable": 280,
       "versions": [
+        {
+          "v": "2025.1.27036.0555091",
+          "pre": false,
+          "d": "2026-12-16T03:31:25Z"
+        },
         {
           "v": "2025.1.27033.0dbbd90",
           "pre": false,
@@ -3885,7 +3895,7 @@
           "d": "2025-04-29T17:23:19Z"
         }
       ],
-      "latestDate": "2026-12-08T03:25:28Z"
+      "latestDate": "2026-12-16T03:31:25Z"
     },
     {
       "line": "2024.3",
