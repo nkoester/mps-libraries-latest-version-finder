@@ -5,12 +5,12 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-16T15:50:31.107Z",
-  "total": 3240,
-  "released": 1818,
-  "stable": 1811,
+  "generatedAt": "2026-12-16T20:07:18.160Z",
+  "total": 3244,
+  "released": 1819,
+  "stable": 1812,
   "preRelease": 7,
-  "branchCount": 1422,
+  "branchCount": 1425,
   "branches": 266,
   "lines": [
     {
@@ -1050,11 +1050,16 @@
     },
     {
       "line": "2026.1",
-      "latest": "2026.1.11891.597403d",
+      "latest": "2026.1.11916.62606a9",
       "latestIsPreRelease": false,
-      "total": 46,
-      "stable": 46,
+      "total": 47,
+      "stable": 47,
       "versions": [
+        {
+          "v": "2026.1.11916.62606a9",
+          "pre": false,
+          "d": "2026-12-16T16:53:56Z"
+        },
         {
           "v": "2026.1.11891.597403d",
           "pre": false,
@@ -1286,7 +1291,7 @@
           "d": "2026-07-15T12:14:32Z"
         }
       ],
-      "latestDate": "2026-12-14T20:01:48Z"
+      "latestDate": "2026-12-16T16:53:56Z"
     },
     {
       "line": "2025.1",
@@ -10860,6 +10865,12 @@
       "d": "2024-02-12T12:33:47Z"
     },
     {
+      "v": "merge-mps20261.2026.1.11915.d2f6301-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-16T16:09:25Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.11913.1bb8837-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -12630,6 +12641,12 @@
       "d": "2024-02-22T08:30:19Z"
     },
     {
+      "v": "merge-master.9999.9.11918.41a4f9d-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-16T16:51:46Z"
+    },
+    {
       "v": "merge-master.9999.9.11892.354adc3-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -12796,6 +12813,12 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-04-17T07:50:41Z"
+    },
+    {
+      "v": "merge-master.2026.1.11917.62606a9-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-16T16:37:45Z"
     },
     {
       "v": "merge-master.2026.1.11871.3577f0d-SNAPSHOT",
