@@ -9,12 +9,12 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-17T11:29:00.857Z",
-  "total": 3415,
+  "generatedAt": "2026-12-17T17:01:51.346Z",
+  "total": 3419,
   "released": 2124,
   "stable": 2115,
   "preRelease": 9,
-  "branchCount": 1291,
+  "branchCount": 1295,
   "branches": 281,
   "lines": [
     {
@@ -13932,6 +13932,12 @@
       "d": "2026-07-08T03:43:17Z"
     },
     {
+      "v": "merge-mps20261.2026.1.2958.48f5da3-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-17T13:17:01Z"
+    },
+    {
       "v": "merge-mps20261.2026.1.2934.e530969-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20261",
@@ -15756,6 +15762,18 @@
       "d": "2025-10-08T18:07:56Z"
     },
     {
+      "v": "merge-master.9999.9.2959.e8cbcaa-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-17T15:44:18Z"
+    },
+    {
+      "v": "merge-master.9999.9.2957.42bfa2e-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-17T12:41:25Z"
+    },
+    {
       "v": "merge-master.9999.9.2912.e1e50fb-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -16852,6 +16870,12 @@
       "pre": true,
       "branch": "feature-filtering-of-model-checker-results",
       "d": "2026-12-16T15:10:38Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-17T11:50:03Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2953.b6fcecf-SNAPSHOT",

@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-17T11:29:00.857Z",
-  "total": 1454,
+  "generatedAt": "2026-12-17T17:01:51.346Z",
+  "total": 1455,
   "released": 892,
   "stable": 853,
   "preRelease": 39,
-  "branchCount": 562,
-  "branches": 100,
+  "branchCount": 563,
+  "branches": 99,
   "lines": [
     {
       "line": "9999.9",
@@ -5446,12 +5446,6 @@
       "d": "2026-08-19T02:43:27Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2323.ed644e9-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-19T02:54:42Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -5870,6 +5864,12 @@
       "pre": true,
       "branch": "migration-provisional-platform-20241",
       "d": "2026-10-23T02:01:24Z"
+    },
+    {
+      "v": "merge-mps20261.2026.1.2958.48f5da3-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20261",
+      "d": "2026-12-17T13:17:01Z"
     },
     {
       "v": "merge-mps20261.2026.1.2934.e530969-SNAPSHOT",
@@ -6358,6 +6358,18 @@
       "d": "2024-01-16T08:47:43Z"
     },
     {
+      "v": "merge-master.9999.9.2959.e8cbcaa-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-17T15:44:18Z"
+    },
+    {
+      "v": "merge-master.9999.9.2957.42bfa2e-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-master",
+      "d": "2026-12-17T12:41:25Z"
+    },
+    {
       "v": "merge-master.9999.9.2912.e1e50fb-SNAPSHOT",
       "pre": true,
       "branch": "merge-master",
@@ -6782,18 +6794,6 @@
       "pre": true,
       "branch": "fix-shadowmodels-edt-write-during-make",
       "d": "2026-11-27T03:50:46Z"
-    },
-    {
-      "v": "fix-richtext-Word-empty-string-instead-of-single-space.2025.1.2322.ba2858a-SNAPSHOT",
-      "pre": true,
-      "branch": "fix-richtext-Word-empty-string-instead-of-single-space",
-      "d": "2026-08-19T02:54:35Z"
-    },
-    {
-      "v": "fix-richtext-Word-empty-string-instead-of-single-space.2025.1.2321.f74e885-SNAPSHOT",
-      "pre": true,
-      "branch": "fix-richtext-Word-empty-string-instead-of-single-space",
-      "d": "2026-08-19T02:54:34Z"
     },
     {
       "v": "fix-platform-test-report-overwrite.2024.1.2719.f34de03-SNAPSHOT",
@@ -7400,6 +7400,12 @@
       "pre": true,
       "branch": "feature-filtering-of-model-checker-results",
       "d": "2026-12-16T15:10:38Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-17T12:17:36Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2953.b6fcecf-SNAPSHOT",

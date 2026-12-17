@@ -6,21 +6,26 @@
   "changelog": "https://github.com/JetBrains/JetBrainsRuntime/releases",
   "kind": "runtime",
   "slug": "com.jetbrains.jdk_jbrsdk",
-  "generatedAt": "2026-12-17T11:29:00.857Z",
-  "total": 37,
-  "released": 37,
-  "stable": 37,
+  "generatedAt": "2026-12-17T17:01:51.346Z",
+  "total": 38,
+  "released": 38,
+  "stable": 38,
   "preRelease": 0,
   "branchCount": 0,
   "branches": 0,
   "lines": [
     {
       "line": "25",
-      "latest": "25.0.5.1-b635.102",
+      "latest": "25.0.5.1-b635.117",
       "latestIsPreRelease": false,
-      "total": 9,
-      "stable": 9,
+      "total": 10,
+      "stable": 10,
       "versions": [
+        {
+          "v": "25.0.5.1-b635.117",
+          "pre": false,
+          "d": "2026-12-17T16:54:02Z"
+        },
         {
           "v": "25.0.5.1-b635.102",
           "pre": false,
@@ -67,7 +72,7 @@
           "d": "2026-04-30T18:32:35Z"
         }
       ],
-      "latestDate": "2026-11-25T08:12:19Z"
+      "latestDate": "2026-12-17T16:54:02Z"
     },
     {
       "line": "21",

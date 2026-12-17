@@ -561,11 +561,11 @@
     },
     "9999.9": {
       "latest": {
-        "com.jetbrains.mps_mps-prerelease": "263.9005.627",
+        "com.jetbrains.mps_mps-prerelease": "263.9005.635",
         "de.itemis.mps_extensions": "9999.9.27035.6e08bae-SNAPSHOT",
         "com.mbeddr_platform": "9999.9.26697.2b07707",
         "com.mbeddr_mbeddr": "9999.9.26752.f5e6fd9",
-        "org.iets3_opensource": "9999.9.11919.17ddbdc",
+        "org.iets3_opensource": "9999.9.11921.14e830a",
         "org.mpsqa_all-in-one": "9999.9.1521.e2414a6"
       },
       "edges": [
@@ -610,7 +610,7 @@
         [
           "org.iets3_opensource",
           "com.jetbrains.mps_mps-prerelease",
-          "263.8311.543",
+          "263.9005.627",
           "source"
         ],
         [
