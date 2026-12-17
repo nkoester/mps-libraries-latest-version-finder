@@ -5,21 +5,26 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-17T02:57:12.590Z",
-  "total": 3244,
-  "released": 1819,
-  "stable": 1812,
+  "generatedAt": "2026-12-17T11:29:00.857Z",
+  "total": 3246,
+  "released": 1820,
+  "stable": 1813,
   "preRelease": 7,
-  "branchCount": 1425,
+  "branchCount": 1426,
   "branches": 266,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.11900.c944e05",
+      "latest": "9999.9.11919.17ddbdc",
       "latestIsPreRelease": false,
-      "total": 205,
-      "stable": 205,
+      "total": 206,
+      "stable": 206,
       "versions": [
+        {
+          "v": "9999.9.11919.17ddbdc",
+          "pre": false,
+          "d": "2026-12-17T07:52:50Z"
+        },
         {
           "v": "9999.9.11900.c944e05",
           "pre": false,
@@ -1046,7 +1051,7 @@
           "d": "2025-04-10T03:39:00Z"
         }
       ],
-      "latestDate": "2026-12-16T08:25:29Z"
+      "latestDate": "2026-12-17T07:52:50Z"
     },
     {
       "line": "2026.1",
@@ -9387,6 +9392,12 @@
       "pre": true,
       "branch": "renovate-master-patch-third-party-minor",
       "d": "2026-04-16T14:50:29Z"
+    },
+    {
+      "v": "renovate-master-mpsversion.9999.9.11920.75a0902-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mpsversion",
+      "d": "2026-12-17T09:40:59Z"
     },
     {
       "v": "renovate-master-mpsversion.9999.9.11860.1242d5e-SNAPSHOT",

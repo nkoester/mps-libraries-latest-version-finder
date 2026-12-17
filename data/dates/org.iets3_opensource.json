@@ -3,6 +3,7 @@
   "artifactId": "opensource",
   "slug": "org.iets3_opensource",
   "versions": {
+    "9999.9.11919.17ddbdc": "2026-12-17T07:52:50Z",
     "9999.9.11900.c944e05": "2026-12-16T08:25:29Z",
     "9999.9.11893.d1cb2d0": "2026-12-14T21:06:48Z",
     "9999.9.11873.30b80bc": "2026-12-10T11:19:27Z",
@@ -1845,6 +1846,7 @@
     "renovate-master-patch-third-party-minor.9999.9.10642.08645aa-SNAPSHOT": "2026-07-09T12:54:40Z",
     "renovate-master-patch-third-party-minor.9999.9.10561.5491940-SNAPSHOT": "2026-06-08T08:11:29Z",
     "renovate-master-patch-third-party-minor.9999.9.10319.1aa0827-SNAPSHOT": "2026-04-16T14:50:29Z",
+    "renovate-master-mpsversion.9999.9.11920.75a0902-SNAPSHOT": "2026-12-17T09:40:59Z",
     "renovate-master-mpsversion.9999.9.11860.1242d5e-SNAPSHOT": "2026-12-09T14:56:59Z",
     "renovate-master-mpsversion.9999.9.11840.9dfaaf5-SNAPSHOT": "2026-12-07T08:08:46Z",
     "renovate-master-mpsversion.9999.9.11831.aa7e9fe-SNAPSHOT": "2026-12-03T19:27:57Z",

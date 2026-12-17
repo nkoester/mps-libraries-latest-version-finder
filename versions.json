@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:57:12.590Z",
+  "generatedAt": "2026-12-17T11:29:00.857Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -190,10 +190,10 @@
         {
           "line": "9999.9",
           "latest": "263.9005.627",
+          "latestDate": "2026-12-17T00:07:32Z",
           "latestIsPreRelease": true,
           "total": 71,
-          "stable": 0,
-          "latestDate": "2026-12-17T00:07:32Z"
+          "stable": 0
         }
       ]
     },
@@ -611,21 +611,21 @@
       "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
       "slug": "org.iets3_opensource",
       "ok": true,
-      "total": 3244,
-      "released": 1819,
-      "stable": 1812,
+      "total": 3246,
+      "released": 1820,
+      "stable": 1813,
       "preRelease": 7,
-      "branchCount": 1425,
+      "branchCount": 1426,
       "branches": 266,
       "dataFile": "data/org.iets3_opensource.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "9999.9.11900.c944e05",
-          "latestDate": "2026-12-16T08:25:29Z",
+          "latest": "9999.9.11919.17ddbdc",
           "latestIsPreRelease": false,
-          "total": 205,
-          "stable": 205
+          "total": 206,
+          "stable": 206,
+          "latestDate": "2026-12-17T07:52:50Z"
         },
         {
           "line": "2026.1",
