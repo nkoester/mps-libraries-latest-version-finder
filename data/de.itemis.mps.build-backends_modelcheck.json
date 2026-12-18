@@ -7,7 +7,7 @@
   "kind": "tool",
   "lineScheme": "major",
   "slug": "de.itemis.mps.build-backends_modelcheck",
-  "generatedAt": "2026-12-18T01:53:54.069Z",
+  "generatedAt": "2026-12-18T10:57:34.644Z",
   "total": 106,
   "released": 106,
   "stable": 104,
@@ -25,7 +25,7 @@
         {
           "v": "1.28.0-SNAPSHOT",
           "pre": true,
-          "d": "2026-11-18T21:34:17Z"
+          "d": "2026-12-17T16:03:25Z"
         },
         {
           "v": "1.27.5-SNAPSHOT",

@@ -3,6 +3,7 @@
   "artifactId": "platform",
   "slug": "com.mbeddr_platform",
   "versions": {
+    "9999.9.27038.2bced81-SNAPSHOT": "2026-12-18T03:02:51Z",
     "9999.9.27035.6e08bae-SNAPSHOT": "2026-12-15T18:46:20Z",
     "9999.9.27032.518b3e9-SNAPSHOT": "2026-12-12T08:40:06Z",
     "9999.9.27029.f80aa15-SNAPSHOT": "2026-12-12T08:40:06Z",
@@ -440,6 +441,7 @@
     "9999.9.24972.bd42062": "2024-11-13T22:33:57Z",
     "9999.9.24726.25f7144": "2025-11-06T11:22:22Z",
     "9999.9.24718.2abe29b": "2025-11-04T16:14:17Z",
+    "2026.1.27039.c03faec": "2026-12-18T03:25:11Z",
     "2026.1.27037.3db2cfb": "2026-12-16T03:32:02Z",
     "2026.1.27034.dbee2c5": "2026-12-08T03:25:24Z",
     "2026.1.27030.64a5a91": "2026-12-05T03:25:11Z",
@@ -3138,6 +3140,7 @@
     "feature-genplandiagram.2025.1.24699.686cf54-SNAPSHOT": "2026-02-26T07:47:37Z",
     "feature-fix-doc-ref-in-doc-view.2021.3.23880.a06db26": "2023-06-30T13:03:50Z",
     "feature-fix-doc-ref-in-doc-view.2021.3.23872.841714a": "2023-06-25T21:20:35Z",
+    "feature-filtering-of-model-checker-results.2026.1.2961.cdd0c46-SNAPSHOT": "2026-12-18T09:06:25Z",
     "feature-filtering-of-model-checker-results.2026.1.2960.fa7060e-SNAPSHOT": "2026-12-17T20:41:15Z",
     "feature-filtering-of-model-checker-results.2026.1.2954.b5d4654-SNAPSHOT": "2026-12-16T15:10:38Z",
     "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT": "2026-12-17T11:50:03Z",
