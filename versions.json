@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:01:51.346Z",
+  "generatedAt": "2026-12-18T01:53:54.069Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -179,21 +179,21 @@
       "lineScheme": "prerelease",
       "slug": "com.jetbrains.mps_mps-prerelease",
       "ok": true,
-      "total": 68,
-      "released": 68,
+      "total": 70,
+      "released": 70,
       "stable": 0,
-      "preRelease": 68,
+      "preRelease": 70,
       "branchCount": 0,
       "branches": 0,
       "dataFile": "data/com.jetbrains.mps_mps-prerelease.json",
       "lines": [
         {
           "line": "9999.9",
-          "latest": "263.9005.635",
+          "latest": "263.9005.642",
           "latestIsPreRelease": true,
-          "total": 68,
+          "total": 70,
           "stable": 0,
-          "latestDate": "2026-12-17T15:07:45Z"
+          "latestDate": "2026-12-17T21:08:08Z"
         }
       ]
     },
@@ -205,11 +205,11 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1455,
+      "total": 1456,
       "released": 892,
       "stable": 853,
       "preRelease": 39,
-      "branchCount": 563,
+      "branchCount": 564,
       "branches": 99,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
@@ -331,11 +331,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3419,
+      "total": 3420,
       "released": 2124,
       "stable": 2115,
       "preRelease": 9,
-      "branchCount": 1295,
+      "branchCount": 1296,
       "branches": 281,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [
@@ -622,10 +622,10 @@
         {
           "line": "9999.9",
           "latest": "9999.9.11921.14e830a",
+          "latestDate": "2026-12-17T12:05:48Z",
           "latestIsPreRelease": false,
           "total": 207,
-          "stable": 207,
-          "latestDate": "2026-12-17T12:05:48Z"
+          "stable": 207
         },
         {
           "line": "2026.1",
@@ -874,10 +874,10 @@
         {
           "line": "25",
           "latest": "25.0.5.1-b635.117",
+          "latestDate": "2026-12-17T16:50:14Z",
           "latestIsPreRelease": false,
           "total": 10,
-          "stable": 10,
-          "latestDate": "2026-12-17T16:50:14Z"
+          "stable": 10
         },
         {
           "line": "21",
@@ -925,10 +925,10 @@
         {
           "line": "25",
           "latest": "25.0.5.1-b635.117",
+          "latestDate": "2026-12-17T16:47:08Z",
           "latestIsPreRelease": false,
           "total": 10,
-          "stable": 10,
-          "latestDate": "2026-12-17T16:47:08Z"
+          "stable": 10
         },
         {
           "line": "21",
@@ -976,10 +976,10 @@
         {
           "line": "25",
           "latest": "25.0.5.1-b635.117",
+          "latestDate": "2026-12-17T16:54:02Z",
           "latestIsPreRelease": false,
           "total": 10,
-          "stable": 10,
-          "latestDate": "2026-12-17T16:54:02Z"
+          "stable": 10
         },
         {
           "line": "21",
@@ -1425,9 +1425,9 @@
       "kind": "marker",
       "slug": "com.jetbrains.mps_mps-jbr",
       "ok": true,
-      "total": 102,
-      "released": 102,
-      "stable": 95,
+      "total": 103,
+      "released": 103,
+      "stable": 96,
       "preRelease": 7,
       "branchCount": 0,
       "branches": 0,
@@ -1498,10 +1498,10 @@
         },
         {
           "line": "263.9005",
-          "latest": "263.9005.635",
+          "latest": "263.9005.642",
           "latestIsPreRelease": false,
-          "total": 7,
-          "stable": 7
+          "total": 9,
+          "stable": 9
         },
         {
           "line": "263.8311",
@@ -1516,13 +1516,6 @@
           "latestIsPreRelease": false,
           "total": 7,
           "stable": 7
-        },
-        {
-          "line": "261.27258",
-          "latest": "261.27258.1164",
-          "latestIsPreRelease": false,
-          "total": 1,
-          "stable": 1
         }
       ]
     }

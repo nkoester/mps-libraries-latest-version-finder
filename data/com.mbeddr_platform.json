@@ -9,12 +9,12 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-17T17:01:51.346Z",
-  "total": 3419,
+  "generatedAt": "2026-12-18T01:53:54.069Z",
+  "total": 3420,
   "released": 2124,
   "stable": 2115,
   "preRelease": 9,
-  "branchCount": 1295,
+  "branchCount": 1296,
   "branches": 281,
   "lines": [
     {
@@ -16864,6 +16864,12 @@
       "pre": false,
       "branch": "feature-fix-doc-ref-in-doc-view",
       "d": "2023-06-25T21:20:35Z"
+    },
+    {
+      "v": "feature-filtering-of-model-checker-results.2026.1.2960.fa7060e-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-filtering-of-model-checker-results",
+      "d": "2026-12-17T20:41:15Z"
     },
     {
       "v": "feature-filtering-of-model-checker-results.2026.1.2954.b5d4654-SNAPSHOT",

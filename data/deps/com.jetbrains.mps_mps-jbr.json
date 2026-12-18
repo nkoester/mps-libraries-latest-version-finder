@@ -208,6 +208,18 @@
         "17.0.12-b1000.54"
       ]
     ],
+    "263.9005.642": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.117"
+      ]
+    ],
+    "263.9005.640": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.117"
+      ]
+    ],
     "263.9005.635": [
       [
         "com.jetbrains.jdk_jbr_jcef",
@@ -608,12 +620,6 @@
       [
         "com.jetbrains.jdk_jbr_jcef",
         "25.0.4.1-b635.79"
-      ]
-    ],
-    "261.27258.1164": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.4.1-b329.142"
       ]
     ]
   }
