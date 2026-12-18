@@ -9,12 +9,12 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-18T10:57:34.644Z",
-  "total": 3423,
+  "generatedAt": "2026-12-18T16:35:10.997Z",
+  "total": 3428,
   "released": 2126,
   "stable": 2116,
   "preRelease": 10,
-  "branchCount": 1297,
+  "branchCount": 1302,
   "branches": 281,
   "lines": [
     {
@@ -16892,6 +16892,36 @@
       "pre": true,
       "branch": "feature-filtering-of-model-checker-results",
       "d": "2026-12-16T15:10:38Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2966.b9224f3-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T14:54:13Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2965.f6c1628-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T13:46:17Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2964.832dbf5-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T13:05:51Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2963.37c031a-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T12:25:16Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2962.3009075-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T11:19:17Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT",

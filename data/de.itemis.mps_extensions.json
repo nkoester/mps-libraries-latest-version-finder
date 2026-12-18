@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-18T10:57:34.644Z",
-  "total": 1458,
+  "generatedAt": "2026-12-18T16:35:10.997Z",
+  "total": 1463,
   "released": 894,
   "stable": 854,
   "preRelease": 40,
-  "branchCount": 564,
+  "branchCount": 569,
   "branches": 99,
   "lines": [
     {
@@ -7416,6 +7416,36 @@
       "pre": true,
       "branch": "feature-filtering-of-model-checker-results",
       "d": "2026-12-17T12:17:37Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2966.b9224f3-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T14:54:13Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2965.f6c1628-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T13:46:17Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2964.832dbf5-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T13:05:51Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2963.37c031a-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T12:25:16Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.2962.3009075-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T11:19:17Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT",

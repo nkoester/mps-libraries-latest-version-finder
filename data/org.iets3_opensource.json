@@ -5,12 +5,12 @@
   "repo": "IETS3/iets3.opensource",
   "changelog": "https://github.com/IETS3/iets3.opensource/blob/HEAD/CHANGELOG.md",
   "slug": "org.iets3_opensource",
-  "generatedAt": "2026-12-18T10:57:34.644Z",
-  "total": 3250,
+  "generatedAt": "2026-12-18T16:35:10.997Z",
+  "total": 3252,
   "released": 1821,
   "stable": 1814,
   "preRelease": 7,
-  "branchCount": 1429,
+  "branchCount": 1431,
   "branches": 267,
   "lines": [
     {
@@ -14917,6 +14917,18 @@
       "pre": false,
       "branch": "feature-failBuildOnTestFailure",
       "d": "2024-02-29T21:26:26Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.11927.207233b-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T14:55:31Z"
+    },
+    {
+      "v": "feature-expressions-layout.2025.1.11926.96aee18-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-expressions-layout",
+      "d": "2026-12-18T14:25:13Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.11925.c632be0-SNAPSHOT",
