@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-18T16:35:10.997Z",
-  "total": 1463,
-  "released": 894,
+  "generatedAt": "2026-12-19T10:30:04.944Z",
+  "total": 1461,
+  "released": 895,
   "stable": 854,
-  "preRelease": 40,
-  "branchCount": 569,
+  "preRelease": 41,
+  "branchCount": 566,
   "branches": 99,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27038.2bced81-SNAPSHOT",
+      "latest": "9999.9.27040.fa476fd-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 40,
+      "total": 41,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27040.fa476fd-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-19T03:32:07Z"
+        },
         {
           "v": "9999.9.27038.2bced81-SNAPSHOT",
           "pre": true,
@@ -221,7 +226,7 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-18T03:02:51Z"
+      "latestDate": "2026-12-19T03:32:07Z"
     },
     {
       "line": "2026.1",
@@ -4724,6 +4729,12 @@
       "d": "2026-10-23T02:01:33Z"
     },
     {
+      "v": "renovate-master-mps.9999.9.2967.9ddb211-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-19T09:41:33Z"
+    },
+    {
       "v": "renovate-master-mps.9999.9.2922.b5ac758-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
@@ -5438,18 +5449,6 @@
       "d": "2026-08-26T18:52:03Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2328.4c82a5f-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:52:02Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2325.78543e7-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:52:01Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -6092,12 +6091,6 @@
       "d": "2026-09-02T03:13:03Z"
     },
     {
-      "v": "merge-mps20261.2026.1.2326.5ddda86-SNAPSHOT",
-      "pre": true,
-      "branch": "merge-mps20261",
-      "d": "2026-08-26T18:51:55Z"
-    },
-    {
       "v": "merge-mps20251.2025.1.2909.e46005f-SNAPSHOT",
       "pre": true,
       "branch": "merge-mps20251",
@@ -6552,12 +6545,6 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-09-02T03:12:57Z"
-    },
-    {
-      "v": "merge-master.9999.9.2327.be1c960-SNAPSHOT",
-      "pre": true,
-      "branch": "merge-master",
-      "d": "2026-08-20T09:29:21Z"
     },
     {
       "v": "mcp-dsl.2026.1.2813.fb25635-SNAPSHOT",
@@ -7403,7 +7390,7 @@
       "v": "feature-filtering-of-model-checker-results.2026.1.2961.cdd0c46-SNAPSHOT",
       "pre": true,
       "branch": "feature-filtering-of-model-checker-results",
-      "d": "2026-12-18T09:06:25Z"
+      "d": "2026-12-19T03:31:42Z"
     },
     {
       "v": "feature-filtering-of-model-checker-results.2026.1.2960.fa7060e-SNAPSHOT",
@@ -7427,25 +7414,25 @@
       "v": "feature-expressions-layout.2025.1.2965.f6c1628-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
-      "d": "2026-12-18T13:46:17Z"
+      "d": "2026-12-19T03:31:42Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2964.832dbf5-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
-      "d": "2026-12-18T13:05:51Z"
+      "d": "2026-12-19T03:31:41Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2963.37c031a-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
-      "d": "2026-12-18T12:25:16Z"
+      "d": "2026-12-19T03:31:40Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2962.3009075-SNAPSHOT",
       "pre": true,
       "branch": "feature-expressions-layout",
-      "d": "2026-12-18T11:19:17Z"
+      "d": "2026-12-19T03:31:39Z"
     },
     {
       "v": "feature-expressions-layout.2025.1.2956.a42b825-SNAPSHOT",

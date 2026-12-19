@@ -9,21 +9,26 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-18T16:35:10.997Z",
-  "total": 3428,
-  "released": 2126,
+  "generatedAt": "2026-12-19T10:30:04.944Z",
+  "total": 3430,
+  "released": 2127,
   "stable": 2116,
-  "preRelease": 10,
-  "branchCount": 1302,
+  "preRelease": 11,
+  "branchCount": 1303,
   "branches": 281,
   "lines": [
     {
       "line": "9999.9",
       "latest": "9999.9.26697.2b07707",
       "latestIsPreRelease": false,
-      "total": 438,
+      "total": 439,
       "stable": 428,
       "versions": [
+        {
+          "v": "9999.9.27040.fa476fd-SNAPSHOT",
+          "pre": true,
+          "d": "2026-12-19T03:02:49Z"
+        },
         {
           "v": "9999.9.27038.2bced81-SNAPSHOT",
           "pre": true,
@@ -11732,6 +11737,12 @@
       "pre": true,
       "branch": "renovate-master-mpsbuild",
       "d": "2025-10-09T05:55:24Z"
+    },
+    {
+      "v": "renovate-master-mps.9999.9.2967.9ddb211-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-master-mps",
+      "d": "2026-12-19T09:41:33Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2922.b5ac758-SNAPSHOT",
