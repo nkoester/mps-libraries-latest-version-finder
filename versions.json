@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:30:04.944Z",
+  "generatedAt": "2026-12-19T15:40:04.372Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -190,10 +190,10 @@
         {
           "line": "9999.9",
           "latest": "263.9005.644",
+          "latestDate": "2026-12-19T06:07:37Z",
           "latestIsPreRelease": true,
           "total": 66,
-          "stable": 0,
-          "latestDate": "2026-12-19T06:07:37Z"
+          "stable": 0
         }
       ]
     },
@@ -216,10 +216,10 @@
         {
           "line": "9999.9",
           "latest": "9999.9.27040.fa476fd-SNAPSHOT",
+          "latestDate": "2026-12-19T03:32:07Z",
           "latestIsPreRelease": true,
           "total": 41,
-          "stable": 0,
-          "latestDate": "2026-12-19T03:32:07Z"
+          "stable": 0
         },
         {
           "line": "2026.1",
