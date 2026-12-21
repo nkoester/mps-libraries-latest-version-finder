@@ -4,6 +4,36 @@
   "slug": "org.iets3_opensource",
   "snapshotLookup": "timestamped",
   "versions": {
+    "9999.9.11936.ea9ec41": [
+      [
+        "org.mpsqa_all-in-one",
+        "9999.9.1521.e2414a6"
+      ],
+      [
+        "com.mbeddr_platform",
+        "9999.9.27040.fa476fd-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.9005.644",
+        "source"
+      ]
+    ],
+    "9999.9.11931.d8e6276": [
+      [
+        "org.mpsqa_all-in-one",
+        "9999.9.1521.e2414a6"
+      ],
+      [
+        "com.mbeddr_platform",
+        "9999.9.27035.6e08bae-SNAPSHOT"
+      ],
+      [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.9005.644",
+        "source"
+      ]
+    ],
     "9999.9.11921.14e830a": [
       [
         "org.mpsqa_all-in-one",
@@ -3107,6 +3137,16 @@
         "com.jetbrains.mps_mps-prerelease",
         "251.23774.216",
         "source"
+      ]
+    ],
+    "2026.1.11932.525d751": [
+      [
+        "org.mpsqa_all-in-one",
+        "2026.1.1530.025aa97"
+      ],
+      [
+        "com.mbeddr_platform",
+        "2026.1.27039.c03faec"
       ]
     ],
     "2026.1.11916.62606a9": [
