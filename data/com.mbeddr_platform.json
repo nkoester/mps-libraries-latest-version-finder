@@ -9,12 +9,12 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-21T20:01:24.977Z",
-  "total": 3430,
+  "generatedAt": "2026-12-23T03:01:32.778Z",
+  "total": 3431,
   "released": 2127,
   "stable": 2116,
   "preRelease": 11,
-  "branchCount": 1303,
+  "branchCount": 1304,
   "branches": 281,
   "lines": [
     {
@@ -16681,6 +16681,12 @@
       "pre": false,
       "branch": "feature-migrate_to_2021_2_6",
       "d": "2022-11-23T09:28:14Z"
+    },
+    {
+      "v": "feature-mcptools_documentation_ForConcept.9999.9.2968.180fb74-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-mcptools_documentation_ForConcept",
+      "d": "2026-12-22T20:23:04Z"
     },
     {
       "v": "feature-mcptools_documentation_ForConcept.9999.9.2943.366bd5f-SNAPSHOT",

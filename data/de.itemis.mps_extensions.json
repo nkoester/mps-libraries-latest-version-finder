@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-21T20:01:24.977Z",
-  "total": 1461,
+  "generatedAt": "2026-12-23T03:01:32.778Z",
+  "total": 1460,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
-  "branchCount": 566,
+  "branchCount": 565,
   "branches": 99,
   "lines": [
     {
@@ -5437,18 +5437,6 @@
       "d": "2026-08-26T18:52:04Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2330.2c1d82c-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-22T04:57:20Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2329.9d69daf-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:52:03Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -7361,6 +7349,12 @@
       "pre": true,
       "branch": "feature-plaintextgen-diffing-paste",
       "d": "2026-10-23T02:01:02Z"
+    },
+    {
+      "v": "feature-mcptools_documentation_ForConcept.9999.9.2968.180fb74-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-mcptools_documentation_ForConcept",
+      "d": "2026-12-22T20:23:04Z"
     },
     {
       "v": "feature-mcptools_documentation_ForConcept.9999.9.2943.366bd5f-SNAPSHOT",
