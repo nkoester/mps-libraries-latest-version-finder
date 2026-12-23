@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-23T03:01:32.778Z",
-  "total": 3431,
+  "generatedAt": "2026-12-23T12:01:19.504Z",
+  "total": 3432,
   "released": 2127,
   "stable": 2116,
   "preRelease": 11,
-  "branchCount": 1304,
-  "branches": 281,
+  "branchCount": 1305,
+  "branches": 282,
   "lines": [
     {
       "line": "9999.9",
@@ -17677,6 +17677,12 @@
       "pre": false,
       "branch": "bugfix-2298-actionsfilter",
       "d": "2023-10-17T08:41:15Z"
+    },
+    {
+      "v": "bugfix-2122-celllayout-indentlayout-remeasuring.2026.1.2969.45a91c7-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-2122-celllayout-indentlayout-remeasuring",
+      "d": "2026-12-23T10:11:47Z"
     },
     {
       "v": "bugfix-userstyles_cannot_create_configurable_20211.2021.1.23668.1f1ee52",

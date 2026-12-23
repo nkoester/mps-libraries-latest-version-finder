@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-23T03:01:32.778Z",
+  "generatedAt": "2026-12-23T12:01:19.504Z",
   "total": 1460,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
   "branchCount": 565,
-  "branches": 99,
+  "branches": 100,
   "lines": [
     {
       "line": "9999.9",
@@ -4732,7 +4732,7 @@
       "v": "renovate-master-mps.9999.9.2967.9ddb211-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
-      "d": "2026-12-19T09:41:33Z"
+      "d": "2026-12-22T20:53:36Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2922.b5ac758-SNAPSHOT",
@@ -5426,12 +5426,6 @@
     },
     {
       "v": "renovate-master-mps.9999.9.2332.6889459-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:52:04Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2331.c3d1c73-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mps",
       "d": "2026-08-26T18:52:04Z"
@@ -7805,6 +7799,12 @@
       "pre": true,
       "branch": "build-ant-version-alignment",
       "d": "2026-09-30T03:13:20Z"
+    },
+    {
+      "v": "bugfix-2122-celllayout-indentlayout-remeasuring.2026.1.2969.45a91c7-SNAPSHOT",
+      "pre": true,
+      "branch": "bugfix-2122-celllayout-indentlayout-remeasuring",
+      "d": "2026-12-23T10:11:47Z"
     },
     {
       "v": "bugfix-speedup_editor_cell_word_constructor.2025.1.2401.c662ce4-SNAPSHOT",
