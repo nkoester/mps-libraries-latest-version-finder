@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-23T12:01:19.504Z",
+  "generatedAt": "2026-12-24T17:30:40.429Z",
   "total": 1460,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
   "branchCount": 565,
-  "branches": 100,
+  "branches": 101,
   "lines": [
     {
       "line": "9999.9",
@@ -5425,12 +5425,6 @@
       "d": "2026-08-26T18:40:49Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2332.6889459-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:52:04Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -6989,6 +6983,12 @@
       "pre": true,
       "branch": "fix-celllayout-nested-no-wrap",
       "d": "2026-11-27T03:50:35Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2974.f8751e9-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T16:55:19Z"
     },
     {
       "v": "feature-viewmodel-root-dependencies.2025.1.2760.02078fc-SNAPSHOT",

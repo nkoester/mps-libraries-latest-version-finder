@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-23T12:01:19.504Z",
-  "total": 3432,
+  "generatedAt": "2026-12-24T17:30:40.429Z",
+  "total": 3433,
   "released": 2127,
   "stable": 2116,
   "preRelease": 11,
-  "branchCount": 1305,
-  "branches": 282,
+  "branchCount": 1306,
+  "branches": 283,
   "lines": [
     {
       "line": "9999.9",
@@ -16177,6 +16177,12 @@
       "pre": true,
       "branch": "fix-actionsfilter",
       "d": "2025-10-09T05:54:45Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2974.f8751e9-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T16:26:09Z"
     },
     {
       "v": "feature-2253_LogicalChild.2021.1.23772.e051aa3",
