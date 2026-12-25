@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:30:40.429Z",
+  "generatedAt": "2026-12-25T02:51:59.772Z",
   "libraries": [
     {
       "groupId": "com.jetbrains",
@@ -205,11 +205,11 @@
       "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
       "slug": "de.itemis.mps_extensions",
       "ok": true,
-      "total": 1460,
+      "total": 1465,
       "released": 895,
       "stable": 854,
       "preRelease": 41,
-      "branchCount": 565,
+      "branchCount": 570,
       "branches": 101,
       "dataFile": "data/de.itemis.mps_extensions.json",
       "lines": [
@@ -331,11 +331,11 @@
       "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
       "slug": "com.mbeddr_platform",
       "ok": true,
-      "total": 3433,
+      "total": 3438,
       "released": 2127,
       "stable": 2116,
       "preRelease": 11,
-      "branchCount": 1306,
+      "branchCount": 1311,
       "branches": 283,
       "dataFile": "data/com.mbeddr_platform.json",
       "lines": [

@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-24T17:30:40.429Z",
-  "total": 1460,
+  "generatedAt": "2026-12-25T02:51:59.772Z",
+  "total": 1465,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
-  "branchCount": 565,
+  "branchCount": 570,
   "branches": 101,
   "lines": [
     {
@@ -6983,6 +6983,36 @@
       "pre": true,
       "branch": "fix-celllayout-nested-no-wrap",
       "d": "2026-11-27T03:50:35Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2979.7973c4d-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T22:30:07Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2978.b6ae7b8-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T20:55:21Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2977.027e837-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T20:14:53Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2976.c9a2ad9-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T19:30:11Z"
+    },
+    {
+      "v": "features-langvis-open-issues.9999.9.2975.f625a4f-SNAPSHOT",
+      "pre": true,
+      "branch": "features-langvis-open-issues",
+      "d": "2026-12-24T17:07:26Z"
     },
     {
       "v": "features-langvis-open-issues.9999.9.2974.f8751e9-SNAPSHOT",
