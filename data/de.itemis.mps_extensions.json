@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-25T02:51:59.772Z",
-  "total": 1465,
+  "generatedAt": "2026-12-28T13:57:16.724Z",
+  "total": 1460,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
-  "branchCount": 570,
+  "branchCount": 565,
   "branches": 101,
   "lines": [
     {
@@ -5389,42 +5389,6 @@
       "d": "2026-09-01T13:42:48Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2338.b7b4667-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-28T20:40:32Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2337.47555e0-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-01T13:42:48Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2336.cf82ea1-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-01T13:42:47Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2335.b7306dd-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-01T13:42:46Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2334.f5cd19c-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-27T05:46:48Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2333.e813fc7-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-08-26T18:40:49Z"
-    },
-    {
       "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-mkdocs-material-9.x",
@@ -6988,25 +6952,25 @@
       "v": "features-langvis-open-issues.9999.9.2979.7973c4d-SNAPSHOT",
       "pre": true,
       "branch": "features-langvis-open-issues",
-      "d": "2026-12-24T22:30:07Z"
+      "d": "2026-12-28T08:57:41Z"
     },
     {
       "v": "features-langvis-open-issues.9999.9.2978.b6ae7b8-SNAPSHOT",
       "pre": true,
       "branch": "features-langvis-open-issues",
-      "d": "2026-12-24T20:55:21Z"
+      "d": "2026-12-28T08:57:40Z"
     },
     {
       "v": "features-langvis-open-issues.9999.9.2977.027e837-SNAPSHOT",
       "pre": true,
       "branch": "features-langvis-open-issues",
-      "d": "2026-12-24T20:14:53Z"
+      "d": "2026-12-28T08:57:39Z"
     },
     {
       "v": "features-langvis-open-issues.9999.9.2976.c9a2ad9-SNAPSHOT",
       "pre": true,
       "branch": "features-langvis-open-issues",
-      "d": "2026-12-24T19:30:11Z"
+      "d": "2026-12-28T08:57:38Z"
     },
     {
       "v": "features-langvis-open-issues.9999.9.2975.f625a4f-SNAPSHOT",
@@ -7373,6 +7337,12 @@
       "pre": true,
       "branch": "feature-plaintextgen-diffing-paste",
       "d": "2026-10-23T02:01:02Z"
+    },
+    {
+      "v": "feature-mcptools_documentation_ForConcept.9999.9.2980.1363958-SNAPSHOT",
+      "pre": true,
+      "branch": "feature-mcptools_documentation_ForConcept",
+      "d": "2026-12-28T08:57:34Z"
     },
     {
       "v": "feature-mcptools_documentation_ForConcept.9999.9.2968.180fb74-SNAPSHOT",
