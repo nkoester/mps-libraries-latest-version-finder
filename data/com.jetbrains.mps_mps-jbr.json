@@ -4,10 +4,10 @@
   "metadataUrl": "https://artifacts.itemis.cloud/repository/maven-mps/com/jetbrains/mps/mps-jbr/maven-metadata.xml",
   "kind": "marker",
   "slug": "com.jetbrains.mps_mps-jbr",
-  "generatedAt": "2026-12-28T13:57:16.724Z",
-  "total": 100,
-  "released": 100,
-  "stable": 93,
+  "generatedAt": "2026-12-28T21:18:31.711Z",
+  "total": 81,
+  "released": 81,
+  "stable": 74,
   "preRelease": 7,
   "branchCount": 0,
   "branches": 0,
@@ -231,11 +231,15 @@
     },
     {
       "line": "263.9005",
-      "latest": "263.9005.644",
+      "latest": "263.9005.647",
       "latestIsPreRelease": false,
-      "total": 10,
-      "stable": 10,
+      "total": 11,
+      "stable": 11,
       "versions": [
+        {
+          "v": "263.9005.647",
+          "pre": false
+        },
         {
           "v": "263.9005.644",
           "pre": false
@@ -282,8 +286,8 @@
       "line": "263.8311",
       "latest": "263.8311.605",
       "latestIsPreRelease": false,
-      "total": 53,
-      "stable": 53,
+      "total": 36,
+      "stable": 36,
       "versions": [
         {
           "v": "263.8311.605",
@@ -427,95 +431,6 @@
         },
         {
           "v": "263.8311.464",
-          "pre": false
-        },
-        {
-          "v": "263.8311.452",
-          "pre": false
-        },
-        {
-          "v": "263.8311.444",
-          "pre": false
-        },
-        {
-          "v": "263.8311.441",
-          "pre": false
-        },
-        {
-          "v": "263.8311.439",
-          "pre": false
-        },
-        {
-          "v": "263.8311.427",
-          "pre": false
-        },
-        {
-          "v": "263.8311.421",
-          "pre": false
-        },
-        {
-          "v": "263.8311.415",
-          "pre": false
-        },
-        {
-          "v": "263.8311.410",
-          "pre": false
-        },
-        {
-          "v": "263.8311.406",
-          "pre": false
-        },
-        {
-          "v": "263.8311.403",
-          "pre": false
-        },
-        {
-          "v": "263.8311.400",
-          "pre": false
-        },
-        {
-          "v": "263.8311.397",
-          "pre": false
-        },
-        {
-          "v": "263.8311.396",
-          "pre": false
-        },
-        {
-          "v": "263.8311.395",
-          "pre": false
-        },
-        {
-          "v": "263.8311.390",
-          "pre": false
-        },
-        {
-          "v": "263.8311.386",
-          "pre": false
-        },
-        {
-          "v": "263.8311.385",
-          "pre": false
-        }
-      ]
-    },
-    {
-      "line": "263.7307",
-      "latest": "263.7307.368",
-      "latestIsPreRelease": false,
-      "total": 3,
-      "stable": 3,
-      "versions": [
-        {
-          "v": "263.7307.368",
-          "pre": false
-        },
-        {
-          "v": "263.7307.366",
-          "pre": false
-        },
-        {
-          "v": "263.7307.354",
           "pre": false
         }
       ]
