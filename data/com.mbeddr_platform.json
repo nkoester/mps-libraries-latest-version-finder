@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2026-12-29T04:31:47.109Z",
-  "total": 3439,
+  "generatedAt": "2026-12-31T12:54:13.072Z",
+  "total": 3440,
   "released": 2127,
   "stable": 2116,
   "preRelease": 11,
-  "branchCount": 1312,
-  "branches": 283,
+  "branchCount": 1313,
+  "branches": 284,
   "lines": [
     {
       "line": "9999.9",
@@ -15931,6 +15931,12 @@
       "pre": true,
       "branch": "hyperlink-underliner-focus",
       "d": "2026-12-12T08:38:07Z"
+    },
+    {
+      "v": "fix-1874-annotated-tree-incoming-shape.2025.1.2981.9de67d8-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-1874-annotated-tree-incoming-shape",
+      "d": "2026-12-31T10:29:59Z"
     },
     {
       "v": "fix-viewmodel-sync-under-read-access.2025.1.2895.de7afaf-SNAPSHOT",
