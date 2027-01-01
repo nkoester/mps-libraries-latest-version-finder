@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2026-12-31T18:21:41.784Z",
-  "total": 1449,
+  "generatedAt": "2027-01-01T03:28:21.026Z",
+  "total": 1450,
   "released": 895,
   "stable": 854,
   "preRelease": 41,
-  "branchCount": 554,
+  "branchCount": 555,
   "branches": 101,
   "lines": [
     {
@@ -6467,6 +6467,12 @@
       "pre": true,
       "branch": "hyperlink-underliner-focus",
       "d": "2026-12-03T02:20:23Z"
+    },
+    {
+      "v": "fix-1874-annotated-tree-incoming-shape.2025.1.2984.7c96b2d-SNAPSHOT",
+      "pre": true,
+      "branch": "fix-1874-annotated-tree-incoming-shape",
+      "d": "2026-12-31T18:39:47Z"
     },
     {
       "v": "fix-1874-annotated-tree-incoming-shape.2025.1.2982.3c7e46b-SNAPSHOT",
