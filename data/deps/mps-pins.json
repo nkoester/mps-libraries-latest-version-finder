@@ -1,6 +1,12 @@
 {
   "libraries": {
     "de.itemis.mps_extensions": {
+      "9999.9.27041.1babda6-SNAPSHOT": [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "JetBrains/MPS-extensions",
+        "gradle/libs.versions.toml"
+      ],
       "9999.9.27040.fa476fd-SNAPSHOT": [
         "com.jetbrains.mps_mps-prerelease",
         "263.8311.528",
@@ -249,6 +255,12 @@
       ]
     },
     "com.mbeddr_platform": {
+      "9999.9.27041.1babda6-SNAPSHOT": [
+        "com.jetbrains.mps_mps-prerelease",
+        "263.8311.528",
+        "JetBrains/MPS-extensions",
+        "gradle/libs.versions.toml"
+      ],
       "9999.9.27040.fa476fd-SNAPSHOT": [
         "com.jetbrains.mps_mps-prerelease",
         "263.8311.528",

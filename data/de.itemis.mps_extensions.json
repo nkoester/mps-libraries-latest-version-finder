@@ -5,21 +5,26 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2027-01-01T03:28:21.026Z",
-  "total": 1450,
-  "released": 895,
+  "generatedAt": "2027-01-01T13:26:42.552Z",
+  "total": 1445,
+  "released": 896,
   "stable": 854,
-  "preRelease": 41,
-  "branchCount": 555,
-  "branches": 101,
+  "preRelease": 42,
+  "branchCount": 549,
+  "branches": 100,
   "lines": [
     {
       "line": "9999.9",
-      "latest": "9999.9.27040.fa476fd-SNAPSHOT",
+      "latest": "9999.9.27041.1babda6-SNAPSHOT",
       "latestIsPreRelease": true,
-      "total": 41,
+      "total": 42,
       "stable": 0,
       "versions": [
+        {
+          "v": "9999.9.27041.1babda6-SNAPSHOT",
+          "pre": true,
+          "d": "2027-01-01T03:02:52Z"
+        },
         {
           "v": "9999.9.27040.fa476fd-SNAPSHOT",
           "pre": true,
@@ -226,7 +231,7 @@
           "d": "2025-09-05T03:13:11Z"
         }
       ],
-      "latestDate": "2026-12-19T03:32:07Z"
+      "latestDate": "2027-01-01T03:02:52Z"
     },
     {
       "line": "2026.1",
@@ -5347,36 +5352,6 @@
       "d": "2026-09-04T01:16:31Z"
     },
     {
-      "v": "renovate-master-mps.9999.9.2358.996465c-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-04T01:16:30Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2357.3197055-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-04T01:16:30Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2356.61627a5-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-04T01:16:29Z"
-    },
-    {
-      "v": "renovate-master-mps.9999.9.2354.f33b321-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mps",
-      "d": "2026-09-04T01:16:28Z"
-    },
-    {
-      "v": "renovate-master-mkdocs-material-9.x.9999.9.2355.14daefe-SNAPSHOT",
-      "pre": true,
-      "branch": "renovate-master-mkdocs-material-9.x",
-      "d": "2026-09-02T09:40:49Z"
-    },
-    {
       "v": "renovate-master-major-mps.9999.9.2613.e64650c-SNAPSHOT",
       "pre": true,
       "branch": "renovate-master-major-mps",
@@ -5585,6 +5560,12 @@
       "pre": true,
       "branch": "renovate-maintenance-mps20241-major-apache-poi-monorepo",
       "d": "2026-12-02T03:34:45Z"
+    },
+    {
+      "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.2986.6b07c94-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-gradle-9.x",
+      "d": "2027-01-01T03:31:54Z"
     },
     {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.2850.581b5df-SNAPSHOT",
@@ -5963,12 +5944,6 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-09-25T14:20:51Z"
-    },
-    {
-      "v": "merge-mps20261.2026.1.2352.c0585fd-SNAPSHOT",
-      "pre": true,
-      "branch": "merge-mps20261",
-      "d": "2026-09-04T01:16:23Z"
     },
     {
       "v": "merge-mps20251.2025.1.2909.e46005f-SNAPSHOT",
@@ -6401,12 +6376,6 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-09-25T14:20:49Z"
-    },
-    {
-      "v": "merge-master.9999.9.2353.46b0edc-SNAPSHOT",
-      "pre": true,
-      "branch": "merge-master",
-      "d": "2026-09-04T01:16:21Z"
     },
     {
       "v": "mcp-dsl.2026.1.2813.fb25635-SNAPSHOT",

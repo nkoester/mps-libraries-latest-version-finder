@@ -561,8 +561,8 @@
     },
     "9999.9": {
       "latest": {
-        "com.jetbrains.mps_mps-prerelease": "263.9005.647",
-        "de.itemis.mps_extensions": "9999.9.27040.fa476fd-SNAPSHOT",
+        "com.jetbrains.mps_mps-prerelease": "263.9005.649",
+        "de.itemis.mps_extensions": "9999.9.27041.1babda6-SNAPSHOT",
         "com.mbeddr_platform": "9999.9.26697.2b07707",
         "com.mbeddr_mbeddr": "9999.9.26752.f5e6fd9",
         "org.iets3_opensource": "9999.9.11936.ea9ec41",

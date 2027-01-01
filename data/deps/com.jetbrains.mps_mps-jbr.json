@@ -208,6 +208,12 @@
         "17.0.12-b1000.54"
       ]
     ],
+    "263.9005.649": [
+      [
+        "com.jetbrains.jdk_jbr_jcef",
+        "25.0.5.1-b635.117"
+      ]
+    ],
     "263.9005.647": [
       [
         "com.jetbrains.jdk_jbr_jcef",
@@ -440,54 +446,6 @@
       [
         "com.jetbrains.jdk_jbr_jcef",
         "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.502": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.500": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.486": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.484": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.479": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.478": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.5.1-b635.102"
-      ]
-    ],
-    "263.8311.472": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.4.1-b635.79"
-      ]
-    ],
-    "263.8311.464": [
-      [
-        "com.jetbrains.jdk_jbr_jcef",
-        "25.0.4.1-b635.79"
       ]
     ]
   }

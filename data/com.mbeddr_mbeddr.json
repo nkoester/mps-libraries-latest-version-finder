@@ -9,7 +9,7 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_mbeddr",
-  "generatedAt": "2027-01-01T03:28:21.026Z",
+  "generatedAt": "2027-01-01T13:26:42.552Z",
   "total": 2804,
   "released": 1945,
   "stable": 1945,
@@ -11307,6 +11307,12 @@
       "d": "2026-06-17T03:49:49Z"
     },
     {
+      "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.24261.23ad575-SNAPSHOT",
+      "pre": true,
+      "branch": "renovate-maintenance-mps20241-gradle-9.x",
+      "d": "2027-01-01T03:45:37Z"
+    },
+    {
       "v": "renovate-maintenance-mps20241-gradle-9.x.2024.1.24247.000f73a-SNAPSHOT",
       "pre": true,
       "branch": "renovate-maintenance-mps20241-gradle-9.x",
@@ -12901,12 +12907,6 @@
       "pre": true,
       "branch": "merge-master",
       "d": "2026-09-02T15:15:57Z"
-    },
-    {
-      "v": "merge-master.9999.9.25285.8bfdbb9-SNAPSHOT",
-      "pre": true,
-      "branch": "merge-master",
-      "d": "2026-09-03T20:10:10Z"
     },
     {
       "v": "merge-master.9999.9.25282.54386f3-SNAPSHOT",
