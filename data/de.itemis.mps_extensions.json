@@ -5,12 +5,12 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2027-01-02T11:58:29.906Z",
-  "total": 1448,
+  "generatedAt": "2027-01-02T17:14:06.838Z",
+  "total": 1449,
   "released": 896,
   "stable": 854,
   "preRelease": 42,
-  "branchCount": 552,
+  "branchCount": 553,
   "branches": 101,
   "lines": [
     {
@@ -5962,6 +5962,12 @@
       "pre": true,
       "branch": "merge-mps20261",
       "d": "2026-09-25T14:20:51Z"
+    },
+    {
+      "v": "merge-mps20251.2025.1.2990.d123f9d-SNAPSHOT",
+      "pre": true,
+      "branch": "merge-mps20251",
+      "d": "2027-01-02T15:05:25Z"
     },
     {
       "v": "merge-mps20251.2025.1.2909.e46005f-SNAPSHOT",
