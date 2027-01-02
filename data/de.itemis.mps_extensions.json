@@ -5,13 +5,13 @@
   "repo": "JetBrains/MPS-extensions",
   "changelog": "https://github.com/JetBrains/MPS-extensions/blob/HEAD/CHANGELOG.md",
   "slug": "de.itemis.mps_extensions",
-  "generatedAt": "2027-01-01T14:08:47.330Z",
-  "total": 1445,
+  "generatedAt": "2027-01-02T11:58:29.906Z",
+  "total": 1448,
   "released": 896,
   "stable": 854,
   "preRelease": 42,
-  "branchCount": 549,
-  "branches": 100,
+  "branchCount": 552,
+  "branches": 101,
   "lines": [
     {
       "line": "9999.9",
@@ -4732,6 +4732,24 @@
       "pre": true,
       "branch": "test-ci-dirty-files-artifacts",
       "d": "2026-10-23T02:01:33Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.9999.9.2988.1421191-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T09:45:37Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.9999.9.2987.7ab2dca-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T09:05:05Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.2024.1.2989.27db50b-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T11:03:13Z"
     },
     {
       "v": "renovate-master-mps.9999.9.2967.9ddb211-SNAPSHOT",

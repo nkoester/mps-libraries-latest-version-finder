@@ -9,13 +9,13 @@
   ],
   "changelog": "https://github.com/mbeddr/mbeddr.core/blob/HEAD/CHANGELOG.md",
   "slug": "com.mbeddr_platform",
-  "generatedAt": "2027-01-01T14:08:47.330Z",
-  "total": 3444,
+  "generatedAt": "2027-01-02T11:58:29.906Z",
+  "total": 3447,
   "released": 2128,
   "stable": 2116,
   "preRelease": 12,
-  "branchCount": 1316,
-  "branches": 284,
+  "branchCount": 1319,
+  "branches": 285,
   "lines": [
     {
       "line": "9999.9",
@@ -10830,6 +10830,24 @@
       "pre": true,
       "branch": "teamcity-gradle-continue",
       "d": "2026-08-17T12:10:18Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.9999.9.2988.1421191-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T09:45:37Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.9999.9.2987.7ab2dca-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T09:05:05Z"
+    },
+    {
+      "v": "t3-remove-unused-builddate-from-extensions.2024.1.2989.27db50b-SNAPSHOT",
+      "pre": true,
+      "branch": "t3-remove-unused-builddate-from-extensions",
+      "d": "2027-01-02T11:03:13Z"
     },
     {
       "v": "spclngs-build.2024.1.24210.05e72c4-SNAPSHOT",
